@@ -11,7 +11,7 @@ fi
 
 export SPANISH_REFERENCE_BUILT_AT="$(TZ=Europe/Madrid date '+%d.%m.%Y %H:%M:%S %Z')"
 
-VERSION="$(git -C "$ROOT" describe --tags --always 2>/dev/null || echo dev)"
+VERSION="$(git -C "$ROOT" describe --tags --abbrev=0 2>/dev/null || echo dev)"
 BUILT_DATE="$(TZ=Europe/Madrid date '+%d.%m.%Y')"
 rm -rf "$OUTDIR"
 mkdir -p "$OUTDIR"

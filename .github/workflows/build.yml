@@ -49,8 +49,19 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           RELEASE_TAG: ${{ github.ref_name }}
         run: gh release create "$RELEASE_TAG" "Spanish reference.pdf" "Spanish reference.epub" --verify-tag --title "$RELEASE_TAG" --generate-notes
+      - name: Redeploy the site so it shows the new version
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # The site is deployed only from main. If main was built before the tag existed,
+          # it shows the old version; build main again now that the tag is there.
+          if [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ]; then
+            gh workflow run build.yml --ref main
+          fi
     permissions:
       contents: write
+      actions: write
 
   deploy-site:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
