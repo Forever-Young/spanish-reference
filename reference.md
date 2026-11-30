@@ -2630,6 +2630,7 @@
 | **así que** | Так что: *Ya es tarde, así que me voy.* — Уже поздно, так что я ухожу. |
 | **por lo tanto / por tanto** | Следовательно, поэтому: *No hay pruebas; por lo tanto, no podemos afirmarlo.* — Доказательств нет; следовательно, мы не можем это утверждать. |
 | **en consecuencia / por consiguiente** | Как следствие, следовательно (книжн.): *Bajó la demanda; en consecuencia, bajaron los precios.* — Спрос снизился; вследствие этого цены упали. |
+| **por ende** | Следовательно, посему (книжн., официальный стиль): *No presentó los documentos a tiempo y, por ende, perdió la ayuda.* — Он не подал документы вовремя и, следовательно, потерял пособие. |
 | **de ahí que + Subjuntivo** | Отсюда и то, что: *No durmió; de ahí que esté cansado.* — Он не спал; оттого и устал. |
 | **de modo que / de manera que** | Так что (результат): *Perdí el tren, de modo que llegué tarde.* — Я пропустил поезд, так что опоздал. |
 | **entonces** | Тогда, значит: *¿No vienes? Entonces voy solo.* — Ты не идёшь? Тогда я пойду один. |
