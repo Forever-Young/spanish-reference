@@ -872,7 +872,7 @@
 - **Не все эти глаголы только «безличные».** У многих есть вторая конструкция, где человек — подлежащее: *me interesa* («мне интересно»), но *me intereso por la historia* («я интересуюсь историей»); *me preocupa* («меня беспокоит»), но *me preocupo por ti* («я беспокоюсь о тебе»); *me alegra* («радует»), но *me alegro de verte* («я рад тебя видеть»).
 - **Extrañar** меняется по регионам. В Испании: *Me extraña tu respuesta* — меня удивляет твой ответ (как *sorprender*); «скучать» по-испански там *echar de menos*: *Echo de menos a mi familia.* В Латинской Америке *extrañar* чаще всего означает именно «скучать»: *Extraño a mi familia* — я скучаю по семье (здесь человек подлежащее, а скучает он по прямому дополнению).
 - **Усиление.** С *gustar* можно *mucho, muchísimo, bastante, poco, nada*: *No me gusta nada.* — Мне совсем не нравится. С *encantar* такое усиление избыточно: *me encanta*.
-- **Разговорные заменители *gustar* [разг.]** (*flipar, molar*) — в [разделе 48](#сленг).
+- **Разговорные заменители *gustar* [разг.]** (*flipar, molar*) — в [разделе 49](#сленг).
 
 :::
 
@@ -3070,7 +3070,7 @@
 
 ### Региональные ловушки
 
-- **coger** — в Испании «брать, ловить, садиться (в транспорт)»: *coger el autobús*; в части Латинской Америки (Аргентина, Мексика и др.) слово грубое, поэтому там говорят *tomar, agarrar*. Подробно — [раздел 49](#ругательства).
+- **coger** — в Испании «брать, ловить, садиться (в транспорт)»: *coger el autobús*; в части Латинской Америки (Аргентина, Мексика и др.) слово грубое, поэтому там говорят *tomar, agarrar*. Подробно — [раздел 50](#ругательства).
 - **guagua** — «автобус» (Канарские острова, Куба, Доминиканская Республика) и «младенец» (Чили, Боливия, Эквадор).
 - **bizcocho** — «бисквит» в Испании; в Доминиканской Республике «торт».
 - **pito** — «свисток» в Испании; в части Латинской Америки неприличное слово.
@@ -3766,7 +3766,7 @@
 | **amigo/a con derecho a roce** | друг с привилегиями | *Es mi amigo con derecho a roce.* — Он мой друг с привилегиями. |
 | **un rollo / un lío de una noche** | связь на одну ночь | *Fue un rollo de una noche.* — Это была связь на одну ночь. |
 
-**Rollo** многозначно: *tener un rollo con alguien* — «быть в лёгкой связи», а *¡Qué rollo!* — «какая скука» ([раздел 48](#сленг)).
+**Rollo** многозначно: *tener un rollo con alguien* — «быть в лёгкой связи», а *¡Qué rollo!* — «какая скука» ([раздел 49](#сленг)).
 
 ### День: сон, быт, режим
 
@@ -3990,7 +3990,7 @@
 
 ## 47. Место, время и погода: разговорные формулы {#место-время-погода}
 
-Готовые формулы для расстояния, времени и погоды. Правила *hace / desde hace / durante* — в разделе 32, положение предметов — в разделе 31.
+Готовые формулы для расстояния, времени и погоды. Правила *hace / desde hace / durante* — в разделе 32, положение предметов — в разделе 31, как объяснить дорогу и всё о транспорте — в [разделе 48](#город-и-транспорт).
 
 ### Где это находится
 
@@ -4096,7 +4096,202 @@
 
 ::: {.colloquial-section}
 
-## 48. Сленг и сокращения {#сленг}
+## 48. Город, улица и транспорт {#город-и-транспорт}
+
+Слова и фразы для улицы, дороги и транспорта. Расстояние и «далеко ли это» — в [разделе 47](#место-время-погода), положение предметов (*enfrente de, al lado de*) — в разделе 31. Названия и глаголы сильно зависят от страны, поэтому варианты даны с пометками: (Исп.) — Испания, (Лат. Ам.) — большая часть Латинской Америки.
+
+### Как объяснить дорогу
+
+**Спросить:**
+
+- *Perdone, ¿para ir a la estación?* — Простите, как пройти к вокзалу?
+- *¿Me podría decir cómo llego al ayuntamiento?* — Не подскажете, как дойти до мэрии?
+- *¿Voy bien para el centro?* — Я правильно иду к центру?
+- *¿Esta calle sale a la avenida?* — Эта улица выходит на проспект?
+
+**Объяснить.** Незнакомому человеку обычно отвечают на *usted* (*siga, gire*), знакомому — на *tú* (*sigue, gira*).
+
+| Что сказать | Как по-испански | Комментарий |
+|---|---|---|
+| Идите прямо | *Siga todo recto.* (Исп.) / *Siga derecho.* (Лат. Ам.) | Не путайте *derecho* «прямо» и *a la derecha* «направо». |
+| Поверните направо / налево | *Gire a la derecha / a la izquierda.* | Варианты: *Tuerza a la derecha.* (Исп.) — Сверните направо. *Doble a la izquierda.* (Лат. Ам.) — Поверните налево. |
+| Первая улица направо | *Coja la primera a la derecha.* (Исп.) / *Tome la primera a la derecha.* | В Латинской Америке вместо *coger* говорят *tomar* ([раздел 36](#ложные-друзья)). |
+| Перейдите улицу | *Cruce la calle.* | Вариант: *Cruce la plaza.* — Пройдите через площадь. |
+| Идите до светофора | *Siga hasta el semáforo.* | Вариант: *hasta la rotonda* — до кругового движения. |
+| В конце улицы | *al final de la calle* | *Está al final de la calle, a mano izquierda.* — Это в конце улицы, по левую руку. |
+| По правую / левую руку | *a mano derecha / izquierda* | *Verá la farmacia a mano derecha.* — Аптеку увидите справа. |
+| Через два квартала | *a dos manzanas* (Исп.) / *a dos cuadras* (Лат. Ам.) | *manzana* — квартал (и яблоко); *cuadra* — квартал, отрезок улицы между перекрёстками. |
+| На углу | *en la esquina* | *en la esquina de la calle Luna con la calle Sol* — на углу улиц Луна и Соль. |
+
+**Примеры:**
+
+- *Sigue recto, tuerce en la segunda y ya lo ves.* — Иди прямо, сверни на второй и сразу увидишь.
+- *Camine tres cuadras derecho y después doble a la derecha.* (Лат. Ам.) — Пройдите три квартала прямо, потом поверните направо.
+- *Está justo enfrente del mercado, no tiene pérdida.* — Это прямо напротив рынка, не ошибётесь.
+
+### Светофор, переход, перекрёсток
+
+**Luz или color?** Сигнал светофора — это **luz**: *la luz roja / verde / amarilla* — красный / зелёный / жёлтый свет. Так он называется и в правилах дорожного движения. Но в разговоре чаще говорят о самом светофоре: ***el semáforo está en rojo*** — горит красный (буквально «светофор в красном»). **Color** уместно только в вопросе о цвете: *¿De qué color está el semáforo?* — Какой там свет горит? Сказать *el color rojo del semáforo* о сигнале нельзя: это звучит как «красная окраска светофора».
+
+| Что сказать | Как по-испански | Комментарий |
+|---|---|---|
+| Горит красный / зелёный | *El semáforo está en rojo / en verde.* | Самый частый вариант. Вариант: *Está rojo.* — Красный. |
+| Горит жёлтый | *Está en ámbar / en amarillo.* | В Испании часто *ámbar* (янтарный), в Латинской Америке обычно *amarillo*. |
+| Загорелся зелёный | *Se ha puesto en verde.* / *Ha cambiado a verde.* | *ponerse en* — переключиться на. В Латинской Америке: *Se puso en verde.* — Загорелся зелёный. |
+| Мигает жёлтый | *El semáforo está en ámbar intermitente.* / *Está parpadeando.* | *parpadear* — мигать. |
+| Светофор не работает | *El semáforo no funciona.* / *Está apagado.* | Светофор не работает. / Он выключен. |
+| Проехать на красный | *saltarse un semáforo* (Исп.) / *pasarse un semáforo en rojo* / *pasarse el rojo* | *Me he saltado un semáforo.* — Я проехал на красный. |
+| Перейти на красный | *cruzar en rojo* | *No cruces en rojo.* — Не переходи на красный. |
+| Ждать зелёного | *esperar a que se ponga en verde* | После *esperar a que* — Subjuntivo. |
+
+**Примеры:**
+
+- *Frena, que el semáforo está en rojo.* — Тормози, красный горит.
+- *Le han puesto una multa por saltarse un semáforo.* — Его оштрафовали за проезд на красный.
+- *Pasé en ámbar, no en rojo.* — Я проехал на жёлтый, а не на красный.
+- *Gira a la derecha en el segundo semáforo.* — На втором светофоре поверни направо.
+- *Los niños esperan a que se ponga verde el muñequito.* — Дети ждут, когда загорится зелёный человечек. (*el muñeco, el muñequito* — фигурка на пешеходном светофоре, Испания)
+
+**Переход и перекрёсток:**
+
+- *el paso de peatones* — пешеходный переход. Варианты: *el paso de cebra* (Исп.) — «зебра», *el paso peatonal / el cruce peatonal* (Лат. Ам.) — пешеходный переход, *la senda peatonal* (Аргентина) — пешеходный переход.
+- *el cruce* / *la intersección* — перекрёсток; *la rotonda* (Исп.) / *la glorieta* (Исп., Мексика) — круговое движение.
+- *el semáforo peatonal* — пешеходный светофор; *el semáforo con cuenta atrás* (Исп.) / *con cuenta regresiva* (Лат. Ам.) — светофор с обратным отсчётом.
+- *Ceda el paso.* — Уступи дорогу (знак). *Stop* (Исп.) / *Alto* (Мексика) — знак «стоп».
+
+**Регионы.** В Пуэрто-Рико и Доминиканской Республике светофор часто называют просто **la luz**: *Dobla a la izquierda en la segunda luz.* — На втором светофоре поверни налево. В Испании так говорят только о сигнале, а сам светофор — всегда *el semáforo*.
+
+**Luz и color в других случаях.** *Color* — это свойство предмета, *luz* — свет и его источник:
+
+- *un coche de color rojo* — машина красного цвета; *¿De qué color es?* — Какого он цвета?
+- *Enciende / Apaga la luz.* — Включи / Выключи свет. *Se ha ido la luz.* — Отключили свет. *la factura de la luz* — счёт за электричество.
+- *las luces del coche* — фары и огни машины; *poner las largas / las cortas* (Исп.) — включить дальний / ближний свет; *dar las luces* — мигнуть фарами.
+- *dar luz verde a un proyecto* — дать проекту зелёный свет (разрешить).
+- *dar a luz* — родить; *salir a la luz* — выйти наружу, раскрыться; *a todas luces* — совершенно очевидно.
+
+### Общественный транспорт
+
+**Сесть на автобус.** В Испании говорят *coger el autobús / el metro / el tren* — сесть на автобус / в метро / на поезд. В Латинской Америке — *tomar el autobús* — сесть на автобус: в Аргентине, Мексике и ряде других стран *coger* грубое слово ([раздел 36](#ложные-друзья)). *Tomar* понятно и в Испании.
+
+**Автобус по странам:** *el autobús* (Исп.) — автобус, *el bus* [разг.] — автобус (везде), *el camión* (Мексика) — автобус, *el colectivo* (Аргентина) — автобус, *el bondi* [разг.] (Аргентина) — автобус, *la guagua* (Канары, Куба, Пуэрто-Рико, Доминиканская Республика) — автобус, *la micro* (Чили) — автобус.
+
+| Слово | Значение | Пример |
+|---|---|---|
+| *la parada* | остановка | *La parada del 27 está en la esquina.* — Остановка 27-го на углу. |
+| *la estación (de metro)* | станция (метро) | *Bájate en la estación de Ópera.* — Выходи на станции «Опера». |
+| *el andén* | платформа, перрон | *¿De qué andén sale el tren?* — С какой платформы отходит поезд? (В Колумбии *andén* — тротуар.) |
+| *la línea* | линия, маршрут | *Coge la línea 3 hasta el final.* — Езжай по третьей линии до конца. |
+| *el billete* (Исп.) / *el boleto* (Лат. Ам.) | билет | *un billete sencillo / de ida y vuelta* — билет в одну сторону / туда и обратно. |
+| *el abono* (Исп.) | проездной | *el abono mensual* — месячный проездной. |
+| *el bonobús* (Исп.) | карточка на несколько поездок в автобусе | *Me queda un viaje en el bonobús.* — У меня на карточке осталась одна поездка. |
+| *la tarjeta de transporte* | транспортная карта | *Tengo que recargar la tarjeta.* — Надо пополнить карту. |
+| *validar / picar el billete* | прокомпостировать билет, приложить карту | *No te olvides de validar.* — Не забудь приложить карту. |
+| *el transbordo* | пересадка | *Hay que hacer transbordo en Sol.* — Нужно сделать пересадку на «Соль». |
+| *subir(se) / bajar(se)* | сесть / выйти | *Me subo en la plaza y me bajo en la playa.* — Сажусь на площади, выхожу у пляжа. |
+| *el revisor* (Исп.) | контролёр | *Ha subido el revisor.* — Зашёл контролёр. |
+
+**Фразы:**
+
+- *¿Este va al centro?* — Этот идёт в центр? Вариант: *¿Este autobús para en el hospital?* — Этот автобус останавливается у больницы?
+- *¿Cuántas paradas quedan para la playa?* — Сколько остановок осталось до пляжа?
+- *¿Me avisa cuando lleguemos?* — Скажете мне, когда приедем?
+- *¿Se baja en la próxima?* — Вы выходите на следующей?
+- *Se me ha escapado el autobús.* — Я упустил автобус. Вариант: *He perdido el tren.* — Я опоздал на поезд.
+- *El metro iba hasta arriba.* [разг.] — В метро было битком. Вариант: *iba hasta los topes* [разг.] — было забито под завязку.
+- *Mañana hay huelga de metro.* — Завтра забастовка в метро.
+
+### Такси и приложения
+
+- *pedir un taxi* — вызвать такси; *coger un taxi* (Исп.) / *tomar un taxi* — взять такси; *parar un taxi* — поймать такси на улице.
+- *pedir un Uber / un Cabify* — вызвать машину через приложение. В Испании такие машины называют *un VTC* — машина с водителем по заказу.
+- *la parada de taxis* — стоянка такси; в Мексике *el sitio (de taxis)* — стоянка такси.
+- *El taxi está libre.* — Такси свободно (в Испании горит зелёный огонёк).
+
+**В машине:**
+
+- *A la calle Sol, número 12, por favor.* — На улицу Соль, дом 12, пожалуйста.
+- *¿Me deja aquí mismo?* — Остановите прямо здесь? Вариант: *¿Me puede dejar en la esquina?* — Высадите меня на углу?
+- *¿Cuánto es?* — Сколько с меня? *¿Puedo pagar con tarjeta?* — Можно картой?
+- *Quédese con el cambio.* — Сдачи не надо. В Латинской Америке также *Quédese con el vuelto.* — Сдачи не надо.
+- *¿Me da un recibo?* — Дадите чек?
+
+### За рулём
+
+| Что | Испания | Латинская Америка |
+|---|---|---|
+| машина | *el coche* — машина | *el carro* (Мексика, Колумбия, Венесуэла) — машина; *el auto* (Аргентина, Чили) — машина |
+| водить | *conducir* — водить | *manejar* — водить |
+| парковаться | *aparcar* — парковаться | *estacionar* — парковаться (понятно везде); *parquear* (Колумбия, Центральная Америка, Карибы) — парковаться |
+| парковка | *el aparcamiento, el parking* — парковка | *el estacionamiento* — парковка; *el parqueadero* (Колумбия) — парковка |
+| пробка | *el atasco* — пробка | *el tráfico* — пробка (Мексика и др.); *el trancón* (Колумбия) — пробка; *el taco* (Чили) — пробка. Понятно везде: *el embotellamiento* — затор |
+| заправка | *la gasolinera* — заправка | *la gasolinera* (Мексика) — заправка; *la bomba* (Колумбия, Венесуэла) — заправка; *el grifo* (Перу) — заправка; везде *la estación de servicio* — заправочная станция |
+| бензин | *la gasolina* — бензин; *el gasóleo, el diésel* — дизель | *la gasolina* — бензин; *la nafta* (Аргентина, Уругвай) — бензин |
+| полный бак | *llenar el depósito* — залить полный бак | *llenar el tanque* — залить полный бак |
+| права | *el carné de conducir* — права | *la licencia de conducir / de manejo* — права; *el registro* (Аргентина) — права |
+
+**Ещё слова:**
+
+- *el carril* — полоса; *cambiar de carril* — перестроиться; *el carril bus* — выделенная полоса для автобусов.
+- *la multa* — штраф: *Me han puesto una multa por aparcar mal.* — Мне выписали штраф за неправильную парковку.
+- *la grúa* — эвакуатор: *Se me ha llevado la grúa el coche.* — У меня эвакуатор увёз машину.
+- *la zona azul* (Исп.) — платная парковка на улице; *el parquímetro* — паркомат.
+- *sacarse el carné* (Исп.) — получить права.
+
+**Фразы:**
+
+- *Estamos en un atasco.* — Мы стоим в пробке. Вариант: *Hay mucho tráfico.* — Много машин.
+- *¿Dónde se puede aparcar por aquí?* — Где здесь можно припарковаться?
+- *He pinchado.* (Исп.) — У меня пробито колесо. В Мексике: *Se me ponchó la llanta.* — У меня спустило колесо.
+- *Se me ha calado el coche.* (Исп.) — У меня заглохла машина.
+- *Me han dado un golpe.* — В меня въехали (небольшая авария).
+
+### Пешком по городу
+
+- Тротуар: *la acera* (Исп.) — тротуар. Варианты: *la vereda* (Аргентина, Чили, Перу) — тротуар, *la banqueta* (Мексика) — тротуар, *el andén* (Колумбия) — тротуар.
+- *la esquina* — угол улицы (снаружи), *el rincón* — угол комнаты (внутри).
+- *la calle peatonal* — пешеходная улица; *el callejón* — переулок; *el callejón sin salida* — тупик.
+- *el barrio* — район; *las afueras* — окраина; *el casco antiguo / el centro histórico* — старый город.
+- *Hay obras.* — Там ремонт / стройка. *La calle está cortada por obras.* — Улица перекрыта из-за ремонта. *el desvío* — объезд, обход.
+- *la cuesta* — подъём, горка: *Es todo cuesta arriba.* — Всё время в горку. *cuesta abajo* — под горку.
+- *ir andando* (Исп.) / *ir a pie* — идти пешком; *caminar* (Лат. Ам.) — идти пешком, гулять.
+- *dar un paseo / dar una vuelta* — прогуляться.
+
+### Велосипед и самокат
+
+- *la bici* [разг.] — велик, *la bicicleta* — велосипед; *ir en bici* — ехать на велосипеде.
+- *el carril bici* (Исп.) — велодорожка. Варианты: *la ciclovía* (Лат. Ам.) — велодорожка, *la bicisenda* (Аргентина) — велодорожка.
+- *el patinete (eléctrico)* (Исп.) — (электро)самокат. Варианты: *el scooter* (Лат. Ам.) — самокат, *el monopatín eléctrico* (Аргентина, Чили) — электросамокат.
+- *el casco* — шлем; *alquilar una bici* — взять велосипед напрокат; *la bici compartida* — городской прокат велосипедов.
+- *Por la acera no se puede ir en patinete.* — По тротуару на самокате ездить нельзя.
+
+### Ситуации
+
+**Я заблудился:**
+
+- *Me he perdido.* (Исп.) / *Me perdí.* (Лат. Ам.) — Я заблудился.
+- *Estoy un poco perdido, ¿me puede ayudar?* — Я немного заблудился, не поможете?
+- *¿Me lo puede señalar en el mapa?* — Покажете на карте?
+- *¿Estoy muy lejos del puerto?* — Я далеко от порта?
+
+**Спросить дорогу — короткий диалог:**
+
+- *Perdone, ¿sabe si hay una farmacia por aquí?* — Простите, не знаете, есть здесь аптека?
+- *Sí, siga todo recto hasta el semáforo y gire a la izquierda. Está a dos manzanas.* — Да, идите прямо до светофора и поверните налево. Это через два квартала.
+- *¿Se puede ir andando?* — Можно дойти пешком?
+- *Sí, son cinco minutos.* — Да, минут пять.
+- *Muchas gracias.* — Большое спасибо. — *De nada.* — Не за что.
+
+**Подвезти:**
+
+- *¿Te llevo?* — Тебя подвезти? *Te dejo en la estación.* — Высажу тебя у вокзала.
+- *¿Me acercas a casa?* (Исп.) — Подбросишь меня до дома? Вариант: *Te acerco.* — Подброшу.
+- *¿Me das un aventón?* (Мексика, Центральная Америка, Колумбия) — Подвезёшь? Вариант: *¿Me das un raite / un raid?* [разг.] (Мексика) — Подкинешь?
+- *hacer dedo* [разг.] (Исп., Аргентина) — ловить попутку; *pedir aventón* (Мексика) — ловить попутку; *hacer autostop* — ехать автостопом.
+:::
+
+::: {.colloquial-section}
+
+## 49. Сленг и сокращения {#сленг}
 
 Это язык друзей, семьи и сериалов. В письме, на работе и с незнакомыми такие слова обычно не используют. Если не указано иначе, выражения характерны для Испании; в Латинской Америке у каждой страны свой сленг ([раздел 44](#латиноамериканский-испанский)).
 
@@ -4206,7 +4401,7 @@
 
 ::: {.colloquial-section}
 
-## 49. Ругательства и их смягчённые варианты {#ругательства}
+## 50. Ругательства и их смягчённые варианты {#ругательства}
 
 ::: {.warn}
 
