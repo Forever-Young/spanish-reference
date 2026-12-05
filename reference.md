@@ -1786,8 +1786,6 @@
 
 **Быстрый порядок:** есть *mi / este / otro* — проверьте конструкцию без дополнительного артикля; речь о веществе, роли или устойчивом сочетании — возможен ∅; выделяем экземпляр — *un / una*; нужный объект определим или назван класс в целом — *el / la*. Затем проверьте род, число, *al / del* и начальную ударную *a-*.
 
-Основа раздела — переработанное [«Руководство по использованию артиклей», espanolconveronica](https://drive.google.com/file/d/11R60aolkoEbaVRj9ByQPwlY_5NGlF3Yx/view). Уточнения: [RAE: el](https://temporalweb.asale.org/dpd/el), [Cervantes: hay / está](https://cvc.cervantes.es/ensenanza/actividades_ave/niveli/ficha_13.htm), [Cervantes: нейтральное lo](https://cvc.cervantes.es/lengua/agle/FichaCategoria.asp?IdCat=10058), [FundéuRAE: названия стран с артиклем](https://www.fundeu.es/recomendacion/toponimos-que-llevan-articulo-409/).
-
 :::
 
 ::: {.object-pronouns-section}
