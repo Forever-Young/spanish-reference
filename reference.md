@@ -3204,6 +3204,7 @@
 - *una pieza de pan* — целый хлеб, булка (так говорят в пекарне) / *un trozo de pan* — кусок хлеба.
 - *¡Qué pedazo de coche!* [разг.] — Вот это машина! В Испании *pedazo de* перед существительным усиливает: «огромный, потрясающий». *Es un pedazo de pan.* [разг.] — Он добрейший человек.
 - Для еды есть и более точные слова: *una rodaja de limón* — кружок лимона; *una loncha de jamón* — ломтик хамона (в Латинской Америке *una lonja* или *una feta* в Аргентине — ломтик); *una rebanada de pan* — ломоть хлеба; *un gajo de naranja* — долька апельсина; *una porción de pizza* — кусок пиццы.
+- Рыба и мясо: *una rodaja de merluza* — стейк хека, поперечный срез с костью (*merluza en rodajas* — хек стейками); *un filete de merluza* — филе хека, вдоль рыбы, без костей; *un lomo de salmón* — толстый кусок филе лосося со спинки. Осторожно: *un filete de ternera* в Испании — тонкий кусок говядины, отбивная, а толстый стейк на кости — *un chuletón*: *Pedimos un chuletón para dos.* — Мы заказали большой стейк на двоих.
 - *La pieza* — ещё и музыкальная пьеса (*una pieza para piano* — пьеса для фортепиано), а в Чили и Аргентине — комната, спальня.
 
 ### Habitación, cuarto, dormitorio, salón: «комната»
