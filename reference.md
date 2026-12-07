@@ -884,6 +884,33 @@
 | | **bastar** | *Con esto me basta.* — Мне этого хватает. |
 | | **hacer falta** | *Me hace falta un descanso.* — Мне нужен отдых. |
 
+### Faltar и sobrar: «не хватает» и «лишнее»
+
+Оба глагола строятся как *gustar*: то, чего не хватает или что в избытке, — подлежащее, а человек — косвенное дополнение (*me, te, le…*). Глагол согласуется с подлежащим: *me falta un euro*, но *me faltan dos euros*. Если человека нет, фраза описывает ситуацию в целом: *Falta sal.* — Не хватает соли.
+
+| Что выражает | faltar — «не хватает» | sobrar — «лишнее, с избытком» |
+|---|---|---|
+| **Деньги, вещи** | *Me faltan dos euros para el billete.* — Мне не хватает двух евро на билет. | *Me sobran dos euros.* — У меня остаются лишние два евро. |
+| **Вкус, количество** | *A la sopa le falta sal.* — В супе не хватает соли. | *A la sopa le sobra sal.* — Суп пересолен. |
+| **Люди** | *Falta Marta.* — Марты нет (она ещё не пришла). *¿Quién falta?* — Кого нет? | *Sobran dos sillas.* — Два стула лишние. *Aquí sobras tú.* — Ты тут лишний. |
+| **Время** | *Faltan diez minutos para las tres.* — Без десяти три. *Faltan dos semanas para las vacaciones.* — До отпуска две недели. | *Nos sobra tiempo.* — Времени у нас с запасом. |
+| **Что осталось сделать** | *Falta lavar los platos.* — Осталось помыть посуду. *Me falta poco.* — Мне осталось немного. | *Sobra decir que estás invitado.* — Излишне говорить, что ты приглашён. |
+| **Чувства** | *Me faltas.* — Мне тебя не хватает. | *Le sobra paciencia.* — Терпения ему не занимать. |
+
+**Sobrar или quedar?** *Me quedan diez euros* — у меня остаётся десять евро (просто остаток, сколько есть). *Me sobran diez euros* — десять евро лишние, больше, чем нужно: *Pagué la cuenta y me sobraron diez euros.* — Я заплатил по счёту, и у меня осталось лишних десять евро.
+
+**Faltar a + существительное** — не прийти, нарушить: *faltar a clase* — пропустить занятие; *faltar al trabajo* — не выйти на работу; *faltar a su palabra* — не сдержать слово; *faltar al respeto a alguien* — проявить неуважение к кому-то: *No le faltes al respeto a tu abuela.* — Не груби бабушке.
+
+**Существительные и обороты:**
+
+- *la falta de tiempo / de dinero* — нехватка времени / денег; *una falta de ortografía* — орфографическая ошибка; *hacer falta* — быть нужным (см. таблицу выше).
+- *las sobras* — остатки еды: *Hoy cenamos las sobras de ayer.* — Сегодня на ужин доедаем вчерашнее.
+- *de sobra* — с избытком; прекрасно: *Tenemos comida de sobra.* — Еды у нас с избытком. *Lo sé de sobra.* — Я это прекрасно знаю. *Aquí estoy de sobra.* — Я здесь лишний.
+- *bastar y sobrar* — хватать с лихвой: *Con una hora me basta y me sobra.* — Мне часа более чем достаточно.
+- *Faltó poco para que + Subjuntivo* — чуть не: *Faltó poco para que perdiéramos el tren.* — Мы чуть не опоздали на поезд.
+- *¡Lo que faltaba!* [разг.] — Только этого не хватало! *Solo faltaba que lloviera.* [разг.] — Только дождя не хватало.
+- *¡Faltaría más!* / *¡No faltaba más!* — Конечно, о чём речь! (охотное согласие): *¿Puedo sentarme aquí? — ¡Faltaría más!* — Можно здесь сесть? — Конечно, о чём речь! Это особенно частый ответ в Испании; в Латинской Америке в том же смысле чаще говорят *¡Cómo no!* — Конечно!
+
 ### Что запомнить
 
 - **Если после глагола стоит имя, спрягаем по нему:** *Me duele el brazo / me duelen los brazos; me falta una hoja / me faltan hojas.*
