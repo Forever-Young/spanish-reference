@@ -4968,6 +4968,73 @@
 - *Se me ha calado el coche.* (Исп.) — У меня заглохла машина.
 - *Me han dado un golpe.* — В меня въехали (небольшая авария).
 
+#### Коробка передач и прокат машины
+
+| Что | Испания | Латинская Америка |
+|---|---|---|
+| машина с автоматом | *un coche automático* — машина с автоматом | *un carro automático* (Мексика, Колумбия), *un auto automático* (Аргентина, Чили) — машина с автоматом |
+| машина с механикой | *un coche manual*, *un coche de marchas* — машина с механикой | *un carro estándar* (Мексика) — машина с механикой; *un auto mecánico* (Аргентина, Чили) — машина с механикой |
+| коробка передач | *la caja de cambios*, *el cambio* — коробка передач | *la caja de cambios* — коробка передач; *la transmisión* (Мексика) — трансмиссия, коробка |
+| передача | *la marcha* — передача: *meter primera / segunda* — включить первую / вторую; *la marcha atrás* — задний ход | *el cambio* — передача: *meter primera* — включить первую; *la reversa* (Мексика, Колумбия) — задний ход |
+| сцепление | *el embrague* — сцепление; *pisar el embrague* — выжать сцепление | *el clutch* (Мексика, Центральная Америка) — сцепление; *el embrague* — сцепление (понятно везде) |
+| арендовать машину | *alquilar un coche* — арендовать машину | *rentar un carro* (Мексика) — арендовать машину; *arrendar un auto* (Чили) — арендовать машину; *alquilar un auto* (Аргентина) — арендовать машину |
+
+Педали: *el acelerador* — газ, *el freno* — тормоз, *el embrague* — сцепление. *Pisa el freno.* — Нажми на тормоз. *Acelera.* — Газуй / Прибавь газу.
+
+**Фразы в прокате:**
+
+- *Quería alquilar un coche automático para una semana.* — Я хотел бы арендовать машину с автоматом на неделю. В Испании и многих странах Латинской Америки машины с механикой встречаются чаще, поэтому автомат лучше просить заранее.
+- *Solo sé conducir automático.* — Я умею водить только автомат.
+- *¿El seguro a todo riesgo está incluido? ¿Sin franquicia?* — Полная страховка включена? Без франшизы?
+- *¿Hay que devolverlo con el depósito lleno?* — Нужно вернуть машину с полным баком?
+- *Le bloqueamos 300 euros de fianza en la tarjeta.* — Мы заблокируем на вашей карте 300 евро залога.
+- *¿Dónde se recoge y dónde se deja el coche?* — Где забирают и где оставляют машину?
+- *El coche tiene un arañazo aquí; apúntelo, por favor.* — Здесь на машине царапина, отметьте её, пожалуйста.
+
+#### Детали машины
+
+- *el volante* — руль. В Колумбии и Перу также *el timón* — руль.
+- *los faros* — фары; *las luces de cruce* / *las cortas* (Исп.) — ближний свет, *las largas* — дальний свет; в Латинской Америке *las luces bajas / altas* — ближний / дальний свет.
+- *el intermitente* (Исп.) — поворотник: *Pon el intermitente.* — Включи поворотник. В Латинской Америке *las direccionales* (Мексика, Колумбия) — поворотники, *el guiño* (Аргентина) — поворотник.
+- *las luces de emergencia* / *los warnings* [разг., Исп.] — аварийка; в Латинской Америке *las intermitentes* — аварийка.
+- *el freno de mano* — ручник: *Echa el freno de mano.* (Исп.) — Поставь на ручник.
+- *el maletero* (Исп.) — багажник; *la cajuela* (Мексика), *el baúl* (Аргентина, Колумбия), *la maleta* (Чили) — багажник.
+- *el capó* (Исп.) — капот; *el cofre* (Мексика), *el capot* (Аргентина, Чили) — капот.
+- *el parabrisas* — лобовое стекло; *el limpiaparabrisas* — дворники.
+- *el retrovisor* — зеркало заднего вида; *los espejos laterales* — боковые зеркала.
+- *la rueda* (Исп.) — колесо; *la llanta* (Лат. Ам.) — колесо, шина; *el neumático* — шина; *la rueda de repuesto* (Исп.) — запаска, *la llanta de refacción* (Мексика) — запаска.
+- *el claxon*, *la bocina* — гудок; *pitar* (Исп.), *tocar el claxon* — сигналить.
+- *el salpicadero* (Исп.), *el tablero* (Лат. Ам.) — приборная панель: *Se ha encendido una luz en el salpicadero.* — На приборной панели загорелась лампочка.
+- *la matrícula* (Исп.) — номер машины; *la placa* (Мексика, Колумбия), *la patente* (Аргентина, Чили) — номер.
+
+#### Правила и дорожные ситуации
+
+- Правила дорожного движения: *el código de circulación* (Исп.) — ПДД; *el reglamento de tránsito* (Лат. Ам.) — ПДД. В Испании о дорожном движении говорят *el tráfico*, в Латинской Америке *el tránsito*.
+- **Скорость:** *el límite de velocidad* — ограничение скорости; *ir a 120* — ехать 120; *el exceso de velocidad* — превышение скорости; *el radar* — камера контроля скорости. *Me ha pillado un radar.* [разг., Исп.] — Меня сфотографировала камера.
+- **Обгон:** *adelantar* (Исп.) — обгонять; *rebasar* (Мексика), *pasar* (Аргентина, Чили) — обгонять. *Aquí está prohibido adelantar.* — Здесь обгон запрещён.
+- **Кто едет первым:** *tener preferencia* (Исп.) — иметь преимущество; *tener prioridad* или *tener el derecho de paso* (Лат. Ам.) — иметь преимущество; *ceder el paso* — уступить дорогу. *En la rotonda tiene preferencia el que ya está dentro.* — На круге преимущество у того, кто уже едет по нему.
+- **Ремень:** *ponerse / abrocharse el cinturón* — пристегнуться: *Abróchate el cinturón.* — Пристегнись. *la silla para niños* — детское кресло.
+- **Штрафы и баллы:** *poner una multa* — выписать штраф (см. выше); *los puntos del carné* (Исп.) — баллы на правах: за нарушения их снимают, *perder puntos* — лишиться баллов. *Le han retirado el carné.* — У него отобрали права.
+- **Алкоголь:** *el control de alcoholemia* — проверка на алкоголь; *soplar* [разг.] — дуть в алкотестер; *dar positivo* — показать алкоголь.
+- **Полиция на дороге:** в Испании на трассах — *la Guardia Civil de Tráfico* — дорожная Гражданская гвардия, в городе — *la policía local / municipal* — городская полиция; в Латинской Америке *la policía de tránsito* — дорожная полиция, в Мексике в разговоре *el tránsito* — сотрудник дорожной полиции. *Documentación del vehículo, por favor.* — Документы на машину, пожалуйста. *el permiso de circulación* (Исп.) — свидетельство о регистрации машины; *la tarjeta de circulación* (Мексика) — свидетельство о регистрации.
+- **Дороги:** *la autopista* — скоростная дорога (в Испании часто платная); *la autovía* (Исп.) — скоростная дорога, обычно бесплатная; *el peaje* — плата за проезд, платный участок; *la carretera de cuota* (Мексика) — платная дорога, *la caseta* (Мексика) — пункт оплаты.
+
+**ДТП:**
+
+- *el accidente* — авария; *el choque* — столкновение; *chocar con / contra* — врезаться в. *Un coche ha chocado contra nosotros por detrás.* — В нас сзади врезалась машина.
+- *¿Hay heridos?* — Есть пострадавшие? *Llama al 112.* (Исп.) — Звони 112. В Мексике и ряде других стран — *el 911* — 911.
+- *el parte amistoso* (Исп.) — европротокол (бланк, который водители заполняют сами): *Vamos a rellenar el parte.* — Давайте заполним извещение о ДТП.
+- *el chaleco reflectante* — светоотражающий жилет; *los triángulos* — аварийные знаки. В Испании вместо треугольников теперь используют аварийный маячок на крышу — *la baliza V16* — маячок V16.
+
+#### Документы, автошкола и обслуживание
+
+- *la ITV* (Исп., *inspección técnica de vehículos*) — техосмотр: *Tengo que pasar la ITV.* — Мне надо пройти техосмотр. В Мексике — *la verificación* — проверка выхлопа, в Чили — *la revisión técnica* — техосмотр.
+- *el seguro* — страховка; *el seguro a terceros* — страховка ответственности перед другими (аналог ОСАГО); *el seguro a todo riesgo* — полная страховка (аналог КАСКО); *la póliza* — полис; *la aseguradora* — страховая компания.
+- *la autoescuela* (Исп.) — автошкола; *la escuela de manejo* (Лат. Ам.) — автошкола; *las prácticas* — практические занятия по вождению.
+- *el examen teórico* — теоретический экзамен; *el examen práctico*, в разговоре *el práctico* — экзамен по вождению. *aprobar* — сдать; *suspender* (Исп.), *reprobar* (Мексика) — не сдать. *Me han suspendido en el práctico.* — Я завалил вождение.
+- *canjear el carné* (Исп.) — обменять иностранные права на местные; *el canje* — обмен; *renovar el carné* — продлить права; *el permiso internacional de conducir* — международные права.
+- *el taller* — автосервис; *el mecánico* — механик; *la revisión* — плановое ТО; *cambiar el aceite* — поменять масло. *Llevo el coche al taller, hace un ruido raro.* — Отвезу машину в сервис, она странно шумит.
+
 ### Пешком по городу
 
 - Тротуар: *la acera* (Исп.) — тротуар. Варианты: *la vereda* (Аргентина, Чили, Перу) — тротуар, *la banqueta* (Мексика) — тротуар, *el andén* (Колумбия) — тротуар.
