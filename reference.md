@@ -3886,7 +3886,9 @@
 
 *Es la una; son las dos; a la una; a las dos*. 14:15 — *las dos y cuarto* (дня) или *las catorce y quince*. 14:30 — *las dos y media*. 14:45 — *las tres menos cuarto* или *las dos y cuarenta y cinco*. Для ясности: *de la mañana / de la tarde / de la noche*. *Dentro de media hora* — через полчаса; *hace media hora* — полчаса назад.
 
-### Количество без точного числа Даты, дни недели, месяцы, цены и телефоны собраны в [разделе 44](#время-даты-числа).
+### Количество без точного числа
+
+Даты, дни недели, месяцы, цены и телефоны собраны в [разделе 44](#время-даты-числа).
 
 *Mucho trabajo / mucha agua / muchos días / muchas dudas* — род и число от существительного. *Bastante dinero / bastantes problemas; demasiado ruido / demasiada gente*. *Gente* — единственное число: *la gente está*, не *la gente están*. *La mayoría de los vecinos vino / vinieron*: с названием группы и дополнением возможны оба согласования в зависимости от конструкции; не переносите это на обычное *la gente*.
 
