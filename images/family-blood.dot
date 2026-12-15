@@ -1,0 +1,37 @@
+digraph blood {
+  graph [label=<Линия ведёт от старшего поколения к младшему>, labelloc=b, fontsize=10, fontcolor="#293747", rankdir=TB, nodesep=0.3, ranksep=0.4, fontname="Arial", bgcolor="white", pad=0.2, newrank=true];
+  node  [shape=box, style="rounded", fontname="Arial", fontsize=11, color="#293747", fontcolor="#293747", margin="0.16,0.06"];
+  edge  [color="#293747", arrowhead=none];
+
+  ta [label=<<b>tatarabuelo / -a</b><br/>прапрадед / прапрабабка>];
+  ba [label=<<b>bisabuelo / -a</b><br/>прадед / прабабушка>];
+  ab [label=<<b>abuelo / abuela</b><br/>дедушка / бабушка>];
+  ta2 [label=<<b>tío abuelo / tía abuela</b><br/><font point-size="9">брат или сестра деда/бабушки</font><br/>двоюродный дед / бабушка>];
+  pa [label=<<b>padre / madre</b><br/>отец / мать>];
+  ti [label=<<b>tío / tía</b><br/><font point-size="9">брат или сестра родителя</font><br/>дядя / тётя>];
+  yo [label=<<b>YO</b><br/>я>, penwidth=2];
+  he [label=<<b>hermano / hermana</b><br/>брат / сестра>];
+  pr [label=<<b>primo / prima</b> (<b>primo hermano</b>)<br/><font point-size="9">ребёнок дяди или тёти</font><br/>двоюродный брат / сестра>];
+  pr2 [label=<<b>primo segundo / prima segunda</b><br/>троюродный брат / сестра>];
+  hi [label=<<b>hijo / hija</b><br/>сын / дочь>];
+  so [label=<<b>sobrino / sobrina</b><br/><font point-size="9">ребёнок брата или сестры</font><br/>племянник / племянница>];
+  ni [label=<<b>nieto / nieta</b><br/>внук / внучка>];
+  sn [label=<<b>sobrino nieto / -a nieta</b><br/>внучатый племянник / -ица>];
+  bn [label=<<b>bisnieto / -a</b><br/>правнук / правнучка>];
+  tn [label=<<b>tataranieto / -a</b><br/>праправнук / -внучка>];
+  pti [label=<<b>primo/-a del padre</b><br/>двоюродный дядя / тётя>, style="rounded,dashed"];
+
+  { rank=same; ab; ta2; }
+  { rank=same; pa; ti; pti; }
+  { rank=same; yo; he; pr; pr2; }
+  { rank=same; hi; so; }
+  { rank=same; ni; sn; }
+
+  ta -> ba -> ab -> pa -> yo -> hi -> ni -> bn -> tn;
+  ba -> ta2;
+  ab -> ti;
+  pa -> he;
+  ti -> pr;
+  ta2 -> pti -> pr2;
+  he -> so -> sn;
+}
