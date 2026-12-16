@@ -3456,7 +3456,7 @@
 | *el parte* — сводка, сообщение (*el parte meteorológico* — прогноз погоды) | *la parte* — часть |
 | *el pendiente* — серёжка | *la pendiente* — склон |
 | *el policía, el guía* — полицейский, гид | *la policía, la guía* — полиция, путеводитель (а также женщина-полицейский, женщина-гид) |
-| *el bolso* — сумка | *la bolsa* — пакет; биржа |
+| *el bolso* — сумка | *la bolsa* — пакет, сумка для покупок; биржа (см. [раздел 37](#cartera-bolso)) |
 | *el ramo* — букет | *la rama* — ветка |
 | *el fruto* — плод | *la fruta* — фрукты |
 | *el puerto* — порт | *la puerta* — дверь |
@@ -3519,6 +3519,28 @@
 | **ticket / tique** | кассовый чек в магазине (Испания) | *Si quieres devolverlo, necesitas el ticket.* — Если хочешь вернуть, нужен чек. В части Латинской Америки — *la boleta* (Чили, Перу) или *el comprobante* — чек, квитанция. |
 
 **Не путайте с *cheque*:** *el cheque* — банковский чек, бумажный платёжный документ, а не кассовый чек.
+
+### Cartera, monedero, bolso, bolsa: «кошелёк» и «сумка» {#cartera-bolso}
+
+В Испании удобно запомнить, что во что кладут: *Llevo la cartera en el bolso y el móvil en el bolsillo.* — Кошелёк я ношу в сумке, а телефон в кармане.
+
+| Слово | Что означает в Испании | Пример и перевод |
+|---|---|---|
+| **la cartera** | кошелёк, бумажник для денег, карт и документов | *Tengo el carné de conducir en la cartera.* — Водительские права у меня в кошельке. |
+| **la billetera** | бумажник для купюр, часто то же, что *la cartera* | *Sacó un billete de la billetera.* — Она достала купюру из бумажника. |
+| **el monedero** | кошелёк для мелочи | *Me quedan dos euros en el monedero.* — У меня в кошельке осталось два евро. |
+| **el tarjetero** | футляр для карт или визиток | *En este tarjetero caben seis tarjetas.* — В этот футляр помещается шесть карт. |
+| **el bolso** | сумка для личных вещей | *¿Dónde he dejado el bolso?* — Где я оставил сумку? |
+| **la bolsa** | пакет, сумка для покупок или спортивных вещей | *¿Quieres una bolsa?* — Тебе нужен пакет? *La toalla está en la bolsa de deporte.* — Полотенце в спортивной сумке. |
+| **el bolsillo** | карман | *Llevo las llaves en el bolsillo del abrigo.* — Ключи у меня в кармане пальто. |
+
+**Род и окончание.** Монета — *la moneda*, а кошелёк для монет — *el monedero*. Маленькая сумочка — *un bolsito*, карман — *un bolsillo*.
+
+**Как сказать «Кошелёк в сумке» в разных странах:**
+
+- Испания: *La cartera está en el bolso.*
+- Аргентина: *La billetera está en la cartera.* Здесь *cartera* часто означает дамскую сумку.
+- Мексика: *La cartera está en la bolsa.* Здесь *bolsa* может означать и дамскую сумку.
 
 ### Billete, entrada, boleto, pasaje: «билет»
 
