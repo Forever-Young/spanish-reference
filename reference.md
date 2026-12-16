@@ -1749,6 +1749,16 @@
 
 **Не путайте:** «Убери телефон со стола» — *Quita el móvil de la mesa*; «Достань телефон» — *Saca el móvil*. «Сними куртку» в Испании — *Quítate la chaqueta*; *Saca la chaqueta* значит «вынь куртку» (из шкафа, из сумки).
 
+### Cocinar / cocer / hervir: готовить, варить или кипятить {#cocinar-cocer}
+
+*Hoy cocino yo. Cuando hierva el agua, voy a cocer la pasta.* — Сегодня готовлю я. Когда вода закипит, я сварю макароны.
+
+- **Cocinar** — готовить еду. Способ можно не уточнять. *¿Te gusta cocinar?* — Ты любишь готовить?
+- **Cocer** — варить, доводить до готовности нагреванием. *Cuece los huevos durante diez minutos.* — Вари яйца десять минут. Значение шире варки в воде: *cocer al vapor* — готовить на пару, *cocer el pan* — выпекать хлеб.
+- **Hervir** — кипеть или кипятить. *La leche hierve.* — Молоко кипит. *Hierve la leche.* — Вскипяти молоко. О продуктах в кипящей воде тоже можно сказать *hervir*: *hervir las patatas* — отварить картошку.
+
+**Hacer la cena** и **preparar la cena** — приготовить ужин. Оба глагола подходят и для блюд, которые не нужно нагревать. *Tú haces la salsa y yo preparo la ensalada.* — Ты сделаешь соус, а я приготовлю салат.
+
 ### Oír / escuchar и ver / mirar: восприятие и внимание
 
 **Oír / ver** часто сообщают о том, что слышно или видно; **escuchar / mirar** — о направленном внимании. В реальной речи значения частично пересекаются: не объявляйте каждый такой случай ошибкой.
