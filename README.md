@@ -4,7 +4,7 @@
 
 Читать онлайн: **[spanish.f-y.name](https://spanish.f-y.name/)**
 
-Справочник подготовлен с помощью искусственного интеллекта и может содержать ошибки: носитель языка текст не проверял. Если нашли ошибку, напишите на [support+spanish@f-y.name](mailto:support+spanish@f-y.name) или сообщите о ней в [issues](https://github.com/Forever-Young/spanish-reference/issues).
+Справочник подготовлен с помощью искусственного интеллекта и может содержать ошибки: носитель языка текст не проверял. Сообщить об ошибке можно [в issues](https://github.com/Forever-Young/spanish-reference/issues) или [письмом](mailto:support+spanish@f-y.name).
 
 Справочник регулярно обновляется.<br>
 Текущая версия и дата последнего обновления:
