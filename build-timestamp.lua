@@ -1,7 +1,6 @@
 -- Add the build time below the first document title, without changing the source.
 local inserted = false
 local RELEASES_URL = 'https://github.com/Forever-Young/spanish-reference/releases'
-local RELEASES_TEXT = 'github.com/Forever-Young/spanish-reference/releases'
 function Header(header)
   if header.level ~= 1 or inserted then
     return nil
@@ -22,8 +21,8 @@ function Header(header)
   return {
     header,
     pandoc.Div({pandoc.Para({
-      pandoc.Str('Версия ' .. version .. ' · ' .. timestamp .. ' · история изменений: '),
-      pandoc.Link({pandoc.Str(RELEASES_TEXT)}, RELEASES_URL)
+      pandoc.Str('Версия ' .. version .. ' · ' .. timestamp .. ' · '),
+      pandoc.Link({pandoc.Str('история изменений')}, RELEASES_URL)
     })},
       pandoc.Attr('', {'build-timestamp'}))
   }
