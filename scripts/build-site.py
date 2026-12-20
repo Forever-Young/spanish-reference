@@ -90,7 +90,9 @@ THEME = read("site-theme.html")
 
 def meta_description(fragment: str, limit: int = 155) -> str:
     """First paragraph of a section as plain text, cut at a word boundary."""
-    m = re.search(r"<p[ >].*?</p>", fragment, re.S)
+    # Skip side blocks (drill links and the like): they are not the section's text.
+    body = re.sub(r'<div class="(?:drill|ai-note)">.*?</div>', "", fragment, flags=re.S)
+    m = re.search(r"<p[ >].*?</p>", body, re.S)
     text = html.unescape(re.sub(r"<[^>]+>", "", m.group(0))) if m else ""
     text = re.sub(r"\s+", " ", text).strip()
     if len(text) <= limit:
