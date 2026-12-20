@@ -248,7 +248,8 @@ def main() -> None:
 
     for idx, ((_, n, _, _), frag) in enumerate(zip(sections, fragments)):
         frag = retarget(frag, page_name(n))
-        frag = frag.replace("<h2 ", '<h2 data-pagefind-meta="title" ', 1)
+        # The section title is the page's main heading on its own page.
+        frag = re.sub(r"<h2 ([^>]*)>(.*?)</h2>", r'<h1 class="section-title" data-pagefind-meta="title" \1>\2</h1>', frag, count=1, flags=re.S)
         (OUT / page_name(n)).write_text(section_page(sections, idx, frag), encoding="utf-8")
 
     # Index italicized and bold examples in the target language
