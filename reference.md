@@ -3445,7 +3445,7 @@
 
 ### Уменьшительные: -ito / -ita и другие
 
-Главный суффикс — **-ito / -ita**: *casa → casita, perro → perrito, hora → ratito*. Он передаёт не только малый размер, но и нежность, смягчение просьбы, иногда иронию.
+Главный суффикс — **-ito / -ita**: *casa → casita, perro → perrito, rato → ratito*. Он передаёт не только малый размер, но и нежность, смягчение просьбы, иногда иронию.
 
 | Форма | Пример и перевод |
 |---|---|
@@ -5151,7 +5151,6 @@
 | **a partir de ahora / de ahora en adelante / de aquí en adelante** | с этого момента | *De ahora en adelante, cocino yo.* — Отныне готовлю я. |
 | **últimamente** | в последнее время | *Últimamente estás muy susceptible.* — В последнее время ты очень обидчив. |
 | **dentro de / en + срок** | через… | *Te llamo dentro de una hora.* — Позвоню через час. *Salgo en diez minutos.* — Выхожу через десять минут. |
-| **un rato / un ratillo** | некоторое время, немного | *Espera un ratillo.* — Подожди немного. *Voy a tardar un rato.* — Мне ещё надо время. |
 | **más adelante / más tarde** | позже | *Eso lo hablamos más adelante.* — Это обсудим позже. |
 | **cuanto antes / lo antes posible** | как можно скорее | *Contesta lo antes posible.* — Ответь как можно скорее. |
 | **de la noche a la mañana / de un día para otro** | внезапно, за одну ночь | *Se hizo famoso de la noche a la mañana.* — Он прославился в одночасье. |
@@ -5176,6 +5175,36 @@
 - Уменьшительное *ahoritita* — «буквально сию минуту» или «когда-нибудь потом», по интонации.
 
 Если важно знать срок, переспросите: *¿Ahorita ahorita o más tarde?* — Прямо сейчас или попозже? В Испании *ahorita* не говорят.
+
+### Выражения с «rato»
+
+Сравните три ответа на вопрос «Когда?». **Hace un rato** — немного назад, **dentro de un rato** — через некоторое время, а **al rato** — спустя какое-то время после уже названного события.
+
+- *Salió hace un rato.* — Он недавно вышел.
+- *Volverá dentro de un rato.* — Он скоро вернётся.
+- *Salió y al rato volvió.* — Он вышел и через некоторое время вернулся.
+
+**Как долго и как часто?**
+
+| Выражение | Значение | Пример |
+|---|---|---|
+| **un rato** | некоторое время | *Voy a tardar un rato.* — Мне понадобится немного времени. |
+| **un ratito / un ratillo** [разг.] | совсем немного | *Espera un ratillo.* — Подожди чуток. |
+| **llevar un rato + герундий** | уже какое-то время что-то делать | *Llevo un rato buscándote.* — Я тебя уже давно ищу. |
+| **todo el rato** | всё время, без перерыва | *Habló todo el rato.* — Он говорил без умолку. |
+| **a ratos** | временами, с перерывами | *Solo puedo leer a ratos.* — Могу читать только урывками. |
+| **de rato en rato** | время от времени | *De rato en rato miraba el reloj.* — Время от времени она поглядывала на часы. |
+| **a cada rato / cada rato** | то и дело | *Se me corta la llamada a cada rato.* — У меня то и дело обрывается связь. |
+
+В Испании часто говорят *todo el rato* — «всё время». Во многих странах Латинской Америки в этом значении привычнее *todo el tiempo*. Вариант *cada rato* без *a* особенно характерен для Латинской Америки.
+
+**Как прошло время?**
+
+- **Pasar un buen rato** — хорошо провести время. *Pasamos un buen rato jugando a las cartas.* — Мы отлично провели время за картами.
+- **Pasar un mal rato** — пережить неприятные минуты. *Pasé un mal rato en la entrevista.* — На собеседовании мне пришлось несладко.
+- **Matar el rato** — убить время. *Hicimos un crucigrama para matar el rato.* — Чтобы убить время, мы разгадали кроссворд.
+
+**Para rato** [разг.] — «надолго». *Tenemos comida para rato.* — Еды нам надолго хватит. *Esto va para rato.* — Это ещё надолго.
 
 ### Погода
 
