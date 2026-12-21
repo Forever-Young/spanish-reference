@@ -1909,6 +1909,8 @@
 - «Тебе холодно?» — *¿Tienes frío?* «Мне холодно» — обычно *Tengo frío*; *Siento frío* говорит о самом ощущении. *Me siento frío* в этом смысле не говорят.
 - *Siento que no viene* — «Я чувствую, что он не придёт»; *Siento que no venga* — «Жаль, что он не придёт». Наклонение меняет значение (см. [раздел 13](#выбор-наклонения)).
 
+Как извиняться и говорить о сожалении (*lo siento, lamentar, arrepentirse*), — в [разделе 49](#извинения-и-сожаление).
+
 ### Parecer / parecerse: казаться или быть похожим {#parecer-parecerse}
 
 *Parecer* — как что-то выглядит или кажется говорящему. *Parecerse a* — сходство двух людей или вещей. Конструкция *me parece* устроена как *gustar* ([раздел 9](#глаголы-типа-gustar)).
@@ -3844,7 +3846,7 @@
 - **Просьба:** *¿Podría ayudarme?* — Не могли бы вы мне помочь? *¿Le importaría abrir la ventana?* — Вы не будете против открыть окно? *Quería pedirle un favor.* — Я хотел попросить вас об одолжении. (Imperfecto вежливости: *quería, venía, necesitaba*.)
 - **Сослагательное вежливости:** *Quisiera una mesa para dos.* — Мне бы столик на двоих.
 - **Спасибо:** *Gracias / muchas gracias / muchísimas gracias / se lo agradezco mucho*. Ответ: *de nada, no hay de qué, a usted* (формально), [разг.] *no hay problema*.
-- **Извинения:** *perdón* (если задел, переспросить), *disculpe / disculpa* (обратить внимание: *Disculpe, ¿sabe dónde está el baño?*), *lo siento* (искренне жаль).
+- **Извинения:** *perdón* (если задел, переспросить), *disculpe / disculpa* (обратить внимание: *Disculpe, ¿sabe dónde está el baño?*), *lo siento* (искренне жаль). Подробнее — в [разделе 49](#извинения-и-сожаление).
 - **Приветствие и прощание:** *buenos días* (до обеда; в Испании обед нередко в 14–15 часов, поэтому *buenos días* могут говорить и в начале третьего), *buenas tardes* (до наступления темноты, примерно до 20:00), *buenas noches*; *buenas* — короткое «добрый (день / вечер)» в любое время суток; *hola* — нейтрально; *hasta luego, hasta pronto, adiós*.
 - **Обращение:** *señor / señora / señorita*; *don / doña + имя* — уважительно к старшим: *doña Carmen*. В Испании *señorita* сегодня звучит старомодно.
 
@@ -5093,6 +5095,48 @@
 | **con miras a** | с прицелом на, с целью | *Estudio inglés con miras a trabajar fuera.* — Учу английский с прицелом на работу за границей. |
 
 Существительное *la mira* — «прицел»: *la mira telescópica* — оптический прицел. Отсюда *con miras a* и *poner la mira en algo* — нацелиться на что-то: *Ha puesto la mira en ese puesto.* — Он нацелился на эту должность.
+
+### Извиниться и пожалеть о сделанном {#извинения-и-сожаление}
+
+По-русски «извините» подходит почти всегда, а в испанском выбор слова зависит от того, что произошло:
+
+| Фраза | Когда говорят | Пример и перевод |
+|---|---|---|
+| **Perdón.** / **Perdona.** / **Perdone.** | задели, перебили, мелкая неловкость; *perdona* — на «ты», *perdone* — на «вы» | *Perdón, no te había visto.* — Извини, я тебя не заметил. |
+| **Disculpa.** / **Disculpe.** | то же и чтобы обратиться к незнакомому; особенно часто в Латинской Америке | *Disculpe la molestia.* — Извините за беспокойство. |
+| **Lo siento.** | искренне жаль: своя вина, отказ, чужая беда | *Se me ha roto tu taza. Lo siento mucho.* — Я нечаянно разбил твою чашку. Мне очень жаль. |
+| **Lo lamento.** | то же, но официальнее | *Lo lamento, no quedan plazas.* — Сожалею, мест не осталось. |
+
+Чтобы назвать причину, *lo* убирают и продолжают фразу:
+
+| Модель | Смысл | Пример и перевод |
+|---|---|---|
+| **sentir / lamentar + инфинитив** | жаль о том, что я делаю сейчас | *Siento molestarte.* — Прости, что беспокою. *Lamento darle esta noticia.* — Сожалею, что приходится сообщать вам эту новость. |
+| **sentir / lamentar + haber + причастие** | жаль о том, что уже сделано | *Siento haberte gritado.* — Прости, что я на тебя накричал. *Lamentamos no haber avisado antes.* — Сожалеем, что не предупредили раньше. |
+| **sentir / lamentar + существительное** | жаль о событии | *Siento el retraso.* — Простите за опоздание. *Siento lo de ayer.* — Прости за вчерашнее. |
+| **sentir / lamentar + que + Subjuntivo** | жаль о том, что делает или что случилось с другим | *Siento que te hayas perdido la fiesta.* — Жаль, что ты пропустил праздник. |
+| **perdón por + инфинитив / существительное** | извинение за поступок | *Perdón por no contestar.* — Извини, что не отвечал. *Perdona por el lío.* — Прости за путаницу. |
+
+**Arrepentirse de** — раскаиваться, жалеть о собственном решении. Глагол всегда с *me, te, se* и с предлогом *de*; в настоящем времени *e* меняется на *ie*: *me arrepiento, te arrepientes, se arrepiente, nos arrepentimos, os arrepentís, se arrepienten*.
+
+- *Me arrepiento de haber vendido la bici.* — Жалею, что продал велосипед.
+- *No me arrepiento de nada.* — Я ни о чём не жалею.
+- *Piénsalo bien, que luego te vas a arrepentir.* — Подумай хорошенько, а то потом пожалеешь.
+
+**«Надо было…», «зря я…»** — о прошлом, которое уже не изменить:
+
+- **Ojalá (no) + Pluscuamperfecto de Subjuntivo:** *Ojalá le hubiera hecho caso.* — Надо было мне его послушать. *Ojalá no hubiera abierto ese correo.* — Лучше бы я не открывал то письмо.
+- **Debería / tendría que + haber + причастие:** *Debería haberte llamado.* — Мне следовало тебе позвонить. *No tendría que haber dicho eso.* — Зря я это сказал.
+
+**Соболезнования:** *Siento mucho tu pérdida.* — Соболезную твоей утрате. *Te acompaño en el sentimiento.* — Прими мои соболезнования. *Mi más sentido pésame.* — Мои глубочайшие соболезнования (официально).
+
+**Не путайте:**
+
+- *Lo siento* и *me arrepiento* не взаимозаменяемы: *Siento haberme ido, pero no me arrepiento.* — Мне жаль, что я ушёл, но я не раскаиваюсь.
+- «Прости, что опоздал» — *Siento llegar tarde* (вы только что вошли) или *Siento haber llegado tarde* (об этом говорят позже).
+- *Lo siento que…* не говорят: либо *Lo siento*, либо *Siento que…* с Subjuntivo. После *siento que* индикатив значит «чувствую»: см. [раздел 19](#sentir-sentirse).
+
+Как ответить на извинение, — в следующем подразделе.
 
 ### Когда что-то пошло не так
 
