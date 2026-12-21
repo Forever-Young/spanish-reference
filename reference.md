@@ -1778,6 +1778,8 @@
 
 В Indefinido *supe* часто означает получение знания, а *conocí* — первое знакомство; в Imperfecto *sabía / conocía* описывают имевшееся знание или знакомство.
 
+**Saber или poder?** *Saber + инфинитив* означает «уметь», а *poder + инфинитив* может указывать на возможность в конкретной ситуации. *Sé conducir, pero hoy no puedo porque me he dejado las gafas en casa.* — Я умею водить, но сегодня не могу, потому что забыл очки дома.
+
 ### Aprender / estudiar / enseñar: учить, учиться и преподавать {#aprender-estudiar-ensenar}
 
 Русское «учить» покрывает три испанских глагола. Спросите себя, кто получает знания и о каком процессе речь. Тот, кто сам осваивает навык или материал, — *aprender*; тот, кто занимается, учится в учебном заведении, сидит над книгами, — *estudiar*; тот, кто передаёт знания другому, — *enseñar*.
@@ -1904,7 +1906,7 @@
 **Не путайте:**
 
 - «Я чувствую себя лучше» — *Me siento mejor*; без *me* фраза не работает.
-- «Мне холодно» — обычно *Tengo frío*; *Siento frío* говорит о самом ощущении. *Me siento frío* в этом смысле не говорят.
+- «Тебе холодно?» — *¿Tienes frío?* «Мне холодно» — обычно *Tengo frío*; *Siento frío* говорит о самом ощущении. *Me siento frío* в этом смысле не говорят.
 - *Siento que no viene* — «Я чувствую, что он не придёт»; *Siento que no venga* — «Жаль, что он не придёт». Наклонение меняет значение (см. [раздел 13](#выбор-наклонения)).
 
 ### Parecer / parecerse: казаться или быть похожим {#parecer-parecerse}
@@ -2607,6 +2609,10 @@
 
 ### Pero / sino / sino que
 
+::: {.drill}
+**Потренироваться:** выбор между pero, sino, sino que и si no — [drills.f-y.name/es/pero-sino](https://drills.f-y.name/es/pero-sino).
+:::
+
 **Pero** добавляет противопоставление, сохраняя первую мысль. **Sino** после отрицания отвергает один вариант и заменяет его другим: «не X, а Y». Перед отдельным предложением с личной формой глагола обычно нужно **sino que**.
 
 - *Es pequeño, pero cómodo.* — Он маленький, но удобный. Маленький — действительно так.
@@ -2716,7 +2722,7 @@
 | **pensar en** — думать о | *Estoy pensando en las vacaciones.* — Думаю об отпуске. *Pienso viajar* — собираюсь путешествовать; *¿qué piensas de esto?* — что ты об этом думаешь? (мнение). |
 | **depender de** | *Depende del precio.* — Зависит от цены. *Todo depende de que nos den permiso.* — Всё зависит от того, дадут ли разрешение. |
 | **soñar con** | *Sueño con vivir cerca del mar.* — Мечтаю жить у моря. *He soñado contigo.* — Ты мне приснился. |
-| **acordarse de / recordar** | *Me acuerdo de tu nombre = Recuerdo tu nombre.* — Помню твоё имя. *Recuérdame que compre leche.* — Напомни мне купить молоко. |
+| **acordarse de / recordar** | *Me acuerdo de tu nombre = Recuerdo tu nombre.* — Помню твоё имя. *¿Te acuerdas de que mañana no hay clase? = ¿Recuerdas que mañana no hay clase?* — Ты помнишь, что завтра занятий нет? Перед *que* у *acordarse* сохраняется *de*. *Recuérdame que compre leche.* — Напомни мне купить молоко. |
 | **olvidarse de / olvidar** | *Me olvidé de la cita = Olvidé la cita.* — Забыл о встрече. Также *se me olvidó la cita* — встреча вылетела из головы. |
 | **darse cuenta de** | *Me di cuenta de que faltaba una página.* — Я заметил, что не хватает страницы. |
 | **dar cuenta de** — не путать с *darse cuenta de* | Книжное: отчитаться, сообщить о чём-то, засвидетельствовать: *El informe da cuenta de los resultados del año.* — В отчёте приводятся итоги года. *Dio cuenta de lo ocurrido a la dirección.* — Он / она доложил(а) руководству о случившемся. Без *se* и без смысла «осознать»: *darse cuenta de* — «заметить, понять» (*Me di cuenta del error.* — Я заметил ошибку). Также *dar cuenta de algo* [разг.] — расправиться с едой: *Dimos cuenta de la paella en diez minutos.* — Мы за десять минут умяли паэлью. |
@@ -2945,6 +2951,10 @@
 ::: {.time-expressions-section}
 
 ### Hace, desde hace, desde, a partir de, durante: время и точка отсчёта
+
+::: {.drill}
+**Потренироваться:** когда и как долго — hace, desde и desde hace — [drills.f-y.name/es/hace-desde](https://drills.f-y.name/es/hace-desde).
+:::
 
 Главное — различать **момент события**, **начало периода** и **длительность**. Русское «два года» в разных фразах требует разных испанских конструкций.
 
