@@ -607,6 +607,18 @@
 - *Ayer jugué allí una hora y después volví a casa.* — Вчера я поиграл там час, а потом вернулся домой.
 - *Mientras leía, sonó el teléfono.* — Пока я читал, зазвонил телефон (*leía* — фон, *sonó* — событие).
 
+| Что говорим | Imperfecto | Indefinido |
+|---|---|---|
+| **Привычка или один раз** | *Los sábados comíamos en casa de mi tía.* — По субботам мы обедали у тёти. | *El sábado comimos en casa de mi tía.* — В субботу мы пообедали у тёти. |
+| **Процесс или то, что его прервало** | *A las nueve todavía trabajaba.* — В девять я ещё работал. | *A las nueve se fue la luz.* — В девять отключили свет. |
+| **Описание или цепочка событий** | *El hotel era viejo y olía a madera.* — Гостиница была старая, в ней пахло деревом. | *Entró, dejó las llaves y se sentó.* — Он вошёл, положил ключи и сел. |
+| **Состояние или перемена** | *Estaba cansada y tenía sueño.* — Я устала и хотела спать. | *De pronto se puso nerviosa.* — Вдруг она занервничала. |
+| **Возраст** | *Tenía diez años.* — Мне было десять лет. | *Cumplí diez años.* — Мне исполнилось десять. |
+| **Время на часах** | *Eran las cinco. Era la una.* — Было пять часов. Был час. | *Dieron las cinco.* — Пробило пять. |
+| **Срок** | *Vivía en Vigo cuando nos conocimos.* — Я жил в Виго, когда мы познакомились. | *Viví tres años en Vigo.* — Я прожил в Виго три года. |
+
+**Возраст и время на часах** в рассказе о прошлом стоят в Imperfecto: это фон, а не событие. *Tenía veinte años cuando llegué a Madrid.* — Мне было двадцать, когда я приехал в Мадрид. *Eran las tres cuando me desperté.* — Было три часа, когда я проснулся.
+
 :::
 
 ::: {.comparison}
