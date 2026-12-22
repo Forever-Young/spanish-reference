@@ -94,7 +94,7 @@
 | **-go** | *hago, pongo, salgo, tengo, vengo, digo, oigo, traigo, caigo, valgo*. Учите как одно семейство по форме yo, хотя изменения внутри основы разные. |
 | **-zco** | *conocer → conozco; parecer → parezco; ofrecer → ofrezco; crecer → crezco; conducir → conduzco; traducir → traduzco*. Частая модель у глаголов на гласную + *-cer / -cir*. |
 | **-oy** | *soy, estoy, voy, doy*: четыре короткие частые формы удобно учить вместе. |
-| **Отдельные** | *caber → quepo; saber → sé; ver → veo; haber → he*. Запоминайте с фразой: *No quepo; no sé; ya veo; he comido*. |
+| **Отдельные** | *caber → quepo; saber → sé; ver → veo; haber → he*. Запоминайте с фразой: *No quepo; no sé; ya veo; he comido* — «не помещаюсь; не знаю; вижу; я поел». |
 
 :::
 
@@ -303,7 +303,7 @@
 | vosotros / -as | vais a hablar |
 | ellos / ellas / ustedes | van a hablar |
 
-### 7. Futuro Compuesto / Perfect (Будущее завершенное время) {level=B2}
+### 7. Futuro Compuesto / Perfecto (Будущее завершенное время) {level=B2}
 
 Действие, которое завершится к определенному моменту в будущем.
 
@@ -323,7 +323,7 @@
 
 - **Правило образования:** та же основа инфинитива (включая нерегулярные *har-*, *tendr-*), что и у Futuro Simple, но с окончаниями: *-ía, -ías, -ía, -íamos, -íais, -ían* (*comería, comerías…*).
 
-### 9. Condicional Compuesto / Perfect (Составное условное время) {level=B2}
+### 9. Condicional Compuesto / Perfecto (Составное условное время) {level=B2}
 
 Действие, которое могло бы произойти в прошлом, но не произошло.
 
@@ -478,7 +478,7 @@
 | **nada más + инфинитив** | как только | *Nada más verla, la reconocí.* — Я узнал её, как только увидел. |
 | **antes de / después de** | до, после | *Lávate las manos antes de comer.* — Помой руки перед едой. |
 | **de + инфинитив** | если | *De haberlo sabido, no habría venido.* — Знал бы я, не пришёл бы. *De seguir así, no llegaremos.* — Если так пойдёт дальше, мы не успеем. |
-| **con + инфинитив** | достаточно, стоит только | *Con llamar un día antes, basta.* — Достаточно позвонить за день. |
+| **con + инфинитив** | достаточно, стоит только | *Con llamar un día antes basta.* — Достаточно позвонить за день. |
 | **por + инфинитив** | потому что | *Me perdí el principio por llegar tarde.* — Я пропустил начало, потому что опоздал. |
 | **sin + инфинитив** | не сделав | *Se fue sin despedirse.* — Он ушёл не попрощавшись. |
 | **hasta + инфинитив** | пока не | *No pararé hasta conseguirlo.* — Не остановлюсь, пока не добьюсь. |
@@ -490,7 +490,7 @@
 ### 17. Gerundio (Герундий) {level=A2}
 
 - Деепричастие на *-ando* (*-ar*) и *-iendo* (*-er / -ir*). Отвечает на вопрос «что делая?». Регулярные: *hablando, comiendo, viviendo*.
-- **Особенности:** глаголы на *-er / -ir* с корневой гласной меняют её: *durmiendo, pidiendo*. Выпадение *e / i* пишется через *y*: *leyendo, oyendo*. Сложный герундий: *habiendo hablado*.
+- **Особенности:** глаголы на *-ir* с чередованием в корне меняют гласную (*e → i, o → u*): *pidiendo, durmiendo*; так же *poder → pudiendo*. Между гласными вместо *-iendo* пишется *-yendo*: *leyendo, oyendo*; от *ir* — *yendo*. Сложный герундий: *habiendo hablado*.
 
 ### Когда герундий не подходит {#ошибки-герундия level=B2}
 
@@ -534,10 +534,10 @@
 
 | Употребление | Согласование | Пример |
 |---|---|---|
-| С *haber* в сложных временах | Не меняется | *He cerrado la puerta*; *Hemos cerrado las puertas* |
-| С *estar* для состояния или результата | С подлежащим | *La puerta está cerrada*; *Las puertas están cerradas* |
-| С *ser* в страдательном залоге | С подлежащим | *La puerta fue cerrada*; *Las puertas fueron cerradas* |
-| Как определение при существительном | С существительным | *un libro escrito*; *unas cartas escritas* |
+| С *haber* в сложных временах | Не меняется | *He cerrado la puerta* — я закрыл дверь; *Hemos cerrado las puertas* — мы закрыли двери |
+| С *estar* для состояния или результата | С подлежащим | *La puerta está cerrada* — дверь закрыта; *Las puertas están cerradas* — двери закрыты |
+| С *ser* в страдательном залоге | С подлежащим | *La puerta fue cerrada* — дверь закрыли; *Las puertas fueron cerradas* — двери закрыли |
+| Как определение при существительном | С существительным | *un libro escrito* — написанная книга; *unas cartas escritas* — написанные письма |
 
 Формы на примере *cerrado*: мужской ед. ч. — *cerrado*, женский ед. ч. — *cerrada*, мужской мн. ч. — *cerrados*, женский мн. ч. — *cerradas*. Неправильные причастия также согласуются в этих употреблениях: *abierto / abierta / abiertos / abiertas*.
 
@@ -551,9 +551,9 @@
 | resolver | resuelto | romper | roto |
 | ver | visto | volver | vuelto |
 
-**Производные берут ту же форму:** *descubrir → descubierto, cubrir → cubierto, describir → descrito, deshacer → deshecho, satisfacer → satisfecho, componer → compuesto, suponer → supuesto, proponer → propuesto, devolver → devuelto, revolver → revuelto, prever → previsto, predecir → predicho, contradecir → contradicho*. Исключение — *bendecir* и *maldecir*: *bendecido, maldecido* (у *bendito, maldito* — прилагательные).
+**Производные берут ту же форму:** *descubrir → descubierto, cubrir → cubierto, describir → descrito, deshacer → deshecho, satisfacer → satisfecho, componer → compuesto, suponer → supuesto, proponer → propuesto, devolver → devuelto, revolver → revuelto, prever → previsto, predecir → predicho, contradecir → contradicho*. Исключение — *bendecir* и *maldecir*: *bendecido, maldecido* (*bendito, maldito* — прилагательные).
 
-**Две формы:** у некоторых глаголов есть и правильное, и неправильное причастие. *Freír → freído / frito* (*he freído un huevo*, *huevo frito*); *imprimir → imprimido / impreso* (*he imprimido el texto*, *un texto impreso*). Чаще всего короткая форма уходит в роль прилагательного.
+**Две формы:** у некоторых глаголов есть и правильное, и неправильное причастие. *Freír → freído / frito* (*he freído un huevo*, *huevo frito*); *imprimir → imprimido / impreso* (*he imprimido el texto*, *un texto impreso*). В сложных временах верны обе формы (*he freído / he frito*), а как прилагательное употребляется короткая.
 
 **Проверка себя:** *¿Has abierto la ventana?* — Ты открыл окно? *La ventana está abierta.* — Окно открыто. *Han vuelto muy cansados.* — Они вернулись очень уставшими. *Lo he visto en la tele.* — Я видел это по телевизору.
 
@@ -585,7 +585,7 @@
 |---|---|
 | **sal** | «Выйди!» (*salir*, tú) или «соль»: *Sal de aquí* / *Pon sal* |
 | **vino** | «Он / она пришёл(ла)» (*venir*, Indefinido) или «вино»: *Vino ayer* / *Bebió vino* |
-| **como** | «Я ем» (*comer*) или «как / подобно»: *Como arroz* / *Hazlo como yo*; **cómo** с ударением — «как?» |
+| **como** | «Я ем» (*comer*) или «как / подобно»: *Como arroz* — «я ем рис» / *Hazlo como yo* — «сделай как я»; **cómo** с ударением — «как?» |
 | **para** | «Он / она останавливается» или «Остановись!» (*parar*); также предлог «для / чтобы»: *Para aquí* / *Es para ti* |
 | **nada** | «Он / она плавает» или «Плавай!» (*nadar*); также «ничего»: *Nada bien* / *No veo nada* |
 | **llama** | «Он / она звонит» или «Позвони!» (*llamar*); также «пламя» и «лама»: *Llama a Ana* / *La llama arde* |
@@ -601,7 +601,7 @@
 | **echo / hecho** | *Echo* — *echar*, yo («кладу / бросаю»); *hecho* — причастие от *hacer* (*he hecho* — «я сделал»). |
 | **ves / vez** | *Ves* — *ver*, tú («видишь»); *vez* — «раз» (*otra vez*). |
 | **tuvo / tubo** | *Tuvo* — *tener*, Indefinido, él/ella/usted; *tubo* — «труба / трубка». |
-| **ha / a / ah** | *Ha* — *haber* (*ha llegado*); *a* — предлог (*voy a casa*); *ah* — междометие. |
+| **ha / a / ah** | *Ha* — *haber* (*ha llegado* — он приехал); *a* — предлог (*voy a casa* — иду домой); *ah* — междометие. |
 | **hay / ahí / ay** | *Hay* — «есть / имеется»; *ahí* — «там»; *ay* — «ай!». |
 | **he / eh** | *He* — *haber*, yo (*he visto*); *eh* — междометие. |
 | **dé / de** | *Dé* — Subjuntivo от *dar* («чтобы дал(а)») или приказ для usted («дайте»); *de* — предлог «из / от / о». |
@@ -633,7 +633,7 @@
 | **Pretérito Imperfecto** | *siempre, a menudo, antes, de niño, cuando era joven, cada verano, mientras* | *De niño veraneaba en la costa.* — В детстве я проводил лето на побережье. |
 | **Futuro Simple / ir a** | *mañana, pasado mañana, la semana que viene, el año que viene, dentro de dos semanas, algún día, pronto* | *Pasado mañana te llamaré.* — Послезавтра я тебе позвоню. |
 
-Маркер подсказывает, но не решает: *hoy* допускает и *Perfecto* (*hoy he comido*), и *Indefinido* (*hoy comí*, особенно в Латинской Америке — [раздел 46](#латиноамериканский-испанский)), а *siempre* бывает и с *Indefinido* (*siempre fue amable* — он всегда был любезен, о закончившемся периоде). Разбирайте смысл: завершённое событие, фон, связь с настоящим.
+Маркер подсказывает, но не решает: *hoy* допускает и *Perfecto* (*hoy he comido* — «сегодня я поел»), и *Indefinido* (*hoy comí* — то же, особенно в Латинской Америке — [раздел 46](#латиноамериканский-испанский)), а *siempre* бывает и с *Indefinido* (*siempre fue amable* — он всегда был любезен, о закончившемся периоде). Разбирайте смысл: завершённое событие, фон, связь с настоящим.
 
 ::: {.comparison}
 
@@ -778,7 +778,7 @@
 | Прекращение | **dejar de + inf.** | *Dejó de llover.* — Дождь перестал. |
 | Итог после усилий | **acabar + gerundio / acabar por + inf.** | *Acabó aceptando.* — В конце концов он / она согласился(лась). |
 
-**Estar + gerundio и обычное Presente.** По-русски «я читаю» подходит и для «сейчас», и для «вообще»; по-испански различаются: *Leo mucho* — «Я много читаю» (вообще), *Estoy leyendo* — «Я сейчас читаю». Для регулярного действия *estar + gerundio* не используют: *Trabajo en un banco*, не *Estoy trabajando en un banco* (если только это не временная ситуация: *Estoy trabajando en un banco este verano* — «Этим летом я работаю в банке»).
+**Estar + gerundio и обычное Presente.** По-русски «я читаю» подходит и для «сейчас», и для «вообще»; по-испански различаются: *Leo mucho* — «Я много читаю» (вообще), *Estoy leyendo* — «Я сейчас читаю». Для регулярного действия *estar + gerundio* не используют: *Trabajo en un banco* («я работаю в банке»), не *Estoy trabajando en un banco* (если только это не временная ситуация: *Estoy trabajando en un banco este verano* — «Этим летом я работаю в банке»).
 
 **Andar и venir + gerundio.** *Andar + gerundio* — действие, которое повторяется или ходит «вокруг»: *Anda diciendo que no viene.* — Он (она) ходит и говорит, что не придёт. Часто с оттенком «непонятно зачем». *Venir + gerundio* — действие развивалось и дошло до сегодняшнего момента: *Vengo diciéndolo hace meses.* — Я говорю об этом уже несколько месяцев.
 
@@ -925,7 +925,7 @@
 
 **«Подстричься» и «починить телефон».** По-русски мы говорим «я подстригся», хотя стриг парикмахер. По-испански чаще просто: *Me he cortado el pelo* — Я подстригся. Это не значит, что вы стриглись сами: контекст решает. Уточнение *me lo he cortado yo* — я сам себя подстриг. Так же *Me arreglaron el móvil* — Мне починили телефон.
 
-**Ловушка:** ❌ *Me hizo a llorar* — после *hacer* предлога нет. ✔ *Me hizo llorar* — Он довёл меня до слёз. Предлог *a* бывает только в латиноамериканском *mandar a + inf.*
+**Ловушка:** ❌ *Me hizo a llorar* — после *hacer* предлога нет. ✔ *Me hizo llorar* — Он довёл меня до слёз. Предлог *a* бывает с *mandar*: в значении «послать» — везде (*Lo mandé a comprar pan* — Я послал его за хлебом), в значении «отдать сделать» — в Латинской Америке.
 
 
 :::
@@ -953,13 +953,13 @@
 
 - **Глагол согласуется с тем, что нравится, а не с человеком:** *Me gusta el pan; me gustan los churros.* — Мне нравится хлеб; мне нравятся чуррос. Инфинитив и придаточное с *que* считаются единственным числом: *Me gusta cantar; me gusta que cantes.* — Мне нравится петь; мне нравится, что ты поёшь.
 - **Человек в роли «кому» — всегда *me, te, le…*.** Форма *a Marta* добавляется, но не заменяет местоимение: *A Marta le gusta el jazz.* — Марте нравится джаз. Без *le* фраза неверна: ❌ *A Marta gusta el jazz*.
-- **Форма *a mí, a ti…* нужна для контраста или уточнения:** *A mí me gusta el té, pero a él le gusta el café.* — Мне нравится чай, а ему кофе. *¿Y a ti?* — А тебе? *A usted le gusta, ¿verdad?* — Вам нравится, правда? Без контраста *a mí* лишнее: *Me gusta el té.*
+- **Форма *a mí, a ti…* нужна для контраста или уточнения:** *A mí me gusta el té, pero a él le gusta el café.* — Мне нравится чай, а ему кофе. *¿Y a ti?* — А тебе? *A usted le gusta, ¿verdad?* — Вам нравится, правда? Без контраста *a mí* лишнее: *Me gusta el té.* — Мне нравится чай.
 - **Отрицание и другие слова — перед всей группой:** *No me gusta el frío. Nunca le gusta nada.* — Мне не нравится холод. Ему никогда ничего не нравится.
 - **Времена те же, что у других глаголов:** *Me gustó la película* — фильм мне понравился (разово); *me ha gustado mucho* — мне очень понравилось (недавно); *me gustaba* — нравилось раньше; *me gustaría* — мне бы хотелось. *Me gustaría que vinieras* — Subjuntivo ([раздел 13](#выбор-наклонения)).
 
 ### Роли можно поменять — и смысл тоже {level=B1}
 
-*Yo gusto* значит «я нравлюсь». Сравните: *Me gusta Pedro* — Педро мне нравится (симпатичен, привлекателен); *Le gusto a Pedro* — я нравлюсь Педро; *Quiero a Pedro* — я люблю Педро. Для чувств к близкому человеку *gustar* слабее, чем русское «люблю»: *Me gusta mi hermana* может прозвучать двусмысленно (как «она мне нравится как человек, который привлекает»); для родных и близких говорят *Quiero a mi hermana.* Подробнее про *caer bien* («быть симпатичным») — в [разделе 19](#caer-caerse).
+*Yo gusto* значит «я нравлюсь». Сравните: *Me gusta Pedro* — Педро мне нравится (симпатичен, привлекателен); *Le gusto a Pedro* — я нравлюсь Педро; *Quiero a Pedro* — я люблю Педро. Для чувств к близкому человеку *gustar* слабее, чем русское «люблю»: *Me gusta mi hermana* может прозвучать двусмысленно (как «она мне нравится как человек, который привлекает»); для родных и близких говорят *Quiero a mi hermana.* — Я люблю сестру. Подробнее про *caer bien* («быть симпатичным») — в [разделе 19](#caer-caerse).
 
 ### Основные глаголы по смыслу {level=B1}
 
@@ -988,7 +988,7 @@
 
 ### Faltar и sobrar: «не хватает» и «лишнее» {level=B1}
 
-Оба глагола строятся как *gustar*: то, чего не хватает или что в избытке, — подлежащее, а человек — косвенное дополнение (*me, te, le…*). Глагол согласуется с подлежащим: *me falta un euro*, но *me faltan dos euros*. Если человека нет, фраза описывает ситуацию в целом: *Falta sal.* — Не хватает соли.
+Оба глагола строятся как *gustar*: то, чего не хватает или что в избытке, — подлежащее, а человек — косвенное дополнение (*me, te, le…*). Глагол согласуется с подлежащим: *me falta un euro* — мне не хватает одного евро, но *me faltan dos euros* — мне не хватает двух евро. Если человека нет, фраза описывает ситуацию в целом: *Falta sal.* — Не хватает соли.
 
 | Что выражает | faltar — «не хватает» | sobrar — «лишнее, с избытком» |
 |---|---|---|
@@ -1015,11 +1015,11 @@
 
 ### Что запомнить {level=A2}
 
-- **Если после глагола стоит имя, спрягаем по нему:** *Me duele el brazo / me duelen los brazos; me falta una hoja / me faltan hojas.*
-- **Если у человека и у второго действия один деятель, ставим инфинитив:** *Me molesta esperar.* — Мне неприятно ждать. **Если деятели разные — *que + Subjuntivo*:** *Me molesta que me hagan esperar.* — Мне неприятно, что меня заставляют ждать. Подробнее — в [разделе 13](#выбор-наклонения). После *me parece que* — Indicativo (*me parece que viene*), после *no me parece que* — Subjuntivo (*no me parece que venga*).
+- **Если после глагола стоит имя, спрягаем по нему:** *Me duele el brazo / me duelen los brazos; me falta una hoja / me faltan hojas.* — У меня болит рука / болят руки; мне не хватает листа / листов.
+- **Если у человека и у второго действия один деятель, ставим инфинитив:** *Me molesta esperar.* — Мне неприятно ждать. **Если деятели разные — *que + Subjuntivo*:** *Me molesta que me hagan esperar.* — Мне неприятно, что меня заставляют ждать. Подробнее — в [разделе 13](#выбор-наклонения). После *me parece que* — Indicativo (*me parece que viene* — мне кажется, он придёт), после *no me parece que* — Subjuntivo (*no me parece que venga* — мне не кажется, что он придёт).
 - **Не все эти глаголы только «безличные».** У многих есть вторая конструкция, где человек — подлежащее: *me interesa* («мне интересно»), но *me intereso por la historia* («я интересуюсь историей»); *me preocupa* («меня беспокоит»), но *me preocupo por ti* («я беспокоюсь о тебе»); *me alegra* («радует»), но *me alegro de verte* («я рад тебя видеть»).
-- **Extrañar** меняется по регионам. В Испании: *Me extraña tu respuesta* — меня удивляет твой ответ (как *sorprender*); «скучать» по-испански там *echar de menos*: *Echo de menos a mi familia.* В Латинской Америке *extrañar* чаще всего означает именно «скучать»: *Extraño a mi familia* — я скучаю по семье (здесь человек подлежащее, а скучает он по прямому дополнению).
-- **Усиление.** С *gustar* можно *mucho, muchísimo, bastante, poco, nada*: *No me gusta nada.* — Мне совсем не нравится. С *encantar* такое усиление избыточно: *me encanta*.
+- **Extrañar** меняется по регионам. В Испании: *Me extraña tu respuesta* — меня удивляет твой ответ (как *sorprender*); «скучать» по-испански там *echar de menos*: *Echo de menos a mi familia.* — Я скучаю по семье. В Латинской Америке *extrañar* чаще всего означает именно «скучать»: *Extraño a mi familia* — я скучаю по семье (здесь человек подлежащее, а скучает он по прямому дополнению).
+- **Усиление.** С *gustar* можно *mucho, muchísimo, bastante, poco, nada*: *No me gusta nada.* — Мне совсем не нравится. С *encantar* такое усиление избыточно: *me encanta* — «обожаю».
 - **Разговорные заменители *gustar* [разг.]** (*flipar, molar*) — в [разделе 57](#сленг).
 
 :::
@@ -1028,7 +1028,7 @@
 
 ## 10. Comer / comerse: добавочное me, te, se
 
-В сочетаниях *comerse una manzana, leerse un libro, beberse un café, verse una serie* местоимение часто выражает **добавочный акцент на охвате действия, его результате или личном участии**. Такое употребление называют *dativo aspectual* («аспектуальный датив»). Это не буквальное «съесть себя»: местоимение согласуется с действующим лицом — *me comí, te comiste, se comió, nos comimos*.
+В сочетаниях *comerse una manzana, leerse un libro, beberse un café, verse una serie* (съесть яблоко, прочитать книгу, выпить кофе, посмотреть сериал) местоимение часто выражает **добавочный акцент на охвате действия, его результате или личном участии**. Такое употребление называют *dativo aspectual* («аспектуальный датив»). Это не буквальное «съесть себя»: местоимение согласуется с действующим лицом — *me comí, te comiste, se comió, nos comimos*.
 
 ### Что меняется, а что нет {level=B1}
 
@@ -1039,7 +1039,7 @@
 | Какой объект типичен? | Подходит и общее значение, и конкретный объект | Обычно объект или количество ограничены: *una manzana, la novela, dos cervezas, toda la temporada* |
 | Есть ли оттенок удовольствия? | Не обязателен | Тоже не обязателен: возможны усилие, удивление, жадность, скорость или просто подчёркивание объёма |
 
-**Не делайте из определённости абсолютное правило.** Артикль не обязателен: количество уже ограничивает объект в *Se bebió dos vasos de agua*. Общие высказывания обычно звучат естественнее без местоимения: *Como manzanas todos los días*. Но выражение *Me como dos manzanas cada mañana* тоже возможно, если имеется в виду обычная **порция**; поэтому нельзя объявлять все привычки с *me como* ошибочными.
+**Не делайте из определённости абсолютное правило.** Артикль не обязателен: количество уже ограничивает объект в *Se bebió dos vasos de agua* — он выпил два стакана воды. Общие высказывания обычно звучат естественнее без местоимения: *Como manzanas todos los días* — я каждый день ем яблоки. Но выражение *Me como dos manzanas cada mañana* («каждое утро я съедаю два яблока») тоже возможно, если имеется в виду обычная **порция**; поэтому нельзя объявлять все привычки с *me como* ошибочными.
 
 ### Пары в контексте {level=B1}
 
@@ -1073,7 +1073,7 @@
 
 **Не для каждого глагола:** это свойство глаголов, у которых объект можно «исчерпать» (съесть, выпить, прочитать, посмотреть, выучить, потратить). С *dormir* или *correr* такого значения нет: *Me dormí* — «я заснул» (другое значение, см. раздел 12).
 
-**Ориентир:** сначала определите, что именно названо объектом и ограничено ли действие. Затем спросите, добавляет ли местоимение полезный акцент. Оно не требуется для каждого завершённого действия: *Leí toda la novela* и *Me leí toda la novela* оба могут описывать прочитанную до конца книгу.
+**Ориентир:** сначала определите, что именно названо объектом и ограничено ли действие. Затем спросите, добавляет ли местоимение полезный акцент. Оно не требуется для каждого завершённого действия: *Leí toda la novela* и *Me leí toda la novela* («я прочитал весь роман») оба могут описывать прочитанную до конца книгу.
 
 Источник термина и различия: [RAE–ASALE, «dativo»](https://www.rae.es/gtg/dativo).
 
@@ -1114,7 +1114,7 @@
 - *Me puse malo después de cenar.* — Мне стало плохо после ужина. В Испании *ponerse malo* часто означает также «заболеть».
 - *Te has puesto muy moreno.* — Ты сильно загорел.
 
-**Самочувствие и возраст:** для обычного «тебе станет лучше» естественно *Te sentirás mejor / Te pondrás bien*. *Te pondrás mejor* возможно в контексте улучшения, но не универсальная модель. Для постепенного старения учите *hacerse mayor / envejecer*; *ponerse viejo* встречается, но не служит общим правилом «возраст → ponerse».
+**Самочувствие и возраст:** для обычного «тебе станет лучше» естественно *Te sentirás mejor / Te pondrás bien*. *Te pondrás mejor* возможно в контексте улучшения, но не универсальная модель. Для постепенного старения учите *hacerse mayor / envejecer* — стареть; *ponerse viejo* встречается, но не служит общим правилом «возраст → ponerse».
 
 **Ponerse a + infinitivo — начало действия:** *Se puso a llorar* — он заплакал; *Me puse a estudiar* — я принялся заниматься. Это другая конструкция, чем *ponerse + прилагательное*.
 
@@ -1122,13 +1122,13 @@
 
 | Конструкция | Пример и перевод |
 |---|---|
-| **ponerse en contacto con alguien** | *Me puse en contacto con Ana.* — Я связался с Аней. |
+| **ponerse en contacto con alguien** | *Me puse en contacto con Ana.* — Я связался с Аной. |
 | **ponerse de pie / en pie** | *Me puse de pie.* — Я встал. Оба варианта возможны; это устойчивые сочетания. |
 | **ponerse en marcha** | *Nos pusimos en marcha.* — Мы тронулись в путь / принялись за дело. Сравните *poner en marcha el motor* — запустить двигатель. |
 | **ponerse de acuerdo (con alguien)** | *Nos pusimos de acuerdo sobre la fecha.* — Мы договорились о дате. |
 | **ponerse de moda** | *Ese estilo se puso de moda.* — Этот стиль вошёл в моду. |
 | **ponerse de + профессия** | *Se puso de camarero en un bar.* — Он стал работать официантом в баре. Речь о работе в этой роли; *se hizo médico* — стал врачом по профессии. |
-| **ponerse con + дело** | *Me pongo con la cena.* — Я принимаюсь за ужин (его приготовление; разг.). Перед инфинитивом для начала действия нужен *a*: *me pongo a cocinar*. |
+| **ponerse con + дело** | *Me pongo con la cena.* — Я принимаюсь за ужин (его приготовление; разг.). Перед инфинитивом для начала действия нужен *a*: *me pongo a cocinar* — я принимаюсь готовить. |
 
 Предлог здесь не задаёт одно общее значение: *de pie*, *de acuerdo* и *de camarero* устроены по-разному. Проверка значений: [RAE, poner](https://dle.rae.es/poner); начало действия — [UCM, perífrasis verbales](https://www.ucm.es/plataformaele/perifrasis-verbales).
 
@@ -1172,7 +1172,7 @@
 - *Después de muchos años, llegó a ser directora.* — Спустя много лет она стала директором.
 - *Llegó a ser uno de los mejores del equipo.* — Он в итоге стал одним из лучших в команде.
 
-У **convertirse** в этой модели обязателен **en**: *convertirse en un experto*. У *hacerse médico* и *llegar a ser médico* предлог *en* не нужен.
+У **convertirse** в этой модели обязателен **en**: *convertirse en un experto* — стать экспертом. У *hacerse médico* и *llegar a ser médico* («стать врачом») предлог *en* не нужен.
 
 ### Сравните акцент и не переводите «стал» механически {level=B2}
 
@@ -1183,7 +1183,7 @@
 - *Empezó a trabajar.* — Он стал работать / начал работать. Для начала действия нужен *empezar a + infinitivo*, а не один из глаголов изменения качества.
 - *Se hizo el dormido.* — Он притворился спящим. **Hacerse el / la + характеристика** может означать притворство: не путайте с *quedarse dormido* — уснуть.
 
-**Запоминайте сочетания целиком:** *ponerse nervioso; hacerse médico; volverse desconfiado; quedarse dormido; convertirse en un problema; llegar a ser director*. Глаголы иногда допускают несколько вариантов с разными акцентами; схема помогает выбрать, но не отменяет контекст.
+**Запоминайте сочетания целиком:** *ponerse nervioso; hacerse médico; volverse desconfiado; quedarse dormido; convertirse en un problema; llegar a ser director* — разволноваться; стать врачом; стать недоверчивым; заснуть; превратиться в проблему; дослужиться до директора. Глаголы иногда допускают несколько вариантов с разными акцентами; схема помогает выбрать, но не отменяет контекст.
 
 Материал для углубления: [Centro Virtual Cervantes, «Dificultades de aprendizaje con verbos de cambio»](https://cvc.cervantes.es/ensenanza/biblioteca_ele/publicaciones_centros/PDF/rio_2007/42_gea-carvalho.pdf).
 
@@ -1204,7 +1204,7 @@
 | **Вместо le / les перед lo / la / los / las** | *Le doy la llave → Se la doy.* — Даю ему / ей ключ. *Se* обозначает получателя, не «себя». Подробно — раздел 21. |
 | **Возвратное: действие на себя** | *Ana se lava.* — Ана моется. Проверка: *a sí misma*. *Se lava las manos* — моет себе руки; прямой объект здесь *las manos*. |
 | **Взаимное: друг друга** | *Ana y Luis se abrazan.* — Ана и Луис обнимаются. Проверка: *el uno al otro*. *Se escriben* — пишут друг другу. |
-| **Часть местоименного глагола** | *Llamarse, quejarse, arrepentirse, enterarse*. Не переводите *se* отдельно: *me llamo Ana; se queja del ruido* — жалуется на шум. |
+| **Часть местоименного глагола** | *Llamarse, quejarse, arrepentirse, enterarse*. Не переводите *se* отдельно: *me llamo Ana; se queja del ruido* — меня зовут Ана; он жалуется на шум. |
 | **Изменение состояния без названного исполнителя** | *La puerta se abrió.* — Дверь открылась. *El vaso se rompió.* — Стакан разбился. Сравните: *Ana abrió la puerta* — Ана открыла дверь. |
 | **Добавочный акцент на действии** | *Se comió toda la pizza.* — Он съел всю пиццу. Это не «съел себя»; см. раздел 10. |
 | **Случившееся с кем-то: se + me / te / le…** | *Se me cayó el móvil.* — У меня упал телефон. *Se nos olvidaron las llaves.* — Мы забыли ключи. Глагол согласуется с упавшим / забытым предметом. |
@@ -1257,11 +1257,11 @@
 
 ### Три способа рассказать об одном событии {#три-способа-события level=B2}
 
-Пассив с *ser* (*La taza fue rota*) грамматически возможен, но в разговоре звучит тяжело, и так почти не говорят. Об одном и том же событии обычно рассказывают одним из трёх способов. Выбор показывает, называем ли мы того, кто это сделал.
+Пассив с *ser* (*La taza fue rota* — чашка была разбита) грамматически возможен, но в разговоре звучит тяжело, и так почти не говорят. Об одном и том же событии обычно рассказывают одним из трёх способов. Выбор показывает, называем ли мы того, кто это сделал.
 
 | Что сообщаем | Конструкция | Пример |
 |---|---|---|
-| **Кто сделал** | подлежащее + глагол | *Lucía rompió la taza.* — Люсия разбила чашку. *La rompí yo.* — Это я её разбил. |
+| **Кто сделал** | подлежащее + глагол | *Lucía rompió la taza.* — Лусия разбила чашку. *La rompí yo.* — Это я её разбил. |
 | **Кто-то сделал, неважно кто** | глагол в 3-м лице мн. числа без подлежащего | *Rompieron la taza.* — Чашку разбили. *Han cerrado la panadería.* — Пекарню закрыли. |
 | **Само случилось** | *se* + глагол, согласованный с предметом | *Se rompió la taza.* — Чашка разбилась. *Se rompieron las tazas.* — Чашки разбились. |
 
@@ -1336,7 +1336,7 @@
 | Мне нужно отдохнуть / нужен твой ответ | *Necesito descansar.* — Мне нужно отдохнуть. *Necesito que me contestes hoy.* — Мне нужно, чтобы ты ответил сегодня. |
 | Предпочтение | *Prefiero quedarme en casa.* — Предпочитаю остаться дома. *Prefiero que vengas tú.* — Лучше приходи ты. |
 | Просьба | *Te pido que bajes la música.* — Прошу тебя сделать музыку потише. Это не сообщение о том, что ты уже её убавляешь. |
-| Совет | *Te recomiendo que reserves antes.* — Советую заранее забронировать. Также *te recomiendo reservar antes*. Правило «разные лица → только que» не абсолютно для всех глаголов. |
+| Совет | *Te recomiendo que reserves antes.* — Советую заранее забронировать. Также *te recomiendo reservar antes* с тем же смыслом. Правило «разные лица → только que» не абсолютно для всех глаголов. |
 | Чтобы что-то сделать | *Salgo para comprar pan.* — Выхожу купить хлеб. *Te dejo dinero para que compres pan.* — Оставляю тебе деньги, чтобы ты купил хлеб. |
 | Надеюсь | *Espero llegar a tiempo.* — Надеюсь успеть сам. *Espero que llegues a tiempo.* — Надеюсь, ты успеешь. Но *te espero en casa* — жду тебя дома, без придаточного. |
 
@@ -1348,7 +1348,7 @@
 - *En cuanto termine, te aviso.* — Как только закончу, дам знать. *En cuanto termino de trabajar, apago el ordenador* — как только заканчиваю работу, выключаю компьютер: привычка.
 - *Mientras cocinas, pongo la mesa.* — Пока ты готовишь, я накрою стол: приготовление представлено как происходящее. *Mientras estés aquí, puedes usar mi bici* — пока ты будешь здесь, можешь пользоваться велосипедом: рассматриваемый будущий период.
 - *No te vayas hasta que termine.* — Не уходи, пока я не закончу. В испанском после *hasta que* не нужно автоматически добавлять русское «не».
-- *Antes de salir, cierra la ventana.* — Перед уходом закрой окно. *Cierra la ventana antes de que salga el gato.* — Закрой окно, пока кот не вышел. *Antes de que* обычно требует Subjuntivo даже при рассказе о прошлом: *Lo hice antes de que llegaras*.
+- *Antes de salir, cierra la ventana.* — Перед уходом закрой окно. *Cierra la ventana antes de que salga el gato.* — Закрой окно, пока кот не вышел. *Antes de que* обычно требует Subjuntivo даже при рассказе о прошлом: *Lo hice antes de que llegaras* — я сделал это до твоего прихода.
 
 ### Ищу кого-нибудь или говорю о знакомом человеке? {level=B2}
 
@@ -1370,7 +1370,7 @@
 
 ### Кто бы ни, что бы ни, как бы ни: уступка и неопределённость {#кто-бы-ни level=C1}
 
-Русскому «бы ни» соответствует Subjuntivo. Часто глагол повторяют дважды.
+Русскому «бы ни» соответствует Subjuntivo. Часто глагол стоит в выражении дважды.
 
 | Модель | Смысл | Пример и перевод |
 |---|---|---|
@@ -1486,7 +1486,7 @@
 
 ### Причастие: событие или результат? {level=B1}
 
-*La puerta fue cerrada por el portero a las diez* — дверь закрыл привратник в десять: *ser + participio*, пассивное событие. *La puerta está cerrada* — дверь закрыта сейчас: *estar + participio*, результат. В разговоре о действии часто естественнее актив: *El portero cerró la puerta*. Причастие согласуется: *las puertas fueron / están cerradas*. С *haber* не меняется: *han cerrado las puertas*.
+*La puerta fue cerrada por el portero a las diez* — дверь закрыл привратник в десять: *ser + participio*, пассивное событие. *La puerta está cerrada* — дверь закрыта сейчас: *estar + participio*, результат. В разговоре о действии часто естественнее актив: *El portero cerró la puerta* — привратник закрыл дверь. Причастие согласуется: *las puertas fueron / están cerradas* — двери были закрыты кем-то / сейчас закрыты. С *haber* не меняется: *han cerrado las puertas* — двери закрыли.
 
 **Проверка перед фразой:** идентифицирую / характеризую — *ser*; нахожу человека или предмет / описываю состояние — *estar*; ввожу наличие — *hay*; называю место события — *ser*. Затем проверьте значение конкретного прилагательного.
 
@@ -1510,7 +1510,7 @@
 
 | Отсчёт | Раньше | Одновременно | Позже |
 |---|---|---|---|
-| Сейчас: **sé que…** | *Sé que ya llegó / ha llegado.* — Знаю, что уже приехал. | *Sé que está en casa.* — Знаю, что он дома. | *Sé que vendrá mañana.* — Знаю, что приедет завтра. Также *viene / va a venir* по контексту. |
+| Сейчас: **sé que…** | *Sé que ya llegó / ha llegado.* — Знаю, что уже приехал. | *Sé que está en casa.* — Знаю, что он дома. | *Sé que vendrá mañana.* — Знаю, что приедет завтра. Также *viene / va a venir* («приезжает / собирается приехать») по контексту. |
 | Тогда: **sabía que…** | *Sabía que ya había llegado.* — Знал, что он уже приехал к тому моменту. | *Sabía que estaba en casa.* — Знал, что он тогда дома. | *Sabía que vendría al día siguiente.* — Знал, что приедет на следующий день. Будущее относительно прошлого. |
 
 *Mientras cocinaba, Ana trabajaba* — два параллельных процесса; *cuando llegué, Ana ya había cenado* — ужин раньше прихода; *llegué y cené* — сначала пришёл, потом поужинал. Не нужен Pluscuamperfecto для любого события в прошлом: он выделяет предшествование другому прошлому ориентиру.
@@ -1526,11 +1526,11 @@
 
 **Vinieras не обязательно означает прошлое действие:** *Me gustaría que vinieras mañana* — хотел бы, чтобы ты пришёл завтра. Время формы и реальное время события — разные вещи. *Haya llegado* также может означать завершённость к будущему сроку: *Espero que para el viernes haya terminado* — надеюсь, к пятнице он закончит.
 
-**Не сводите всё к наличию прошедшего слова.** *Me ha pedido que vaya mañana* — он попросил меня прийти завтра: Perfecto часто сохраняет связь с настоящим. *Quería pedirte que me ayudes* возможно как актуальная смягчённая просьба; базовая модель рассказа о прошлом — *quería que me ayudaras*. Регион и выбранная точка отсчёта влияют на согласование.
+**Не сводите всё к наличию прошедшего слова.** *Me ha pedido que vaya mañana* — он попросил меня прийти завтра: Perfecto часто сохраняет связь с настоящим. *Quería pedirte que me ayudes* («я хотел попросить тебя помочь мне») возможно как актуальная смягчённая просьба; базовая модель рассказа о прошлом — *quería que me ayudaras* — я хотел, чтобы ты мне помог. Регион и выбранная точка отсчёта влияют на согласование.
 
 ### Косвенная речь: передаём сообщение от своей точки отсчёта {level=B2}
 
-При настоящем вводящем глаголе сдвиг обычно не нужен: *Ana dice: «Estoy cansada» → Ana dice que está cansada*. Если пересказываем позже с *dijo*, обычны следующие соответствия; это модели, а не обязательная механическая замена в любом контексте.
+При настоящем вводящем глаголе сдвиг обычно не нужен: *Ana dice: «Estoy cansada» → Ana dice que está cansada* — Ана говорит: «Я устала» → Ана говорит, что устала. Если пересказываем позже с *dijo*, обычны следующие соответствия; это модели, а не обязательная механическая замена в любом контексте.
 
 | Исходная реплика Аны | Позднейший пересказ |
 |---|---|
@@ -1554,13 +1554,13 @@
 
 ### Местоимения, здесь / там, сегодня / тогда {level=B2}
 
-*Ana me dijo: «Te dejo mi coche aquí mañana» → Ana me dijo que me dejaba su coche allí al día siguiente* — при пересказе позже из другого места. *Su* относится к Ане; при неясности уточните *el coche de Ana*.
+*Ana me dijo: «Te dejo mi coche aquí mañana» → Ana me dijo que me dejaba su coche allí al día siguiente* («Завтра оставлю тебе здесь свою машину» → Ана сказала, что на следующий день оставит мне там свою машину) — при пересказе позже из другого места. *Su* относится к Ане; при неясности уточните *el coche de Ana*.
 
 Частые изменения при смене точки отсчёта: *yo → él / ella; mi → su; aquí → allí; hoy → ese día; ayer → el día anterior; mañana → al día siguiente; este → ese / aquel*. Но **меняйте только то, что действительно изменилось**: если мы всё ещё в том же месте и в тот же день, *aquí / hoy* могут остаться.
 
 ### Когда настоящее можно сохранить после dijo {level=B2}
 
-*El profesor dijo que el agua hierve a cien grados* — передаём общее утверждение как актуальное. *Ana me dijo que vive en Madrid* — говорящий представляет место жительства как по-прежнему актуальное; *vivía* привязывает его к моменту сообщения и само по себе не утверждает, что Ана уже переехала. При точной дате можно сохранить и будущее: *Ayer dijo que vendrá mañana*, если «завтра» относится к текущему дню речи и визит ещё впереди.
+*El profesor dijo que el agua hierve a cien grados* («учитель сказал, что вода кипит при ста градусах») — передаём общее утверждение как актуальное. *Ana me dijo que vive en Madrid* («Ана сказала мне, что живёт в Мадриде») — говорящий представляет место жительства как по-прежнему актуальное; *vivía* привязывает его к моменту сообщения и само по себе не утверждает, что Ана уже переехала. При точной дате можно сохранить и будущее: *Ayer dijo que vendrá mañana* («вчера он сказал, что придёт завтра»), если «завтра» относится к текущему дню речи и визит ещё впереди.
 
 **Порядок:** кто говорит и кому → сообщение / вопрос / просьба → точка отсчёта → раньше / одновременно / позже → местоимения и указатели времени. Так согласование работает и в косвенной речи, и в обычном сложном предложении.
 
@@ -1599,11 +1599,11 @@
 
 ### Где si не значит «если» и что делать с habría {level=B1}
 
-1. В обычном условии не ставьте *si tendría / si habría sabido*: нужно *si tuviera / si hubiera sabido*. Но *No sé si vendrá / si tendría tiempo* — косвенный вопрос «ли», другая конструкция.
-2. В результате прошлого условия допустимы *habría* и *hubiera*: *Si lo hubiera sabido, no habría / hubiera venido*. Для ясной учебной модели используйте *si hubiera…, habría…*. После *si* в этом условии всё равно не *habría*.
+1. В обычном условии не ставьте *si tendría / si habría sabido*: нужно *si tuviera / si hubiera sabido*. Но *No sé si vendrá / si tendría tiempo* («не знаю, придёт ли он / было бы у него время») — косвенный вопрос «ли», другая конструкция.
+2. В результате прошлого условия допустимы *habría* и *hubiera*: *Si lo hubiera sabido, no habría / hubiera venido* — если бы я знал, я бы не пришёл. Для ясной учебной модели используйте *si hubiera…, habría…*. После *si* в этом условии всё равно не *habría*.
 3. *Si + Presente* может относиться к будущему; не нужно *si tendré tiempo*. Но *No sé si tendré tiempo* — нормальное «не знаю, будет ли время».
 4. *Si* «если / ли» без ударения; *sí* «да» с ударением. *Como si* — «как будто» с Subjuntivo: *habla como si lo supiera todo* — говорит, будто всё знает.
-5. Если условие стоит первым, обычно отделяем его запятой: *Si puedes, llámame*. После результата обычно без запятой: *Llámame si puedes*.
+5. Если условие стоит первым, обычно отделяем его запятой: *Si puedes, llámame* — если можешь, позвони мне. После результата обычно без запятой: *Llámame si puedes* — позвони мне, если можешь.
 
 Другие условия: *con tal de que, a menos que, por si* — раздел 33. Не переносите автоматически модель *si* на эти связки.
 
@@ -1623,10 +1623,10 @@
 
 Порядок свободнее русского только в одних местах, а в других жёстче:
 
-- **Подлежащее часто опускается:** *Vivo aquí*, не *Yo vivo aquí* (местоимение только для контраста: *Yo vivo aquí, tú no*).
+- **Подлежащее часто опускается:** *Vivo aquí* («я живу здесь»), не *Yo vivo aquí* (местоимение только для контраста: *Yo vivo aquí, tú no* — я здесь живу, а ты нет).
 - **Подлежащее после глагола** в вопросах и когда оно новое: *¿Dónde vive Ana?* — Где живёт Ана? *Llegó el paquete.* — Пришла посылка. *Me gusta la música.* — Мне нравится музыка (*la música* — подлежащее).
-- **Отрицание *no* — перед спрягаемым глаголом и местоимениями**: *No lo sé; No me lo des*. Двойное отрицание допустимо и обязательно после глагола: *No viene nadie; No tengo nada*; перед глаголом — без *no*: *Nadie viene*.
-- **Наречия частотности и усиления** обычно перед глаголом или после него, но не между вспомогательным и причастием: *Siempre llego tarde; He llegado tarde otra vez*.
+- **Отрицание *no* — перед спрягаемым глаголом и местоимениями**: *No lo sé; No me lo des* — я этого не знаю; не давай мне это. Если отрицательное слово стоит после глагола, *no* перед глаголом обязательно: *No viene nadie; No tengo nada* — никто не придёт; у меня ничего нет; если перед глаголом — *no* не нужно: *Nadie viene* — никто не придёт.
+- **Наречия частотности и усиления** обычно перед глаголом или после него, но не между вспомогательным и причастием: *Siempre llego tarde; He llegado tarde otra vez* — я всегда опаздываю; я снова опоздал.
 - **Прилагательное** обычно после существительного: [раздел 26](#сравнения-и-прилагательные).
 
 ### Выделение: es… quien, lo que… es, fue aquí donde {level=B2}
@@ -1672,13 +1672,13 @@
 
 Есть три способа:
 
-1. **Пассивная рефлексивная (*pasiva refleja*)** — самая частая в речи: *Se venden pisos.* — Продаются квартиры. *Se habla español.* — Говорят по-испански. Глагол согласуется с вещью: *Se vende un piso / Se venden dos pisos*.
-2. **Ser + причастие** — книжный, новости, праздничный стиль; причастие согласуется с подлежащим: *La casa fue construida en 1980.* — Дом построен в 1980 году. *Los resultados serán publicados mañana.* — Результаты будут опубликованы завтра. Деятель вводится через *por*: *fue escrita por Cervantes*.
+1. **Пассивная рефлексивная (*pasiva refleja*)** — самая частая в речи: *Se venden pisos.* — Продаются квартиры. *Se habla español.* — Говорят по-испански. Глагол согласуется с вещью: *Se vende un piso / Se venden dos pisos* — продаётся квартира / продаются две квартиры.
+2. **Ser + причастие** — книжный, новости, праздничный стиль; причастие согласуется с подлежащим: *La casa fue construida en 1980.* — Дом построен в 1980 году. *Los resultados serán publicados mañana.* — Результаты будут опубликованы завтра. Деятель вводится через *por*: *fue escrita por Cervantes* — написана Сервантесом.
 3. **Estar + причастие** — не действие, а состояние: *La puerta está cerrada.* — Дверь закрыта. Ср. *La puerta fue cerrada por el guardia.* — Дверь закрыл охранник.
 
 **Сложные случаи согласования** — существительное с уточнениями, инфинитив, придаточное с *que*, сочетания с *poder / deber* — разобраны в [разделе 12](#значения-se).
 
-**Люди как объект:** с личным дополнением безличное *se* глагол не меняет и после *a*: *Se busca a un testigo.* — Разыскивается свидетель. Но *Se buscan testigos* (без *a*) — согласуется.
+**Люди как объект:** с личным *a* конструкция безличная, и глагол всегда в единственном числе: *Se busca a los testigos.* — Разыскивают свидетелей. Без *a* глагол согласуется: *Se buscan testigos.* — Требуются свидетели.
 
 ### Ударение при слитных местоимениях {level=B1}
 
@@ -1707,7 +1707,7 @@
 | *Voy a la oficina.* — Я иду в офис. | *Llevo los documentos a la oficina.* — Я несу документы в офис. |
 | *Ven a mi casa.* — Приходи ко мне домой. | *Trae los documentos a mi casa.* — Принеси документы ко мне домой. |
 | *Mañana voy a tu casa.* — Завтра я приду к тебе. | *Mañana llevo el postre a tu casa.* — Завтра я принесу десерт к тебе. |
-| *Ana viene a cenar a mi casa.* — Аня придёт ко мне ужинать. | *Ana trae el postre.* — Аня принесёт десерт (сюда). |
+| *Ana viene a cenar a mi casa.* — Ана придёт ко мне ужинать. | *Ana trae el postre.* — Ана принесёт десерт (сюда). |
 
 - *— ¡Ven aquí! — ¡Ya voy!* — Иди сюда! — Уже иду! По-испански в ответ обычно *voy*, хотя движение направлено к собеседнику.
 - *¿Vienes conmigo al cine?* — Пойдёшь со мной в кино? *Venir* возможно при приглашении присоединиться к говорящему; правило «только к месту, где я физически сейчас» слишком узкое.
@@ -1719,7 +1719,7 @@
 
 ### Visitar / ir a ver / pasarse por: навестить место или человека {level=B1}
 
-Русские «посетить» и «навестить» по-испански различаются в зависимости от того, **что или кого** вы навещаете. **Visitar** обычно относится к местам, а не к людям.
+Русские «посетить» и «навестить» по-испански различаются в зависимости от того, **что или кого** вы навещаете. **Visitar** чаще говорят о местах; о людях в обычной речи естественнее *ir a ver*.
 
 | Что навещаем | Глагол | Пример |
 |---|---|---|
@@ -1730,7 +1730,7 @@
 | Заглянуть, оказавшись поблизости | *acercarse a* / *dejarse caer por* [разг.] | *Déjate caer por casa cuando quieras.* — Заглядывай к нам, когда захочешь. |
 
 - *Hoy tenemos visita.* — Сегодня у нас гости. *Tener visita* — «принимать гостей»; *estar de visita* — «быть в гостях, проездом»: *Estoy de visita en Madrid.* — Я в Мадриде проездом.
-- *Visitar a un amigo* бывает, но звучит как «нанести визит» (почти книжно). Про друзей и родных обычно говорят *ir a ver* или *pasarse por*.
+- *Visitar a los abuelos* — навестить бабушку с дедушкой — тоже правильно, но звучит чуть формальнее. Про друзей и родных в разговоре чаще говорят *ir a ver* или *pasarse por*.
 - **Pasarse** — ещё и «перегнуть палку»: *Te has pasado con ese chiste.* — Ты перегнул с этой шуткой. Значение видно из конструкции: *pasarse por + место* — зайти, а *pasarse* без места — переборщить.
 
 
@@ -1742,8 +1742,8 @@
 
 | Конструкция | Значение | Пример |
 |---|---|---|
-| *quedar con alguien* | Договориться о встрече / встретиться | *He quedado con Ana.* — Я договорился встретиться с Аней. |
-| *quedar a / en / para* | Назначить время, место или день встречи | *Quedamos a las ocho, en la plaza, para el viernes.* — Встречаемся в восемь на площади в пятницу. |
+| *quedar con alguien* | Договориться о встрече / встретиться | *He quedado con Ana.* — Я договорился встретиться с Аной. |
+| *quedar a / en / para* | Назначить время, место или день встречи | *Quedamos a las ocho en la plaza.* — Встречаемся в восемь на площади. *Hemos quedado para el viernes.* — Мы договорились на пятницу. |
 | *quedar en + infinitivo* | Договориться что-то сделать | *Quedamos en llamar mañana.* — Мы договорились позвонить завтра. |
 | *quedar + количество* | Оставаться в наличии | *Quedan dos entradas.* — Осталось два билета. |
 | *quedar bien / mal* | Подходить, смотреться | *Esta chaqueta te queda bien.* — Этот пиджак тебе идёт. |
@@ -1754,7 +1754,7 @@
 :::
 
 - *¿Quedamos mañana?* — Встретимся завтра? / *¿Te quedas hasta mañana?* — Ты остаёшься до завтра?
-- *Me quedan diez euros.* — У меня осталось десять евро. **Подлежащее — деньги:** *queda un euro*, но *quedan diez euros*.
+- *Me quedan diez euros.* — У меня осталось десять евро. **Подлежащее — деньги:** *queda un euro* — остался один евро, но *quedan diez euros* — осталось десять евро.
 - *Nos queda una hora.* — У нас остался час. / *Nos quedamos una hora más.* — Мы останемся ещё на час.
 - *La tienda queda cerca de aquí.* — Магазин находится неподалёку. / *Me quedo aquí.* — Я остаюсь здесь.
 - *El vestido me queda pequeño.* — Платье мне мало. / *Me quedé sin dinero.* — Я остался без денег.
@@ -1775,7 +1775,7 @@
 | Наткнуться, неожиданно увидеть | *toparse con alguien / algo* | *Me topé con mi ex en el supermercado.* — Я наткнулся на бывшую в супермаркете. |
 | Найти человека после поисков | *dar con alguien* | *Por fin di con ella.* — Наконец-то я её нашёл. |
 
-**Ловушка:** в Испании *Me voy a encontrar con mis amigos el sábado* звучит так, будто вы планируете **случайно** встретить друзей. Для плана говорят *He quedado con mis amigos el sábado* или *Voy a ver a mis amigos el sábado*. В Латинской Америке *encontrarse* для запланированной встречи слышно чаще: *Nos encontramos a las seis en la plaza* — «Встречаемся в шесть на площади».
+**Ловушка:** в Испании *Me voy a encontrar con mis amigos el sábado* звучит так, будто вы планируете **случайно** встретить друзей. Для плана говорят *He quedado con mis amigos el sábado* или *Voy a ver a mis amigos el sábado* («в субботу я встречаюсь с друзьями»). В Латинской Америке *encontrarse* для запланированной встречи слышно чаще: *Nos encontramos a las seis en la plaza* — «Встречаемся в шесть на площади».
 
 **Quedar con alguien** может значить и «договориться о встрече», и «пойти на свидание» (см. также «Quedar / quedarse» выше); смысл ясен из контекста: *Ayer quedé con Lucía* — «Вчера у меня была встреча (или свидание) с Лусией».
 
@@ -1861,20 +1861,20 @@
 **Pedir** — просить дать что-то или сделать что-то; **preguntar** — задавать вопрос, запрашивать информацию. Русское «спросить» иногда скрывает просьбу: «спросить дорогу» обычно *preguntar cómo llegar*.
 
 - *Pido un café.* — Я заказываю кофе. / *Pregunto cuánto cuesta el café.* — Я спрашиваю, сколько стоит кофе.
-- *Le pedí ayuda a Ana.* — Я попросил Аню о помощи. / *Le pregunté si podía ayudarme.* — Я спросил, может ли она мне помочь.
+- *Le pedí ayuda a Ana.* — Я попросил Ану о помощи. / *Le pregunté si podía ayudarme.* — Я спросил, может ли она мне помочь.
 - *Pide la cuenta, por favor.* — Попроси счёт, пожалуйста. / *Pregunta si podemos pagar con tarjeta.* — Спроси, можно ли заплатить картой.
 - *Te pido que hables más despacio.* — Я прошу тебя говорить медленнее. После просьбы с другим исполнителем — *que + Subjuntivo*.
 - *Te pregunto por qué hablas tan deprisa.* — Я спрашиваю тебя, почему ты говоришь так быстро. Косвенный вопрос не требует Subjuntivo сам по себе.
 - *Preguntó por ti.* — Он спрашивал о тебе. / *Pidió hablar contigo.* — Он попросил поговорить с тобой.
 
-**Управление:** *pedir algo a alguien; preguntar algo a alguien*. Получателя можно обозначить через *le*: *Le pido un favor; Le pregunto la hora*. Не переводите «попросить о помощи» как *preguntar ayuda*.
+**Управление:** *pedir algo a alguien; preguntar algo a alguien*. Получателя можно обозначить через *le*: *Le pido un favor; Le pregunto la hora* — я прошу его об одолжении; я спрашиваю у него, который час. Не переводите «попросить о помощи» как *preguntar ayuda*.
 
 ### Saber / conocer: знать, уметь или быть знакомым {level=A2}
 
 **Saber** — знать сведения, ответ, способ действия; **conocer** — быть знакомым с человеком, местом, произведением или предметной областью. Это ориентир, а не деление «факт / человек» без исключений: можно *conocer la respuesta* — знать ответ.
 
 - *Sé su nombre, pero no lo conozco.* — Я знаю его имя, но не знаком с ним.
-- *Conozco a Ana.* — Я знаком с Аней. Перед конкретным человеком — личное *a*.
+- *Conozco a Ana.* — Я знаком с Аной. Перед конкретным человеком — личное *a*.
 - *Conozco Madrid, pero no sé dónde está esta calle.* — Я знаю Мадрид, но не знаю, где эта улица.
 - *¿Sabes nadar?* — Ты умеешь плавать? **Saber + infinitivo**, без *a*: не *saber a nadar*.
 - *Sé cómo funciona.* — Я знаю, как это работает. / *Conozco este programa.* — Я знаком с этой программой.
@@ -1923,13 +1923,13 @@
 
 | Выражение | Значение |
 |---|---|
-| **poner la mesa** | Накрывать на стол: *Pon la mesa, por favor.* |
+| **poner la mesa** | Накрывать на стол: *Pon la mesa, por favor.* — Накрой на стол, пожалуйста. |
 | **poner atención (a)** | Обращать внимание (на); также *prestar atención (a)* |
 | **poner un ejemplo** | Привести пример |
 | **poner una denuncia** | Подать заявление о правонарушении; не любая бытовая жалоба |
 | **poner una multa (a alguien)** | Выписать штраф (кому-то): *Me pusieron una multa.* — Мне выписали штраф. |
 | **poner fin a** | Положить конец |
-| **poner en duda** | Ставить под сомнение: *Este dato pone en duda la teoría.* |
+| **poner en duda** | Ставить под сомнение: *Este dato pone en duda la teoría.* — Эти данные ставят теорию под сомнение. |
 | **poner en práctica** | Применять на практике |
 | **poner en marcha** | Запускать: *Pusieron en marcha el proyecto.* — Они запустили проект. |
 | **poner de moda** | Вводить в моду; сопоставьте с *ponerse de moda* в разделе 11 |
@@ -1996,7 +1996,7 @@
 - *Desde aquí veo el mar.* — Отсюда я вижу море. / *Mira el mar.* — Посмотри на море.
 - *Miré por la ventana, pero no vi a nadie.* — Я посмотрел в окно, но никого не увидел.
 - *Ayer vi una película.* — Вчера я посмотрел фильм. В Испании обычно **ver una película / ver la tele**, хотя по-русски «смотреть», а не «видеть».
-- *Voy a ver a Ana.* — Я собираюсь увидеться с Аней. Здесь *ver* не сводится к зрительному восприятию.
+- *Voy a ver a Ana.* — Я собираюсь увидеться с Аной. Здесь *ver* не сводится к зрительному восприятию.
 
 ### Sentir / sentirse: чувствовать что-то или чувствовать себя {#sentir-sentirse level=B1}
 
@@ -2097,7 +2097,7 @@
 
 | Конструкция | Смысл | Примеры и перевод |
 |---|---|---|
-| **esperar a alguien / algo** | ждать | *Te espero en la puerta.* — Жду тебя у входа. *Estamos esperando el autobús.* — Мы ждём автобус. Перед человеком — *a*: *Espero a Lucía.* — Я жду Люсию. |
+| **esperar a alguien / algo** | ждать | *Te espero en la puerta.* — Жду тебя у входа. *Estamos esperando el autobús.* — Мы ждём автобус. Перед человеком — *a*: *Espero a Lucía.* — Я жду Лусию. |
 | **esperar a + инфинитив** / **esperar a que + Subjuntivo** | ждать, пока; подождать, прежде чем | *Espera a llegar a casa para abrirlo.* — Подожди до дома, там и откроешь. *Espera a que termine la película.* — Подожди, пока закончится фильм. |
 | **esperar + инфинитив** / **esperar que + Subjuntivo** | надеяться | *Espero aprobar.* — Надеюсь сдать. *Espero que te guste.* — Надеюсь, тебе понравится. |
 | **esperar algo (de alguien)** | ожидать, рассчитывать | *No esperaba tanta gente.* — Я не ожидал столько народу. *Esperan mucho de ti.* — От тебя многого ждут. |
@@ -2164,15 +2164,15 @@
 
 ### Главный выбор: можно ли понять, о ком или о чём речь? {level=A2}
 
-Артикль согласуется с существительным в роде и числе. Выбирайте его по смыслу всей фразы: **известный / определимый объект**, **один из возможных объектов** или **вещество, занятие, категория без выделения отдельного экземпляра**. Первое упоминание часто вводится через *un / una*, но это подсказка, а не обязательное правило: *Cierra la puerta* понятно и без предыдущего упоминания двери.
+Артикль согласуется с существительным в роде и числе. Выбирайте его по смыслу всей фразы: **известный / определимый объект**, **один из возможных объектов** или **вещество, занятие, категория без выделения отдельного экземпляра**. Первое упоминание часто вводится через *un / una*, но это подсказка, а не обязательное правило: *Cierra la puerta* («закрой дверь») понятно и без предыдущего упоминания двери.
 
 | Выбор | Формы и смысл |
 |---|---|
-| **Определённый** | *el, la, los, las*: слушатель может определить нужный объект; также класс в целом: *el libro, la mesa, los perros, las ciudades*. |
-| **Неопределённый** | *un, una, unos, unas*: один экземпляр / какие-то объекты: *un libro, una mesa, unos perros, unas ciudades*. Во множественном числе часто «несколько». |
+| **Определённый** | *el, la, los, las*: слушатель может определить нужный объект; также класс в целом: *el libro, la mesa, los perros, las ciudades* — книга, стол, собаки, города. |
+| **Неопределённый** | *un, una, unos, unas*: один экземпляр / какие-то объекты: *un libro, una mesa, unos perros, unas ciudades* — книга, стол, какие-то собаки, какие-то города. Во множественном числе часто «несколько». |
 | **Без артикля (∅)** | *agua, libros, médico*: количество или экземпляр не выделяются; также устойчивые конструкции. Это отсутствие артикля, а не отдельное слово. |
 
-**Один предмет, три взгляда:** *Bebo café* — пью кофе (напиток); *pido un café* — заказываю порцию; *el café está frío* — конкретный кофе остыл. «Определённый» не равен «реально существующий»: в *He visto un perro* собака реальная, но слушателю ещё не указано, какая именно.
+**Один предмет, три взгляда:** *Bebo café* — пью кофе (напиток); *pido un café* — заказываю порцию; *el café está frío* — конкретный кофе остыл. «Определённый» не равен «реально существующий»: в *He visto un perro* («я видел собаку») собака реальная, но слушателю ещё не указано, какая именно.
 
 ### un / una / unos / unas: вводим экземпляр, порцию или оценку {level=A1}
 
@@ -2184,7 +2184,7 @@
 | Порция или разновидность вещества | *Dos cafés y una cerveza.* — Два кофе и одно пиво. *Es un vino de La Rioja.* — Это вино из Ла-Риохи, один из её сортов / видов. |
 | Приблизительное число | *Tardamos unos veinte minutos.* — Нам понадобилось около двадцати минут. Без *unos*: *veinte minutos* — двадцать минут. |
 
-**Un не всегда подчёркивает число «один».** *Necesito un bolígrafo* обычно просто вводит ручку; для контраста по количеству: *solo uno, no dos*. *Uno* перед существительным мужского рода сокращается до *un*: *un libro*, но *quiero uno*.
+**Un не всегда подчёркивает число «один».** *Necesito un bolígrafo* («мне нужна ручка») обычно просто вводит ручку; для контраста по количеству: *solo uno, no dos* — только один, не два. *Uno* перед существительным мужского рода сокращается до *un*: *un libro*, но *quiero uno* — «хочу один».
 
 ### el / la / los / las: объект узнаваем или речь о классе {level=A1}
 
@@ -2196,22 +2196,22 @@
 | Класс / понятие в целом | *Los gatos son curiosos.* — Кошки любопытны. *La libertad es importante.* — Свобода важна. *El agua es necesaria.* — Вода необходима. |
 | Единственный или ожидаемый в контексте | *El Sol; la directora del colegio; voy al supermercado.* — Солнце; директор школы; иду в супермаркет. Последнее может обозначать привычное место / занятие: слушатель не обязан знать адрес. |
 
-**Прилагательное само по себе не выбирает артикль:** *una casa grande* — какой-то большой дом; *la casa grande* — определимый большой дом; *necesito agua fría* — нужна холодная вода. Абстрактное слово тоже бывает без артикля: *tengo miedo, con paciencia, necesito libertad*.
+**Прилагательное само по себе не выбирает артикль:** *una casa grande* — какой-то большой дом; *la casa grande* — определимый большой дом; *necesito agua fría* — нужна холодная вода. Абстрактное слово тоже бывает без артикля: *tengo miedo, con paciencia, necesito libertad* — мне страшно, с терпением, мне нужна свобода.
 
 ### Без артикля: вещество, множество, роль и устойчивое сочетание {level=A2}
 
 | Случай | Пример и ограничение |
 |---|---|
-| Неопределённое вещество или множество в дополнении | *Compro leche; leo revistas; hay pan; necesito zapatos.* — Покупаю молоко; читаю журналы; есть хлеб; нужна обувь. Но *compro la leche para el desayuno* может обозначать определённое молоко. |
-| Профессия / статус после ser | *Es dentista; soy estudiante; es española.* — Она стоматолог; я студент; она испанка. *Es una dentista estupenda* — оценка; *es la dentista de mi hijo* — конкретная роль. Классифицирующее прилагательное не всегда требует *un*: *es médico rural*. |
-| Владение или обычное состояние | *Tengo coche; llevo gafas; tengo hambre / sueño / miedo / ganas.* Учите сочетания целиком. *Tengo un coche antiguo* выделяет автомобиль и описывает его. |
-| Материал, вид, назначение после de | *Mesa de madera; zumo de manzana; libro de historia.* Но *la madera del jardín* — определённая древесина, артикль сохраняется. |
-| Образ действия и устойчивые выражения | *Con cuidado, con alegría; en casa, en clase; a pie, en tren.* Но *en la casa de Ana, en el tren de las ocho* — определённый объект. |
-| Перед существительным уже mi / este / algún… | *Mi libro, esta calle, algún día, otra oportunidad, medio litro*. Не *el mi libro* в обычной современной речи. Но *el libro mío* и *el mío* — другие конструкции. |
-| Языки и учебные предметы | *Hablo español; estudio francés; tengo clase de matemáticas.* Но *el español es útil; me gusta la historia*. С *aprender / estudiar* язык встречается и с артиклем: это зависит от конструкции и контекста. |
-| Месяцы, времена года и надписи | *En abril, en invierno; Farmacia, Entrada*. С уточнением возможен артикль: *en el invierno de 2020*. Отсутствие артикля в заголовке не переносите на обычную фразу. |
+| Неопределённое вещество или множество в дополнении | *Compro leche; leo revistas; hay pan; necesito zapatos.* — Покупаю молоко; читаю журналы; есть хлеб; нужна обувь. Но *compro la leche para el desayuno* («покупаю молоко к завтраку») может обозначать определённое молоко. |
+| Профессия / статус после ser | *Es dentista; soy estudiante; es española.* — Она стоматолог; я студент; она испанка. *Es una dentista estupenda* — «она прекрасный стоматолог», оценка; *es la dentista de mi hijo* — «она стоматолог моего сына», конкретная роль. Классифицирующее прилагательное не всегда требует *un*: *es médico rural* — он сельский врач. |
+| Владение или обычное состояние | *Tengo coche; llevo gafas; tengo hambre / sueño / miedo / ganas.* — У меня есть машина; я ношу очки; я хочу есть / спать, мне страшно, мне хочется. Учите сочетания целиком. *Tengo un coche antiguo* («у меня старая машина») выделяет автомобиль и описывает его. |
+| Материал, вид, назначение после de | *Mesa de madera; zumo de manzana; libro de historia.* — Деревянный стол; яблочный сок; книга по истории. Но *la madera del jardín* («древесина из сада») — определённая древесина, артикль сохраняется. |
+| Образ действия и устойчивые выражения | *Con cuidado, con alegría; en casa, en clase; a pie, en tren.* — Осторожно, с радостью; дома, на занятии; пешком, на поезде. Но *en la casa de Ana, en el tren de las ocho* («в доме Аны, в восьмичасовом поезде») — определённый объект. |
+| Перед существительным уже mi / este / algún… | *Mi libro, esta calle, algún día, otra oportunidad, medio litro* — моя книга, эта улица, когда-нибудь, другая возможность, пол-литра. Не *el mi libro* в обычной современной речи. Но *el libro mío* («моя книга») и *el mío* («мой») — другие конструкции. |
+| Языки и учебные предметы | *Hablo español; estudio francés; tengo clase de matemáticas.* — Я говорю по-испански; учу французский; у меня урок математики. Но *el español es útil; me gusta la historia* — испанский полезен; мне нравится история. С *aprender / estudiar* язык встречается и с артиклем: это зависит от конструкции и контекста. |
+| Месяцы, времена года и надписи | *En abril, en invierno; Farmacia, Entrada* — в апреле, зимой; «Аптека», «Вход». С уточнением возможен артикль: *en el invierno de 2020* — зимой 2020 года. Отсутствие артикля в заголовке не переносите на обычную фразу. |
 
-**Не удаляйте артикль только из-за отрицания:** *No tengo coche* — у меня нет машины; *no tengo el coche hoy* — сегодня машина не у меня; *no tengo un coche, tengo dos* — у меня не одна машина, а две. Единственное число исчисляемого существительного без определителя возможно не везде: обычно *compro un libro*, а не *compro libro*.
+**Не удаляйте артикль только из-за отрицания:** *No tengo coche* — у меня нет машины; *no tengo el coche hoy* — сегодня машина не у меня; *no tengo un coche, tengo dos* — у меня не одна машина, а две. Единственное число исчисляемого существительного без определителя возможно не везде: обычно *compro un libro* («покупаю книгу»), а не *compro libro*.
 
 ### hay / estar и gustar: выбирает смысл, а не один глагол {level=A2}
 
@@ -2226,13 +2226,13 @@
 
 | Тема | Что запомнить |
 |---|---|
-| Дни недели, дата, время | *El martes* — в конкретный вторник; *los martes* — по вторникам. Но *hoy es martes*. *El 3 de mayo; es la una; son las cuatro; a las cuatro*. |
-| Части тела и одежда | *Me lavo las manos; me duele la espalda; se puso el abrigo.* Владельца обычно показывает местоимение / контекст. Притяжательное возможно при контрасте: *mi mano, no la tuya*. |
-| Музыка, игры, спорт | *Tocar la guitarra; jugar al tenis / al fútbol / a las cartas*. Сочетания со спортом различаются по региону: в Америке также *jugar fútbol*. В *hacer deporte, practicar tenis* артикля нет. |
-| Титул и прямое обращение | *La señora López no está; el profesor Ruiz llega hoy.* Но *¡Buenos días, señora López!; Doctor, venga.* *Don / doña* обычно без артикля: *don Miguel*. Обычные имена: *Ana, Pedro*. |
+| Дни недели, дата, время | *El martes* — в конкретный вторник; *los martes* — по вторникам. Но *hoy es martes* — сегодня вторник. *El 3 de mayo; es la una; son las cuatro; a las cuatro* — третьего мая; час; четыре часа; в четыре. |
+| Части тела и одежда | *Me lavo las manos; me duele la espalda; se puso el abrigo.* — Я мою руки; у меня болит спина; он надел пальто. Владельца обычно показывает местоимение / контекст. Притяжательное возможно при контрасте: *mi mano, no la tuya* — моя рука, а не твоя. |
+| Музыка, игры, спорт | *Tocar la guitarra; jugar al tenis / al fútbol / a las cartas* — играть на гитаре; играть в теннис / в футбол / в карты. Сочетания со спортом различаются по региону: в Америке также *jugar fútbol*. В *hacer deporte, practicar tenis* («заниматься спортом, теннисом») артикля нет. |
+| Титул и прямое обращение | *La señora López no está; el profesor Ruiz llega hoy.* — Сеньоры Лопес нет; преподаватель Руис приезжает сегодня. Но *¡Buenos días, señora López!; Doctor, venga.* — Добрый день, сеньора Лопес!; Доктор, подойдите. *Don / doña* обычно без артикля: *don Miguel*. Обычные имена: *Ana, Pedro*. |
 | Географические названия | *España, Madrid*, но *el Amazonas, el mar Negro, los Alpes*. С некоторыми странами артикль варьируется: *(el) Perú, (la) Argentina*; обычно *la India, el Reino Unido*. Учите название целиком. |
-| Часть собственного имени | *El Salvador, El Cairo, La Habana*. Большая буква относится к имени; сравните *el Perú* с обычным строчным артиклем. При уточнении: *la España actual, el Madrid de los años ochenta*. |
-| Проценты и превосходная степень | *El 80 % de la clase; es la más rápida; el mejor resultado.* С притяжательным: *mi mejor amigo*, без дополнительного *el*. См. раздел 27. |
+| Часть собственного имени | *El Salvador, El Cairo, La Habana*. Большая буква относится к имени; сравните *el Perú* с обычным строчным артиклем. При уточнении: *la España actual, el Madrid de los años ochenta* — современная Испания, Мадрид восьмидесятых. |
+| Проценты и превосходная степень | *El 80 % de la clase; es la más rápida; el mejor resultado.* — 80 % класса; она самая быстрая; лучший результат. С притяжательным: *mi mejor amigo* («мой лучший друг»), без дополнительного *el*. См. раздел 27. |
 | todo, otro, medio | *Todo el día* — весь день; *todos los días* — каждый день; но *todo hombre* — всякий человек. *Otro café* — ещё кофе; *medio kilo* — полкило, но *la otra mitad* — другая половина. |
 
 ### Слияния al / del и женский род с el {level=B1}
@@ -2241,10 +2241,10 @@
 **Потренироваться:** артикль и согласование трудных слов — *el mapa, la mano, el agua* — [drills.f-y.name/es/genero](https://drills.f-y.name/es/genero).
 :::
 
-- *a + el → al; de + el → del*: *voy al parque; vuelvo del trabajo; conozco al vecino*. Это касается артикля, но не местоимения *él*: *hablo de él; se lo doy a él*.
-- Перед *la, los, las* слияния нет: *a la escuela, de los amigos*. Если *El* входит в имя собственное: *viajo a El Salvador; vengo de El Cairo*.
-- Перед существительным женского рода с начальным **ударным a- / ha-** непосредственно ставится *el*: *el agua fría, el águila blanca, el hambre*. Род остаётся женским: *esta agua, mucha hambre, las águilas*.
-- Если между артиклем и существительным есть слово, снова *la*: *la misma agua, la única arma*. Перед безударным *a-* тоже *la*: *la amiga, la arena*. Обычно *un aula, un águila*; это не делает слова мужскими. Названия букв — особый случай: *la a, la hache*.
+- *a + el → al; de + el → del*: *voy al parque; vuelvo del trabajo; conozco al vecino* — иду в парк; возвращаюсь с работы; знаю соседа. Это касается артикля, но не местоимения *él*: *hablo de él; se lo doy a él* — говорю о нём; отдаю это ему.
+- Перед *la, los, las* слияния нет: *a la escuela, de los amigos* — в школу, от друзей. Если *El* входит в имя собственное: *viajo a El Salvador; vengo de El Cairo* — еду в Сальвадор; приехал из Каира.
+- Перед существительным женского рода с начальным **ударным a- / ha-** непосредственно ставится *el*: *el agua fría, el águila blanca, el hambre* — холодная вода, белый орёл, голод. Род остаётся женским: *esta agua, mucha hambre, las águilas* — эта вода, сильный голод, орлы.
+- Если между артиклем и существительным есть слово, снова *la*: *la misma agua, la única arma* — та же вода, единственное оружие. Перед безударным *a-* тоже *la*: *la amiga, la arena* — подруга, песок. Обычно *un aula, un águila* («аудитория, орёл»); это не делает слова мужскими. Названия букв — особый случай: *la a, la hache*.
 
 ### Нейтральное lo и существительное, которое не повторяют {level=B1}
 
@@ -2286,7 +2286,7 @@
 
 **Разберите одну фразу:** *Doy el libro a Ana* — «Я даю книгу Ане». *El libro* — то, что дают → **lo**; *a Ana* — получатель → **le**. Поэтому *Lo doy* — «Я отдаю его», *Le doy el libro* — «Я даю ей книгу».
 
-**Предлог a сам по себе ничего не решает:** перед человеком он бывает и у прямого дополнения: *Veo a Juan → Lo veo*. Сравните: *Le escribo a Ana* — «Пишу Ане», но *La espero* — «Жду её». Запоминайте управление испанского глагола; *le* не означает просто «человек».
+**Предлог a сам по себе ничего не решает:** перед человеком он бывает и у прямого дополнения: *Veo a Juan → Lo veo* — «вижу Хуана → вижу его». Сравните: *Le escribo a Ana* — «Пишу Ане», но *La espero* — «Жду её». Запоминайте управление испанского глагола; *le* не означает просто «человек».
 
 ### Все лица: me, te, nos, os {level=A2}
 
@@ -2307,15 +2307,15 @@
 - *Le doy el libro a Ana → Se lo doy (a Ana).* — Я даю книгу Ане → Я даю её ей.
 - *Les envío las fotos a mis padres → Se las envío.* — Я отправляю фотографии родителям → Я отправляю их им.
 
-Здесь **se** означает «ему / ей / им / Вам», а не «себя»; число получателей оно не показывает. При необходимости уточните: *Se lo doy a ella / a ellos*. Форма *lo / la / los / las* согласуется с передаваемым объектом, а не с получателем.
+Здесь **se** означает «ему / ей / им / Вам», а не «себя»; число получателей оно не показывает. При необходимости уточните: *Se lo doy a ella / a ellos* — «даю это ей / им». Форма *lo / la / los / las* согласуется с передаваемым объектом, а не с получателем.
 
 ### Куда ставить местоимения {level=B1}
 
 О порядке слов и об ударении в слитных формах (*dámelo, díselo*) — [раздел 17](#порядок-слов-и-безличность).
 
 - **Перед личной формой:** *Lo veo; No la conozco; Se lo he dicho* — «Я его вижу; Я её не знаю; Я ему / ей это сказал». В сложном времени — перед *haber*, не между ним и причастием.
-- **С инфинитивом и герундием — слитно в конце:** *verlo, darle, diciéndolo*. В конструкциях типа *querer + infinitivo, ir a + infinitivo, estar + gerundio* возможны оба места: *Lo quiero ver = Quiero verlo; Se lo voy a dar = Voy a dárselo; Lo estoy leyendo = Estoy leyéndolo*. Два местоимения сохраняют вместе.
-- **Утвердительный приказ — слитно после глагола:** *Dámelo* — «Дай мне это»; *Díselo* — «Скажи ему / ей это». **Отрицательный — перед:** *No me lo des; No se lo digas*. При присоединении иногда нужен знак ударения.
+- **С инфинитивом и герундием — слитно в конце:** *verlo, darle, diciéndolo* — видеть его, дать ему, говоря это. В конструкциях типа *querer + infinitivo, ir a + infinitivo, estar + gerundio* возможны оба места: *Lo quiero ver = Quiero verlo; Se lo voy a dar = Voy a dárselo; Lo estoy leyendo = Estoy leyéndolo* — хочу это увидеть; я ему это отдам; я сейчас это читаю. Два местоимения сохраняют вместе.
+- **Утвердительный приказ — слитно после глагола:** *Dámelo* — «Дай мне это»; *Díselo* — «Скажи ему / ей это». **Отрицательный — перед:** *No me lo des; No se lo digas* — «Не давай мне это; Не говори ему этого». При присоединении иногда нужен знак ударения.
 
 ### Частые ловушки {level=B1}
 
@@ -2349,7 +2349,7 @@
 - *La mochila es mía; estos libros son míos.* — Рюкзак мой; эти книги мои. Род / число от *mochila / libros*, не от пола говорящего.
 - *¿Es tu móvil? — No, el mío es negro.* — Это твой телефон? — Нет, мой чёрный. При замене существительного обычно артикль: *el mío*. В сказуемом о принадлежности обычно без него: *es mío*.
 - *Un amigo mío* — один мой знакомый; *mi amigo* — мой друг, определимый из контекста. Не *un mi amigo* в нейтральной общеиспанской модели.
-- *Su coche* может быть его, её, Вашей или их машиной. При неоднозначности: *el coche de ella / de ellos / de usted*. *Su* само по себе не показывает пол владельца.
+- *Su coche* может быть его, её, Вашей или их машиной. При неоднозначности: *el coche de ella / de ellos / de usted* — её / их / ваша машина. *Su* само по себе не показывает пол владельца.
 
 ### Указательные: расстояние, время и контекст {level=A2}
 
@@ -2368,7 +2368,7 @@
 
 ### После предлога: mí / ti и conmigo / contigo {level=A2}
 
-*Para mí, de ti, sin él, entre nosotros, con ella, con usted*. С *con*: *conmigo, contigo, consigo* (с собой, о 3-м лице). *Mí* с ударением — «мной / меня» после предлога, *mi* без ударения — «мой»; *ti* всегда без ударения. Но *entre tú y yo* — особая модель, не *entre ti y mí*. *Según tú* — по-твоему.
+*Para mí, de ti, sin él, entre nosotros, con ella, con usted* — для меня, от тебя, без него, между нами, с ней, с вами. С *con*: *conmigo, contigo, consigo* (с собой, о 3-м лице). *Mí* с ударением — «мной / меня» после предлога, *mi* без ударения — «мой»; *ti* всегда без ударения. Но *entre tú y yo* («между нами, между тобой и мной») — особая модель, не *entre ti y mí*. *Según tú* — по-твоему.
 
 *Hazlo tú mismo* — сделай сам; *lo hizo por sí mismo* — сделал самостоятельно (3-е лицо). Не путайте *sí mismo* с *si* «если».
 
@@ -2384,11 +2384,11 @@
 |---|---|
 | **que** | Люди и предметы: *la chica que vive aquí; el libro que compré*. — Девушка, которая здесь живёт; книга, которую я купил. Не нужно местоимение-дубль: *el libro que compré*, не *que lo compré* в нейтральной конструкции. |
 | **el que / la que / los que / las que** | Самостоятельно: *el que llamó* — тот, кто звонил; с предлогом: *la chica con la que vivo* — девушка, с которой живу. Род / число по тому, к чему относимся. |
-| **quien / quienes** | Только люди: *la persona con quien hablé; Ana, quien vive aquí,…*. Без запятой непосредственно после имени существительного чаще *que*: *la chica que vino*, не универсальная замена на *quien*. |
+| **quien / quienes** | Только люди: *la persona con quien hablé; Ana, quien vive aquí,…* — человек, с которым я говорил; Ана, которая здесь живёт,…. Без запятой непосредственно после имени существительного чаще *que*: *la chica que vino* («девушка, которая пришла»), не универсальная замена на *quien*. |
 | **lo que** | «То, что», без конкретного существительного: *No entiendo lo que dices.* — Не понимаю то, что ты говоришь. *Llegó tarde, lo que me molestó* — опоздал, что меня расстроило (вся ситуация). |
-| **cuyo / cuya / cuyos / cuyas** | Принадлежность: *una vecina cuyo hijo estudia aquí* — соседка, чей сын здесь учится. Согласование с принадлежащим: *una vecina cuyas hijas…*, не с соседкой. Обычно письменнее; в разговоре можно перестроить: *tengo una vecina y su hijo…*. |
-| **donde / cuando / como** | Место, время, способ: *el sitio donde quedamos; el día en que llegaste; la manera como lo hizo*. Для времени также часто *el día que llegaste*. |
-| **el cual / la cual…** | Более формальный вариант, особенно после предлогов: *el motivo por el cual…*. Не нужен вместо каждого обычного *que*. |
+| **cuyo / cuya / cuyos / cuyas** | Принадлежность: *una vecina cuyo hijo estudia aquí* — соседка, чей сын здесь учится. Согласование с принадлежащим: *una vecina cuyas hijas…* («соседка, чьи дочери…»), не с соседкой. Обычно письменнее; в разговоре можно перестроить: *tengo una vecina y su hijo…* — у меня есть соседка, и её сын…. |
+| **donde / cuando / como** | Место, время, способ: *el sitio donde quedamos; el día en que llegaste; la manera como lo hizo* — место, где мы встретились; день, когда ты приехал; то, как он это сделал. Для времени также часто *el día que llegaste* с тем же смыслом. |
+| **el cual / la cual…** | Более формальный вариант, особенно после предлогов: *el motivo por el cual…* — причина, по которой…. Не нужен вместо каждого обычного *que*. |
 
 ### Предлог остаётся при относительном слове {level=B1}
 
@@ -2421,12 +2421,12 @@
 | Нужное значение / какой из вариантов | *¿Cuál es tu dirección?* — Какой у тебя адрес? *¿Cuál prefieres, este o ese?* — Какой предпочитаешь? Не обязательно выбирать из физически показанных предметов. |
 | Какой + существительное | В Испании обычно *¿Qué autobús va al centro? ¿Qué talla usas?* — Какой автобус идёт в центр? Какой размер носишь? *Cuál + существительное* употребляется чаще в Америке и не является общей ошибкой. |
 | Кто / кого / с кем | *¿Quién viene? ¿A quién llamas? ¿Con quién vives?* — Кто придёт? Кому звонишь? С кем живёшь? Предлог определяется испанским глаголом. Мн. ч. *¿Quiénes son?* |
-| Где / куда / откуда | *¿Dónde estás? ¿Adónde vas? ¿De dónde vienes?* — Где ты? Куда идёшь? Откуда идёшь? Для направления допустимы *adónde / a dónde* и в ряде контекстов *dónde*: *¿Dónde vas?* |
+| Где / куда / откуда | *¿Dónde estás? ¿Adónde vas? ¿De dónde vienes?* — Где ты? Куда идёшь? Откуда идёшь? Для направления допустимы *adónde / a dónde* и в ряде контекстов *dónde*: *¿Dónde vas?* — Куда идёшь? |
 | Когда / во сколько / как долго | *¿Cuándo vienes? ¿A qué hora? ¿Cuánto tiempo te quedas?* — Когда приезжаешь? Во сколько? На сколько остаёшься? |
 | Как / какой по свойствам | *¿Cómo estás? ¿Cómo es tu piso?* — Как ты? Какая у тебя квартира? *¿Cómo te llamas?* — Как тебя зовут? |
 | Сколько | *¿Cuánto cuesta? ¿Cuánta agua? ¿Cuántos días? ¿Cuántas personas?* — Сколько стоит? Сколько воды / дней / человек? Перед существительным — род и число. |
 | Почему / зачем | *¿Por qué te vas? ¿Para qué sirve esto?* — Почему уходишь? Для чего это нужно? *Porque estoy cansado* — потому что устал. |
-| Чей | *¿De quién es esta chaqueta?* — Чья это куртка? *Es mía / es de Ana.* — Моя / Ани. |
+| Чей | *¿De quién es esta chaqueta?* — Чья это куртка? *Es mía / es de Ana.* — Моя / Аны. |
 
 ### Qué или cuál: проверка в три шага {level=A2}
 
@@ -2449,7 +2449,7 @@
 
 *No sé dónde está; dime qué quieres; ¿sabes cuánto cuesta?* — Не знаю, где это; скажи, чего хочешь; знаешь, сколько стоит? Вложенный вопрос не обязательно имеет собственные знаки *¿…?*, но *qué, cuál, quién, cómo, cuándo, dónde, cuánto* остаются с ударением.
 
-**Да / нет → si без ударения:** *¿Vienes? → Te pregunto si vienes.* — Спрашиваю, придёшь ли. Сравните *sí* — «да». Не добавляйте *que*: обычная модель *me preguntó dónde vivía*, не *me preguntó que dónde vivía* в нейтральном пересказе.
+**Да / нет → si без ударения:** *¿Vienes? → Te pregunto si vienes.* — Спрашиваю, придёшь ли. Сравните *sí* — «да». Не добавляйте *que*: обычная модель *me preguntó dónde vivía* («он спросил, где я живу»), не *me preguntó que dónde vivía* в нейтральном пересказе.
 
 **Быстрая проверка ударения.** Если слово можно превратить в прямой вопрос (*¿Qué quieres?*), нужно ударение: *No sé qué quieres.* — Не знаю, чего ты хочешь. Если оно только соединяет две части (*Sé que vienes.* — Знаю, что ты придёшь), ударения нет. Так же отличаются *cuando / cuándo, como / cómo, donde / dónde*.
 
@@ -2480,7 +2480,7 @@
 | **¡Qué + существительное!** | *¡Qué casa!* — Ну и дом! *¡Qué frío!* — Ну и холод! Без прилагательного оценка понятна по интонации и ситуации. |
 | **¡Qué + существительное + más / tan + прилагательное!** | *¡Qué gato más bonito!* / *¡Qué gato tan bonito!* — Какой красивый кот! *¡Qué día más largo!* — Какой длинный день! |
 
-Если прилагательное стоит **после** существительного, между ними нужны *más* или *tan*: *¡Qué gato más bonito!*, а не *¡Qué gato bonito!*. Здесь *más* и *tan* не значат «более» и «так», они только усиливают. *Más* звучит чуть разговорнее, *tan* нейтральнее.
+Если прилагательное стоит **после** существительного, между ними нужны *más* или *tan*: *¡Qué gato más bonito!* — «Какой красивый кот!», а не *¡Qué gato bonito!*. Здесь *más* и *tan* не значат «более» и «так», они только усиливают. *Más* звучит чуть разговорнее, *tan* нейтральнее.
 
 - *¡Qué vestido tan precioso!* — Какое красивое платье!
 - *¡Qué casas más bonitas!* — Какие красивые дома! Прилагательное согласуется с существительным.
@@ -2488,7 +2488,7 @@
 
 ### ¡Qué + прилагательное + глагол! {level=B1}
 
-Глагол с подлежащим ставят после оценки: *¡Qué bonito es este pueblo!* — Какая красивая эта деревня! *¡Qué cansada estoy!* — Как я устала! *¡Qué calor hace!* — Какая жара! Глагол можно опустить: *¡Qué bonito este pueblo!*
+Глагол с подлежащим ставят после оценки: *¡Qué bonito es este pueblo!* — Какая красивая эта деревня! *¡Qué cansada estoy!* — Как я устала! *¡Qué calor hace!* — Какая жара! Глагол можно опустить: *¡Qué bonito este pueblo!* — «Какая красивая деревня!»
 
 ### ¡Cuánto…! и ¡Cómo…! {level=B1}
 
@@ -2545,7 +2545,7 @@
 | **tanto + существительное + como** | *Tengo tanto trabajo como tú; tantas dudas como antes.* — Столько же работы, сколько у тебя; столько же сомнений, сколько раньше. |
 | **глагол + tanto como** | *No duermo tanto como tú.* — Сплю не столько, сколько ты. Без *tan*. |
 | **igual de + признак + que** | *Este es igual de bueno que el otro.* — Этот такой же хороший, как другой. *Es igual que el mío* — такой же, как мой. |
-| **mejor / peor, mayor / menor** | *Este es mejor; ella es mayor que yo.* — Этот лучше; она старше меня. Обычно не *más mejor*. *Más grande* также нормально для размера: *una mesa más grande*. |
+| **mejor / peor, mayor / menor** | *Este es mejor; ella es mayor que yo.* — Этот лучше; она старше меня. Обычно не *más mejor*. *Más grande* также нормально для размера: *una mesa más grande* — стол побольше. |
 
 ### Самый: среди какой группы? {level=A2}
 
@@ -2569,7 +2569,7 @@
 
 ### До или после существительного {level=B1}
 
-После существительного прилагательное часто выделяет вид / свойство: *una camisa blanca, una película española*. Перед ним может выражать оценку или менять значение. Это тенденция, а не свободная перестановка любого слова.
+После существительного прилагательное часто выделяет вид / свойство: *una camisa blanca, una película española* — белая рубашка, испанский фильм. Перед ним может выражать оценку или менять значение. Это тенденция, а не свободная перестановка любого слова.
 
 | Перед существительным | После существительного |
 |---|---|
@@ -2582,10 +2582,10 @@
 
 ### Короткие формы и согласование {level=A2}
 
-- *Bueno → buen; malo → mal* перед мужским ед. числом: *un buen día, un mal momento*. Но *una buena idea, unos buenos días*.
-- *Grande → gran* перед ед. числом обоих родов: *un gran amigo, una gran oportunidad*. После: *un amigo grande*. После *más / menos*: *el más grande artista* — форма *grande* сохраняется.
-- *Primero → primer; tercero → tercer* перед мужским ед. числом: *el primer día, el tercer intento*. Женский род: *la primera vez, la tercera planta*. См. раздел 43.
-- Прилагательное согласуется: *casas blancas, problemas difíciles*. Окончание *-e* обычно общее по роду (*un chico / una chica inteligente*), но число меняется. Непосредственно после *ser / estar* тоже: *ellas están cansadas*.
+- *Bueno → buen; malo → mal* перед мужским ед. числом: *un buen día, un mal momento* — хороший день, неподходящий момент. Но *una buena idea, unos buenos días* — хорошая идея, несколько хороших дней.
+- *Grande → gran* перед ед. числом обоих родов: *un gran amigo, una gran oportunidad* — большой друг, прекрасная возможность. После: *un amigo grande* — крупный друг. После *más / menos*: *el más grande artista* («величайший художник») — форма *grande* сохраняется.
+- *Primero → primer; tercero → tercer* перед мужским ед. числом: *el primer día, el tercer intento* — первый день, третья попытка. Женский род: *la primera vez, la tercera planta* — первый раз, третий этаж. См. раздел 43.
+- Прилагательное согласуется: *casas blancas, problemas difíciles* — белые дома, трудные проблемы. Окончание *-e* обычно общее по роду (*un chico / una chica inteligente* — умный парень / умная девушка), но число меняется. Непосредственно после *ser / estar* тоже: *ellas están cansadas* — они устали.
 
 ### Прилагательные национальности: francés, francesa, franceses {level=A2}
 
@@ -2600,7 +2600,7 @@
 | **-e, -a** | не меняется | *+ -s* | *estadounidense, canadiense, belga, croata* — *Ana es canadiense y Marta es belga.* — Ана канадка, а Марта бельгийка. |
 | **-í, -ú** с ударением | не меняется | обычно *+ -es* | *marroquí → marroquíes; iraní → iraníes; hindú → hindúes* — *Los dueños del bar son marroquíes.* — Хозяева бара марокканцы. В разговоре встречается и *marroquís*. |
 
-**Почему исчезает знак ударения.** В *francés* ударный последний слог, и слово кончается на *-s*, поэтому нужен знак. В *francesa, franceses* ударение остаётся на том же звуке, но теперь это предпоследний слог перед гласной или *-s*. Такой слог ударный по общему правилу, знак не нужен (подробнее — в [разделе 40](#чтение-и-произношение)). Так же: *alemán → alemanes*, *portugués → portuguesa*.
+**Почему исчезает знак ударения.** В *francés* ударный последний слог, и слово кончается на *-s*, поэтому нужен знак. В *francesa, franceses* ударение остаётся на том же звуке, но теперь это предпоследний слог, а слово кончается на гласную или *-s*. По общему правилу такое слово и так читается с ударением на предпоследнем слоге, поэтому знак не нужен (подробнее — в [разделе 40](#чтение-и-произношение)). Так же: *alemán → alemanes*, *portugués → portuguesa*.
 
 **Строчная буква.** В испанском прилагательные национальности, названия языков и жителей пишутся со строчной: *la cocina mexicana* — мексиканская кухня, *hablo alemán* — я говорю по-немецки, *los franceses* — французы. С заглавной пишут только страну: *Francia, Alemania*. Названия языков мужского рода, после *hablar* артикль обычно не ставят: *¿Hablas portugués?* — Ты говоришь по-португальски?
 
@@ -2625,12 +2625,12 @@
 | *Me gusta.* — Мне нравится. | *A mí también.* — Мне тоже. | *A mí no.* — А мне нет. |
 | *No me gusta.* — Мне не нравится. | *A mí tampoco.* — Мне тоже не нравится. | *A mí sí.* — А мне нравится. |
 
-- *Ana habla francés y yo también.* — Аня говорит по-французски, и я тоже.
-- *Ana no conduce y yo tampoco.* — Аня не водит, и я тоже не вожу.
+- *Ana habla francés y yo también.* — Ана говорит по-французски, и я тоже.
+- *Ana no conduce y yo tampoco.* — Ана не водит, и я тоже не вожу.
 - *No tengo coche. Tampoco tengo moto.* — У меня нет машины. Мотоцикла тоже нет.
 - *No tengo coche ni moto.* — У меня нет ни машины, ни мотоцикла.
 
-**Отрицание:** *Tampoco lo sé* или *No lo sé tampoco*. Если *tampoco* перед глаголом, дополнительное *no* не требуется. В ответе сохраняйте конструкцию: *Me interesa → A mí también*, а не механическое *yo también*.
+**Отрицание:** *Tampoco lo sé* или *No lo sé tampoco* («я тоже не знаю»). Если *tampoco* перед глаголом, дополнительное *no* не требуется. В ответе сохраняйте конструкцию: *Me interesa → A mí también* («Мне интересно» → «Мне тоже»), а не механическое *yo también*.
 
 ### Отрицание: no, nada, nadie, nunca и парные слова {level=A2}
 
@@ -2645,7 +2645,7 @@
 | **también** — тоже | **tampoco** — тоже не | *Yo también. / Yo tampoco.* — Я тоже. / Я тоже нет. |
 | **o… o…** — или… или… | **ni… ni…** — ни… ни… | *No como carne ni pescado.* — Я не ем ни мяса, ни рыбы. |
 
-- **Слово после глагола требует *no* перед глаголом:** *No viene nadie; no lo he visto nunca; no tengo ninguna idea.* Если отрицательное слово стоит перед глаголом, *no* не нужно: *Nadie viene; nunca lo he visto; ninguna idea me convence.*
+- **Слово после глагола требует *no* перед глаголом:** *No viene nadie; no lo he visto nunca; no tengo ninguna idea.* — Никто не придёт; я никогда этого не видел; у меня нет ни одной идеи. Если отрицательное слово стоит перед глаголом, *no* не нужно: *Nadie viene; nunca lo he visto; ninguna idea me convence.* — Никто не придёт; я никогда этого не видел; ни одна идея меня не убеждает.
 - **Отрицательных слов может быть несколько:** *No cuenta nunca nada a nadie.* — Он (она) никогда никому ничего не рассказывает. Каждое слово усиливает отрицание, а не отменяет его.
 - **Личное *a* сохраняется:** *No veo a nadie* — никого не вижу (человек — прямое дополнение); *no veo nada* — ничего не вижу (предмет, без *a*).
 - ***Nada* в роли «совсем не»:** *No me gusta nada.* — Мне совсем не нравится. *No es nada fácil.* — Это совсем не просто.
@@ -2672,7 +2672,7 @@
 
 ### Tan / tanto: «такой / настолько» и «столько» {level=B1}
 
-**Tan + прилагательное / наречие**; **tanto + глагол или существительное**. При существительном — согласование: *tanto dinero, tanta agua, tantos libros, tantas preguntas*.
+**Tan + прилагательное / наречие**; **tanto + глагол или существительное**. При существительном — согласование: *tanto dinero, tanta agua, tantos libros, tantas preguntas* — столько денег, столько воды, столько книг, столько вопросов.
 
 - *Es tan caro que no puedo comprarlo.* — Это настолько дорого, что я не могу это купить.
 - *Habla tan rápido que no lo entiendo.* — Он говорит так быстро, что я его не понимаю.
@@ -2682,7 +2682,7 @@
 - *Tiene tantos libros como tú.* — У него столько же книг, сколько у тебя.
 - *No es tan difícil.* — Это не так уж сложно. / *No cuesta tanto.* — Это не так уж дорого.
 
-**Сравнение равенства:** *tan… como* для качества; *tanto… como* для количества. *Tan* не согласуется: *tan alto / tan altas*.
+**Сравнение равенства:** *tan… como* для качества; *tanto… como* для количества. *Tan* не согласуется: *tan alto / tan altas* — такой высокий / такие высокие.
 
 ### Mejor / el mejor: лучше или лучший {level=A2}
 
@@ -2691,11 +2691,11 @@
 - *Este restaurante es mejor que aquel.* — Этот ресторан лучше того.
 - *Es el mejor restaurante del barrio.* — Это лучший ресторан района.
 - *Hoy me siento mejor.* — Сегодня я чувствую себя лучше. Здесь *mejor* относится к состоянию; *el* не нужен.
-- *Ana habla español mejor que yo.* — Аня говорит по-испански лучше меня.
+- *Ana habla español mejor que yo.* — Ана говорит по-испански лучше меня.
 - *Estos libros son mejores.* — Эти книги лучше. / *Son los mejores libros del curso.* — Это лучшие книги курса.
 - *Es mi mejor amigo.* — Это мой лучший друг. Перед притяжательным *mi* отдельный артикль не ставится.
 
-**Mejor** не меняется по роду (*un resultado mejor; una idea mejor*), но как прилагательное меняется по числу (*ideas mejores*). Как наречие — неизменно: *Ellas hablan mejor*. Не *más mejor*. Аналогично: *peor / el peor* — хуже / худший.
+**Mejor** не меняется по роду (*un resultado mejor; una idea mejor* — результат получше; идея получше), но как прилагательное меняется по числу (*ideas mejores* — идеи получше). Как наречие — неизменно: *Ellas hablan mejor* — они говорят лучше. Не *más mejor*. Аналогично: *peor / el peor* — хуже / худший.
 
 ::: {.comparison}
 
@@ -2711,9 +2711,9 @@
 - *No tengo ninguna pregunta.* — У меня нет ни одного вопроса. / *Ningún alumno vino.* — Ни один ученик не пришёл.
 - *¿Quieres alguno de estos?* — Хочешь какой-нибудь из этих? / *Cualquiera de estos sirve.* — Любой из этих подойдёт.
 
-**Формы:** перед существительным мужского рода ед. числа — *algún libro, ningún problema*; женского — *alguna duda, ninguna pregunta*. Без существительного: *alguno / alguna; ninguno / ninguna*. Перед существительным любого рода ед. числа — **cualquier**: *cualquier día, cualquier persona*. Самостоятельно — **cualquiera**: *Cualquiera puede hacerlo* — любой может это сделать.
+**Формы:** перед существительным мужского рода ед. числа — *algún libro, ningún problema* — какая-нибудь книга, никакой проблемы; женского — *alguna duda, ninguna pregunta* — какое-нибудь сомнение, ни одного вопроса. Без существительного: *alguno / alguna; ninguno / ninguna*. Перед существительным любого рода ед. числа — **cualquier**: *cualquier día, cualquier persona* — любой день, любой человек. Самостоятельно — **cualquiera**: *Cualquiera puede hacerlo* — любой может это сделать.
 
-**Отрицательная конструкция:** *No vino ningún alumno* = *Ningún alumno vino*. Отрицательное слово после глагола обычно требует *no* перед ним; перед глаголом само выражает отрицание. Аналогично: *No vino nadie = Nadie vino*; *No vi nada = Nada vi* (последний порядок менее обычен).
+**Отрицательная конструкция:** *No vino ningún alumno* = *Ningún alumno vino* — не пришёл ни один ученик. Отрицательное слово после глагола обычно требует *no* перед ним; перед глаголом само выражает отрицание. Аналогично: *No vino nadie = Nadie vino* — никто не пришёл; *No vi nada = Nada vi* — я ничего не увидел (последний порядок менее обычен).
 
 :::
 
@@ -2729,7 +2729,7 @@
 - *Lo hice yo mismo / yo misma.* — Я сделал / сделала это сам / сама.
 - *Me da igual.* — Мне всё равно. / *Pienso lo mismo.* — Я думаю то же самое.
 
-**Формы:** *el mismo libro, la misma casa, los mismos amigos*; *otro libro, otra casa, otros amigos*. Обычно **otro** уже заменяет неопределённый артикль: *otro café*, не *un otro café*. Сходство можно передать через *igual que*: *Mi teléfono es igual que el tuyo*.
+**Формы:** *el mismo libro, la misma casa, los mismos amigos* — та же книга, тот же дом, те же друзья; *otro libro, otra casa, otros amigos* — другая книга, другой дом, другие друзья. Обычно **otro** уже заменяет неопределённый артикль: *otro café* («ещё один кофе»), не *un otro café*. Сходство можно передать через *igual que*: *Mi teléfono es igual que el tuyo* — мой телефон такой же, как твой.
 
 :::
 
@@ -2752,7 +2752,7 @@
 - *No quiero té, sino café.* — Я хочу не чай, а кофе.
 - *No quiero salir, sino descansar.* — Я хочу не выходить, а отдохнуть. Два инфинитива: без *que*.
 - *No estudia, sino que trabaja.* — Он не учится, а работает. После *sino que* — личная форма.
-- *No vino Ana, sino Marta.* — Пришла не Аня, а Марта.
+- *No vino Ana, sino Marta.* — Пришла не Ана, а Марта.
 - *No tengo coche, pero tengo moto.* — У меня нет машины, но есть мотоцикл. Это добавление другого факта, а не исправление названия объекта.
 - *No solo habla español, sino que también lo enseña.* — Он не только говорит по-испански, но и преподаёт его.
 
@@ -2781,7 +2781,7 @@
 - *¿Por qué estudias español? — Porque vivo en España.* — Почему ты учишь испанский? — Потому что я живу в Испании.
 - *Dime por qué te vas.* — Скажи, почему ты уходишь. Косвенный вопрос: ударение сохраняется, вопросительные знаки не нужны.
 - *Tiene sus porqués.* — На это есть свои причины. Существительное допускает множественное число.
-- *La razón por que lo hice…* — Причина, по которой я это сделал… Здесь возможно и более прозрачное *la razón por la que lo hice*.
+- *La razón por que lo hice…* — Причина, по которой я это сделал… Здесь возможно и более прозрачное *la razón por la que lo hice* — причина, по которой я это сделал.
 
 **Приоритет для практики:** сначала уверенно различайте частые **porque / por qué**; **porqué** — более книжное существительное; **por que** встречается реже и требует разбора конструкции. В некоторых конструкциях цели допустимы варианты *porque / por que*; не переносите эту вариативность на обычное причинное «потому что».
 
@@ -2803,7 +2803,7 @@
 
 - **Цель + infinitivo:** *Estudio para trabajar en España.* — Я учусь, чтобы работать в Испании.
 - **Цель с другим исполнителем:** *Te lo explico para que lo entiendas.* — Я объясняю тебе это, чтобы ты понял. **Para que + Subjuntivo**.
-- **Получатель:** *Este regalo es para Ana.* — Этот подарок для Ани.
+- **Получатель:** *Este regalo es para Ana.* — Этот подарок для Аны.
 - **Назначение:** *Necesito una mesa para trabajar.* — Мне нужен стол для работы. / *Esto sirve para cortar pan.* — Это служит для нарезки хлеба.
 - **Работодатель / заказчик:** *Trabajo para una empresa española.* — Я работаю на испанскую компанию.
 - **Срок, к которому нужно:** *Necesito el informe para el viernes.* — Мне нужен отчёт к пятнице.
@@ -2817,22 +2817,22 @@
 - **Путь / территория:** *Paseamos por el centro.* — Мы гуляем по центру. / *Entró por la ventana.* — Он залез через окно.
 - **Канал связи / отправки:** *Hablamos por teléfono.* — Мы говорим по телефону. / *Te lo envío por correo.* — Отправлю тебе это почтой.
 - **Цена / обмен:** *Lo compré por veinte euros.* — Я купил это за двадцать евро. / *Cambié mi turno por el tuyo.* — Я поменял свою смену на твою.
-- **Замещение:** *Hoy trabajo por Ana.* — Сегодня я работаю вместо Ани.
+- **Замещение:** *Hoy trabajo por Ana.* — Сегодня я работаю вместо Аны.
 - **Частота / ставка:** *Voy dos veces por semana.* — Я хожу два раза в неделю. / *Cobro veinte euros por hora.* — Я беру двадцать евро в час.
 - **Время суток:** *Trabajo por la mañana.* — Я работаю по утрам.
-- **Исполнитель в пассиве:** *El libro fue escrito por Ana.* — Книга была написана Аней.
+- **Исполнитель в пассиве:** *El libro fue escrito por Ana.* — Книга была написана Аной.
 - **Благодарность:** *Gracias por ayudarme.* — Спасибо за помощь. После *por* здесь инфинитив.
 
 ### Парные примеры: замена предлога меняет смысл {level=B1}
 
-- *Compré flores para Ana.* — Я купил цветы для Ани (получатель). / *Compré flores por Ana, porque no podía ir.* — Я купил цветы вместо Ани, потому что она не могла пойти.
-- *Trabajo para Ana.* — Я работаю на Аню (она мой работодатель / заказчик). / *Trabajo por Ana hoy.* — Сегодня я работаю вместо Ани.
+- *Compré flores para Ana.* — Я купил цветы для Аны (получатель). / *Compré flores por Ana, porque no podía ir.* — Я купил цветы вместо Аны, потому что она не могла пойти.
+- *Trabajo para Ana.* — Я работаю на Ану (она мой работодатель / заказчик). / *Trabajo por Ana hoy.* — Сегодня я работаю вместо Аны.
 - *Voy para Madrid.* — Я направляюсь в Мадрид. / *Paso por Madrid.* — Я еду через Мадрид / заезжаю в Мадрид.
 - *Estudio español para conseguir trabajo.* — Я учу испанский, чтобы найти работу (цель). / *Estudio español por mi trabajo.* — Я учу испанский из-за своей работы (мотив, необходимость).
 - *Es para ti.* — Это тебе / для тебя (предназначено). / *Lo hice por ti.* — Я сделал это ради тебя.
 - *Necesito el coche para mañana.* — Мне нужна машина на завтра. / *Pasaré por tu casa mañana.* — Я завтра зайду / заеду к тебе домой.
 
-**Срок и продолжительность — разные вещи:** *El informe es para el viernes* — отчёт нужен к пятнице; *Trabajo hasta el viernes* — я работаю до пятницы. Для простого «два дня» нейтральны *Me quedo dos días / durante dos días*. *Por dos días* тоже возможно, особенно в Америке; не делайте из *por* единственного перевода длительности.
+**Срок и продолжительность — разные вещи:** *El informe es para el viernes* — отчёт нужен к пятнице; *Trabajo hasta el viernes* — я работаю до пятницы. Для простого «два дня» нейтральны *Me quedo dos días / durante dos días* («остаюсь на два дня»). *Por dos días* тоже возможно, особенно в Америке; не делайте из *por* единственного перевода длительности.
 
 ### Частые сочетания и ловушки {level=B1}
 
@@ -2891,7 +2891,7 @@
 
 ### Личное a — это ещё не косвенное дополнение {level=A2}
 
-*Veo a Marta → La veo*: *Marta* — прямое дополнение, несмотря на *a*. *Doy el libro a Marta → Le doy el libro*: адресат — косвенное. С конкретным человеком обычно личное *a*, с предметом — без него: *busco a mi hermano / busco mis llaves*. Неопределённый искомый человек может быть без *a*: *necesitamos un camarero*. После *tener* обычно *tengo dos hermanos*, без *a*. С *con*: *conmigo, contigo, con él / ella / usted*.
+*Veo a Marta → La veo* («вижу Марту → вижу её»): *Marta* — прямое дополнение, несмотря на *a*. *Doy el libro a Marta → Le doy el libro* («даю книгу Марте → даю ей книгу»): адресат — косвенное. С конкретным человеком обычно личное *a*, с предметом — без него: *busco a mi hermano / busco mis llaves* — ищу брата / ищу свои ключи. Неопределённый искомый человек может быть без *a*: *necesitamos un camarero* — нам нужен официант. После *tener* обычно *tengo dos hermanos* («у меня два брата»), без *a*. С *con*: *conmigo, contigo, con él / ella / usted*.
 
 Источники: [RAE: dequeísmo](https://www.rae.es/dpd/deque%C3%ADsmo), [RAE: queísmo](https://www.rae.es/dpd/que%C3%ADsmo), [RAE: a](https://www.rae.es/dpd/a).
 
@@ -2901,7 +2901,7 @@
 
 ## 31. Bajo, debajo de, abajo и другие обозначения положения
 
-**Bajo** — предлог: за ним сразу следует дополнение (*bajo la mesa*). **Debajo** — наречие: если называем ориентир, добавляем **de** (*debajo de la mesa*); без ориентира можно сказать просто *debajo*. **Abajo** обычно указывает нижнюю часть пространства или направление вниз: *Está abajo; Mira abajo*.
+**Bajo** — предлог: за ним сразу следует дополнение (*bajo la mesa*). **Debajo** — наречие: если называем ориентир, добавляем **de** (*debajo de la mesa*); без ориентира можно сказать просто *debajo*. **Abajo** обычно указывает нижнюю часть пространства или направление вниз: *Está abajo; Mira abajo* — он внизу; посмотри вниз.
 
 ::: {.comparison}
 
@@ -2912,7 +2912,7 @@
 | **bajo + существительное** | Под чем-либо; также много переносных сочетаний | *El gato está bajo la mesa.* — Кот под столом. |
 | **debajo de + существительное** | Под конкретным ориентиром; обычный вариант для местоположения | *El gato está debajo de la mesa.* — Кот под столом. |
 | **debajo** | Под чем-то уже названным или понятным из ситуации | *Levanta la caja: las llaves están debajo.* — Подними коробку: ключи под ней. |
-| **abajo** | Внизу / вниз; ориентир часто задаётся ситуацией | *Ana está abajo.* — Аня внизу. / *Mira abajo.* — Посмотри вниз. |
+| **abajo** | Внизу / вниз; ориентир часто задаётся ситуацией | *Ana está abajo.* — Ана внизу. / *Mira abajo.* — Посмотри вниз. |
 
 :::
 
@@ -2927,9 +2927,9 @@
 - *Estamos bajo presión.* — Мы под давлением. / *Todo está bajo control.* — Всё под контролем. В этих устойчивых переносных сочетаниях используйте *bajo*, а не механическую замену на *debajo de*.
 - *Hace cinco grados bajo cero.* — Пять градусов ниже нуля. / *El precio está por debajo de cien euros.* — Цена ниже ста евро.
 
-**Предлоги:** *bajo la mesa*, но *debajo de la mesa*. Не *bajo de la mesa* и не *debajo la mesa*. Перед *el* получается **del**: *debajo del sofá*; перед *la* — *debajo de la silla*.
+**Предлоги:** *bajo la mesa* («под столом»), но *debajo de la mesa*. Не *bajo de la mesa* и не *debajo la mesa*. Перед *el* получается **del**: *debajo del sofá* — под диваном; перед *la* — *debajo de la silla* — под стулом.
 
-**Региональный вариант:** *abajo de la mesa* употребляется и нормативно допускается во многих странах Америки. Для базовой схемы испанского Испании выбирайте *debajo de la mesa*. Не сводите различие к правилу «*abajo* — только движение»: *Estoy abajo* описывает неподвижное положение.
+**Региональный вариант:** *abajo de la mesa* употребляется и нормативно допускается во многих странах Америки. Для базовой схемы испанского Испании выбирайте *debajo de la mesa*. Не сводите различие к правилу «*abajo* — только движение»: *Estoy abajo* («я внизу») описывает неподвижное положение.
 
 ::: {.comparison}
 
@@ -2951,7 +2951,7 @@
 - *El avión vuela por encima de las nubes.* — Самолёт летит над облаками. / *Sube las cajas arriba.* — Подними коробки наверх.
 - *Encima, llegamos tarde.* — Вдобавок мы опоздали. Здесь *encima* имеет переносное значение «к тому же».
 
-**Аналогично:** *sobre la mesa*, но *encima de la mesa*. В ряде стран Америки употребляется *arriba de*; для базового варианта в Испании — *encima de*.
+**Аналогично:** *sobre la mesa* («на столе»), но *encima de la mesa*. В ряде стран Америки употребляется *arriba de*; для базового варианта в Испании — *encima de*.
 
 ::: {.comparison}
 
@@ -2970,7 +2970,7 @@
 
 :::
 
-**Это не абсолютное разделение «покой / движение»:** *Ve dentro; Mira detrás; Ponlo debajo de la mesa* тоже описывают действия. Сначала определите смысл и наличие ориентира. В Испании для движения внутрь и наружу также обычны *Entra dentro; Sal fuera*; приставочные наречия *adentro / afuera* особенно часты в Америке.
+**Это не абсолютное разделение «покой / движение»:** *Ve dentro; Mira detrás; Ponlo debajo de la mesa* («иди внутрь; посмотри сзади; положи это под стол») тоже описывают действия. Сначала определите смысл и наличие ориентира. В Испании для движения внутрь и наружу также обычны *Entra dentro; Sal fuera* — зайди внутрь; выйди наружу; приставочные наречия *adentro / afuera* особенно часты в Америке.
 
 ### Куда, где и откуда: a / en / de {level=A2}
 
@@ -2982,18 +2982,18 @@
 | ¿**Dónde**? — Где? | **en** | *Vivo en Cádiz. Estamos en casa.* — Я живу в Кадисе. Мы дома. |
 | ¿**De dónde**? — Откуда? | **de** | *Vengo de Cádiz. Salgo de casa a las ocho.* — Я приезжаю из Кадиса. Я выхожу из дома в восемь. |
 
-- **Артикля нет в устойчивых сочетаниях:** *en casa, a casa, de casa; en clase, a clase; en el trabajo, al trabajo*. Если «дом» чей-то, артикль не нужен, но нужен предлог: *Voy a casa de Marta.* — Я иду к Марте домой.
+- **Артикля нет в устойчивых сочетаниях:** *en casa, a casa, de casa; en clase, a clase* — дома, домой, из дома; на занятии, на занятие. Но с артиклем: *en el trabajo, al trabajo* — на работе, на работу. Если «дом» чей-то, артикль не нужен, но нужен предлог: *Voy a casa de Marta.* — Я иду к Марте домой.
 - **Транспорт — *en*, пешком — *a pie*:** *Voy en autobús; voy a pie; voy a caballo.* — Я еду на автобусе; иду пешком; еду верхом.
-- **Entrar:** в Испании чаще *entrar en* (*Entra en la tienda*), в Латинской Америке часто *entrar a* (*Entra a la tienda*). Оба варианта понятны везде.
+- **Entrar:** в Испании чаще *entrar en* (*Entra en la tienda* — «он заходит в магазин»), в Латинской Америке часто *entrar a* (*Entra a la tienda* — то же). Оба варианта понятны везде.
 - **Предлог зависит от глагола, а не от русского «в / на / из»:** *llegar a, volver a / de, salir de / a la calle, ir a / de compras*; подробнее — в [разделе 30](#глагольные-предлоги).
 
 ### Частые ловушки и готовые фразы {level=B1}
 
 - **Delante de / enfrente de:** *El taxi está delante del hotel* — такси перед отелем; *La farmacia está enfrente del hotel* — аптека напротив отеля (например, через дорогу).
 - **Detrás de / después de:** *Está detrás de mí* — он позади меня в пространстве; *Llegó después de mí* — он пришёл после меня по времени.
-- **Bajo как прилагательное:** *un edificio bajo* — низкое здание; *una mesa baja* — низкий стол. Здесь слово меняется по роду и числу; предлог *bajo* не меняется: *bajo las mesas*.
+- **Bajo как прилагательное:** *un edificio bajo* — низкое здание; *una mesa baja* — низкий стол. Здесь слово меняется по роду и числу; предлог *bajo* не меняется: *bajo las mesas* — под столами.
 - **На стене — en:** *El cuadro está en la pared.* — Картина на стене. Не переводите любое русское «на» словом *sobre*: *sobre la pared* может означать положение сверху на стене.
-- **Положение относительно человека:** *delante de mí, detrás de ti, debajo de nosotros*. Для нейтральной учебной речи используйте *de + местоимение*, а не *delante mío / detrás tuyo*.
+- **Положение относительно человека:** *delante de mí, detrás de ti, debajo de nosotros* — передо мной, за тобой, под нами. Для нейтральной учебной речи используйте *de + местоимение*, а не *delante mío / detrás tuyo*.
 - *¿Dónde están las llaves? — Debajo del periódico.* — Где ключи? — Под газетой.
 - *¿Dónde está Marta? — Arriba, en su habitación.* — Где Марта? — Наверху, в своей комнате.
 - *¿Dónde pongo esto? — Encima de la nevera.* — Куда это поставить? — На холодильник.
@@ -3045,7 +3045,7 @@
 - *¿Ya has comido? — No, todavía no.* — Ты уже поел? — Нет, ещё нет.
 - *¿Todavía estás en casa? — Sí, todavía estoy aquí.* — Ты всё ещё дома? — Да, я всё ещё здесь.
 - *¿Todavía trabajas en ese restaurante? — No, ya no.* — Ты всё ещё работаешь в том ресторане? — Нет, больше не работаю.
-- *¿Todavía no ha llegado Ana? — No, todavía no.* — Аня ещё не пришла? — Нет, ещё нет.
+- *¿Todavía no ha llegado Ana? — No, todavía no.* — Ана ещё не пришла? — Нет, ещё нет.
 - *¿Ya no vienes a clase? — No, ahora trabajo por las tardes.* — Ты больше не ходишь на занятия? — Нет, теперь я работаю по вечерам.
 - *¿Ya te vas? ¡Pero acabas de llegar!* — Ты уже уходишь? Но ты же только пришёл!
 - *¿Todavía estás aquí? Pensaba que te habías ido.* — Ты всё ещё здесь? Я думал, ты уже ушёл.
@@ -3072,7 +3072,7 @@
 #### Порядок слов и близкие выражения
 
 - Обычный порядок: *Todavía no lo sé* — «Я этого ещё не знаю»; *Ya no lo necesito* — «Мне это больше не нужно». Местоимение стоит перед личной формой глагола.
-- *Todavía* можно поставить после глагола или в конце: *¿Estás aquí todavía?* — «Ты всё ещё здесь?»; *No he terminado todavía* — «Я ещё не закончил». Нейтральный учебный вариант: *Todavía no he terminado*.
+- *Todavía* можно поставить после глагола или в конце: *¿Estás aquí todavía?* — «Ты всё ещё здесь?»; *No he terminado todavía* — «Я ещё не закончил». Нейтральный учебный вариант: *Todavía no he terminado* — «Я ещё не закончил».
 - **Aún** с ударением часто заменяет *todavía*: *Aún estoy aquí; Aún no lo sé* — «Я всё ещё здесь; Я ещё этого не знаю». Не путайте с *aun* без ударения в значении «даже».
 - **Seguir + gerundio / seguir sin + infinitivo:** *Todavía estoy esperando = Sigo esperando* — «Я всё ещё жду»; *Todavía no tengo respuesta = Sigo sin tener respuesta* — «У меня всё ещё нет ответа».
 - **Dejar de + infinitivo:** *Ya no fumo = He dejado de fumar* — «Я больше не курю / Я бросил курить». Вторая фраза прямо называет прекращение привычки.
@@ -3125,18 +3125,18 @@
 - *Dejé de fumar hace un mes.* — Я бросил курить месяц назад. / *No fumo desde hace un mes.* — Я не курю уже месяц.
 - *Se fue hace cinco minutos.* — Он ушёл пять минут назад. / *Lo espero desde hace cinco minutos.* — Я жду его уже пять минут.
 
-**Не выбирайте конструкцию только по числу:** *hace dos años* и *desde hace dos años* содержат одинаковый срок, но первая обычно датирует событие, а вторая описывает продолжающуюся ситуацию. Для неё часто нужен Presente: *Vivo aquí desde hace dos años*, хотя по-русски можно сказать «Я живу здесь два года».
+**Не выбирайте конструкцию только по числу:** *hace dos años* и *desde hace dos años* содержат одинаковый срок, но первая обычно датирует событие, а вторая описывает продолжающуюся ситуацию. Для неё часто нужен Presente: *Vivo aquí desde hace dos años* («живу здесь уже два года»), хотя по-русски можно сказать «Я живу здесь два года».
 
 #### Desde / a partir de / desde hace / desde que
 
 - **Desde + дата, день, время или названный момент:** *desde enero* — с января; *desde el lunes* — с понедельника; *desde las ocho* — с восьми; *desde ayer* — со вчерашнего дня; *desde niño* — с детства.
-- **A partir de + точка отсчёта:** «начиная с»; часто выделяет изменение, вступившее в силу с этого момента. *A partir de quinto curso, teníamos un profesor distinto para cada asignatura.* Период может целиком относиться к прошлому: *teníamos* описывает тогдашний порядок, а не ситуацию сегодня. Можно также сказать *Desde quinto curso teníamos…*, если важно просто назвать начало периода.
+- **A partir de + точка отсчёта:** «начиная с»; часто выделяет изменение, вступившее в силу с этого момента. *A partir de quinto curso, teníamos un profesor distinto para cada asignatura.* — Начиная с пятого класса у нас был отдельный учитель по каждому предмету. Период может целиком относиться к прошлому: *teníamos* описывает тогдашний порядок, а не ситуацию сегодня. Можно также сказать *Desde quinto curso teníamos…* («с пятого класса у нас был…»), если важно просто назвать начало периода.
 - **Desde hace + прошедший срок:** *desde hace dos días* — уже два дня; *desde hace mucho tiempo* — уже давно; *desde hace poco* — с недавних пор.
 - **Desde que + личная форма глагола:** *Trabajo aquí desde que terminé la universidad.* — Я работаю здесь с тех пор, как окончил университет.
 
 *Espero desde las ocho* — «Я жду с восьми»; *Espero desde hace dos horas* — «Я жду уже два часа»; *Espero desde que llegaste* — «Я жду с тех пор, как ты пришёл». Это три способа назвать начало или продолжительность ожидания.
 
-**Типичные ошибки:** не *desde dos años*, а *desde hace dos años*; не *desde hace 2024*, а *desde 2024*; перед предложением — *desde que llegué*, а не *desde llegué*.
+**Типичные ошибки:** не *desde dos años*, а *desde hace dos años*; не *desde hace 2024*, а *desde 2024*; перед предложением — *desde que llegué* («с тех пор, как я приехал»), а не *desde llegué*.
 
 ::: {.comparison}
 
@@ -3155,9 +3155,9 @@
 
 #### Duración: durante / en / llevar
 
-- **Durante — сколько длилось:** *Estudié durante dos horas.* — Я занимался два часа. Возможно и без предлога: *Estudié dos horas*.
+- **Durante — сколько длилось:** *Estudié durante dos horas.* — Я занимался два часа. Возможно и без предлога: *Estudié dos horas* — то же.
 - **En — за сколько достигнут результат:** *Terminé el informe en dos horas.* — Я закончил отчёт за два часа. Сравните: *Trabajé en el informe durante dos horas, pero no lo terminé.* — Я работал над отчётом два часа, но не закончил его.
-- **Llevar + срок + gerundio — сколько времени уже продолжается действие:** *Llevo dos horas esperando.* — Я жду уже два часа. ≈ *Espero desde hace dos horas*.
+- **Llevar + срок + gerundio — сколько времени уже продолжается действие:** *Llevo dos horas esperando.* — Я жду уже два часа. ≈ *Espero desde hace dos horas* — то же.
 - **Llevar + срок + sin + infinitivo — сколько времени действие не происходит:** *Llevo un mes sin verlo.* — Я не видел его уже месяц.
 - **Durante не означает автоматически завершённое прошлое:** *Mañana trabajaré durante dos horas.* — Завтра я буду работать два часа. Время задаёт глагол.
 
@@ -3204,7 +3204,7 @@
 | **además de + sustantivo / infinitivo** | Помимо: *Además de trabajar, estudia.* — Помимо работы, он ещё и учится. |
 | **también** | Тоже, также: *También quiero ir.* — Я тоже хочу пойти. |
 | **tampoco** | Тоже не: *Yo tampoco lo sabía.* — Я тоже этого не знал. |
-| **incluso / hasta** | Даже: *Incluso Ana vino.* — Даже Аня пришла. / *Hasta yo lo entiendo.* — Даже я это понимаю. |
+| **incluso / hasta** | Даже: *Incluso Ana vino.* — Даже Ана пришла. / *Hasta yo lo entiendo.* — Даже я это понимаю. |
 | **es más** | Более того: *No es difícil; es más, es divertido.* — Это несложно; более того, это весело. |
 | **encima** | Мало того, ещё и (разг., часто недовольство): *Llegó tarde y encima se quejó.* — Он опоздал и ещё пожаловался. |
 | **por si fuera poco** | Вдобавок ко всему: *Llovía y, por si fuera poco, hacía frío.* — Шёл дождь и вдобавок было холодно. |
@@ -3220,7 +3220,7 @@
 | **no obstante** | Тем не менее (чаще письменно): *Era difícil; no obstante, lo intentamos.* — Это было трудно; тем не менее мы попробовали. |
 | **aun así** | И всё же, несмотря на это: *Estaba cansado; aun así, fui.* — Я устал; и всё же пошёл. |
 | **con todo** | При всём этом (книжн.): *Tiene defectos; con todo, es útil.* — У этого есть недостатки; при всём этом оно полезно. |
-| **en cambio** | Зато, а вот: *Yo trabajo hoy; Ana, en cambio, descansa.* — Я сегодня работаю, а Аня отдыхает. |
+| **en cambio** | Зато, а вот: *Yo trabajo hoy; Ana, en cambio, descansa.* — Я сегодня работаю, а Ана отдыхает. |
 | **por el contrario** | Напротив: *No empeoró; por el contrario, mejoró.* — Хуже не стало; напротив, стало лучше. |
 | **mientras que** | Тогда как, в то время как: *Yo prefiero té, mientras que ella prefiere café.* — Я предпочитаю чай, тогда как она — кофе. |
 | **aunque** | Хотя / даже если: *Aunque llueve, salgo.* — Хотя идёт дождь, я выхожу. / *Aunque llueva, saldré.* — Даже если пойдёт дождь, я выйду. |
@@ -3255,7 +3255,7 @@
 | **en consecuencia / por consiguiente** | Как следствие, следовательно (книжн.): *Bajó la demanda; en consecuencia, bajaron los precios.* — Спрос снизился; вследствие этого цены упали. |
 | **por ende** | Следовательно, посему (книжн., официальный стиль): *No presentó los documentos a tiempo y, por ende, perdió la ayuda.* — Он не подал документы вовремя и, следовательно, потерял пособие. |
 | **de ahí que + Subjuntivo** | Отсюда и то, что: *No durmió; de ahí que esté cansado.* — Он не спал; оттого и устал. |
-| **de modo que / de manera que** | Так что (результат): *Perdí el tren, de modo que llegué tarde.* — Я пропустил поезд, так что опоздал. |
+| **de modo que / de manera que** | Так что (результат): *Perdí el tren, de modo que llegué tarde.* — Я не успел на поезд, так что опоздал. |
 | **entonces** | Тогда, значит: *¿No vienes? Entonces voy solo.* — Ты не идёшь? Тогда я пойду один. |
 | **total, que…** | В общем, в итоге… (разг.): *Total, que nos quedamos en casa.* — В общем, мы остались дома. |
 
@@ -3304,7 +3304,7 @@
 | **por último / para terminar** | Наконец, в завершение: *Por último, quiero daros las gracias.* — В завершение хочу вас поблагодарить. |
 | **en cuanto a / respecto a / con respecto a** | Что касается: *En cuanto al precio, podemos hablar.* — Что касается цены, можем обсудить. |
 | **por otra parte** | Кроме того; с другой стороны: *Es barato. Por otra parte, está lejos.* — Это дёшево. С другой стороны, далеко. |
-| **por cierto** | Кстати (новая попутная тема): *Por cierto, ¿cómo está Ana?* — Кстати, как Аня? |
+| **por cierto** | Кстати (новая попутная тема): *Por cierto, ¿cómo está Ana?* — Кстати, как Ана? |
 | **a propósito de** | По поводу; кстати о: *A propósito de Ana, ¿la has visto?* — Кстати об Ане, ты её видел? |
 | **hablando de** | Раз уж заговорили о: *Hablando de viajes, ¿cuándo sales?* — Раз уж о поездках: когда ты уезжаешь? |
 | **en resumen / en pocas palabras** | Вкратце, подводя итог: *En resumen, necesitamos más tiempo.* — Вкратце: нам нужно больше времени. |
@@ -3367,9 +3367,9 @@
 
 - **Aunque + Indicativo:** говорящий сообщает факт как утверждение: *Aunque está cansada, sigue trabajando.* — Хотя она устала, она продолжает работать.
 - **Aunque + Subjuntivo:** «даже если» либо известный факт, который не меняет решения: *Aunque esté cansada, irá.* — Даже если она устанет, она пойдёт. / *Sí, ya sé que es caro. Aunque sea caro, lo compraré.* — Да, я знаю, что это дорого. Пусть и дорого, я это куплю. Subjuntivo здесь не обязательно означает сомнение в факте.
-- **A pesar de que / pese a que:** выбор наклонения похож на *aunque*. Без *que* ставится существительное или инфинитив: *a pesar de la lluvia / a pesar de estar cansado*.
+- **A pesar de que / pese a que:** выбор наклонения похож на *aunque*. Без *que* ставится существительное или инфинитив: *a pesar de la lluvia / a pesar de estar cansado* — несмотря на дождь / несмотря на усталость.
 - **Временные cuando, en cuanto, tan pronto como, hasta que:** привычка или совершившееся событие → Indicativo (*Cuando llego, descanso* — Когда прихожу, отдыхаю); ожидаемое событие → Subjuntivo (*Cuando llegue, descansaré* — Когда приду, отдохну). В таком придаточном не ставьте обычное Futuro вместо Subjuntivo.
-- **Antes de que + Subjuntivo**, в том числе о прошлом: *Salió antes de que llegáramos.* — Он ушёл до того, как мы пришли. **Después de que** о будущем → Subjuntivo; о прошлом возможны Indicativo и, особенно в письменной речи, Subjuntivo: *Después de que llegó / llegara, cenamos.*
+- **Antes de que + Subjuntivo**, в том числе о прошлом: *Salió antes de que llegáramos.* — Он ушёл до того, как мы пришли. **Después de que** о будущем → Subjuntivo; о прошлом возможны Indicativo и, особенно в письменной речи, Subjuntivo: *Después de que llegó / llegara, cenamos.* — После того как он пришёл, мы поужинали.
 - **Si** в реальном условии → Presente de Indicativo, даже о будущем: *Si viene mañana, hablamos.* — Если он придёт завтра, поговорим. Гипотеза: *Si viniera, hablaríamos* — Если бы он пришёл, мы бы поговорили.
 - **Siempre que** = «при условии что» → Subjuntivo; «всякий раз, когда» о привычке → Indicativo: *Siempre que viene, trae flores.* — Всякий раз, когда он приходит, он приносит цветы.
 - **Por si** с обычной предосторожностью → Indicativo: *Lleva paraguas por si llueve.* — Возьми зонт на случай дождя. Не переносите сюда автоматически правило *para que + Subjuntivo*.
@@ -3378,13 +3378,13 @@
 ### Частые ловушки и пунктуация {level=B2}
 
 - **De hecho ≠ en realidad ≠ en efecto:** *de hecho* добавляет факт в поддержку мысли; *en realidad* часто корректирует представление; *en efecto* подтверждает сказанное. Русское «на самом деле» может соответствовать разным вариантам.
-- **Por eso** — следствие («поэтому»), **porque** — причина («потому что»): *No fui porque estaba enfermo* / *Estaba enfermo; por eso no fui*.
+- **Por eso** — следствие («поэтому»), **porque** — причина («потому что»): *No fui porque estaba enfermo* — я не пошёл, потому что болел / *Estaba enfermo; por eso no fui* — я болел, поэтому не пошёл.
 - **Al final** — итог событий; **por último** — последний пункт; **al fin y al cabo** — аргумент «в конце концов, если подумать». Это разные функции.
 - **Por cierto** — «кстати»; **por supuesto** — «конечно»; **por lo tanto** — «следовательно». Общий *por* не делает их синонимами.
 - **Aun así** («и всё же») пишется без ударения на *aun*; **aún** со значением «ещё» обычно равно *todavía*: *Aún no ha llegado* — он ещё не пришёл.
 - **O sea** пишется раздельно; **sobre todo** («особенно») тоже. **Asimismo** здесь — одно слово.
-- Вводные *sin embargo, por tanto, de hecho, por cierto, en resumen* обычно отделяются запятыми: *Sin embargo, no vino*; *Es, de hecho, mi vecino*. Между самостоятельными частями удобно поставить точку или точку с запятой: *Quería ir; sin embargo, no pude*.
-- После обычного союза не нужна автоматическая запятая: *No fui porque estaba enfermo*; *Me voy, así que nos vemos mañana*. Перед начальным уступительным придаточным: *Aunque llueva, iremos*.
+- Вводные *sin embargo, por tanto, de hecho, por cierto, en resumen* обычно отделяются запятыми: *Sin embargo, no vino* — однако он не пришёл; *Es, de hecho, mi vecino* — он, собственно, мой сосед. Между самостоятельными частями удобно поставить точку или точку с запятой: *Quería ir; sin embargo, no pude* — я хотел пойти, однако не смог.
+- Перед *porque* с прямой причиной запятая не нужна: *No fui porque estaba enfermo* — я не пошёл, потому что болел. Перед *así que* она обычно ставится: *Me voy, así que nos vemos mañana* — я ухожу, так что увидимся завтра. Если придаточное стоит в начале, запятая ставится после него: *Aunque llueva, iremos* — даже если будет дождь, мы пойдём.
 
 ### Небольшой связный пример {level=B1}
 
@@ -3417,7 +3417,7 @@
 - *Me apetece algo dulce.* — Мне хочется чего-нибудь сладкого.
 - *Me apetecen unas vacaciones.* — Мне хочется в отпуск.
 
-**Как с gustar:** желаемое — подлежащее, человек — *me / te / le / nos / os / les*. Поэтому *me apetece un café*, но *me apetecen unas vacaciones*. С инфинитивом — единственное число: *me apetece descansar*. Это желание в данный момент; *querer* тоже возможно, но чаще выражает прямое «хотеть».
+**Как с gustar:** желаемое — подлежащее, человек — *me / te / le / nos / os / les*. Поэтому *me apetece un café* («мне хочется кофе»), но *me apetecen unas vacaciones* («мне хочется в отпуск»). С инфинитивом — единственное число: *me apetece descansar* — мне хочется отдохнуть. Это желание в данный момент; *querer* тоже возможно, но чаще выражает прямое «хотеть».
 
 
 ### «Мне не терпится», «жду не дождусь» → tener ganas / no ver la hora / estar deseando {level=B2}
@@ -3477,7 +3477,7 @@
 - **Todavía no…** — ожидаемое пока не произошло: *Todavía no he decidido.* — Я так и не решил / пока ещё не решил.
 - *Seguimos sin saber qué pasó.* — Мы по-прежнему не знаем, что произошло.
 
-**Выбор:** история закончилась без результата → *al final no*; состояние продолжается → *seguir sin*; пока ещё не случилось → *todavía no*. После *sin* здесь инфинитив: *sigo sin entender*, а не личная форма.
+**Выбор:** история закончилась без результата → *al final no*; состояние продолжается → *seguir sin*; пока ещё не случилось → *todavía no*. После *sin* здесь инфинитив: *sigo sin entender* («я так и не понимаю»), а не личная форма.
 
 ### «У меня вылетело из головы / я упустил» {level=B2}
 
@@ -3486,7 +3486,7 @@
 - *Se me pasó llamarte.* — Я забыл тебе позвонить / закрутился и упустил.
 - *Se me pasó por completo.* — У меня это совершенно вылетело из головы.
 
-**Модель:** забытое как будто само «ускользнуло у меня»: *se + me / te / le / nos / os / les + глагол*. Глагол согласуется с забытым: *se me olvidó el nombre / se me olvidaron los nombres*. Вариант *Olvidé las llaves* тоже правильный; *se me olvidaron* подчёркивает непреднамеренность.
+**Модель:** забытое как будто само «ускользнуло у меня»: *se + me / te / le / nos / os / les + глагол*. Глагол согласуется с забытым: *se me olvidó el nombre / se me olvidaron los nombres* — я забыл имя / забыл имена. Вариант *Olvidé las llaves* («я забыл ключи») тоже правильный; *se me olvidaron* подчёркивает непреднамеренность.
 
 ### «Я случайно… / у меня само…» → se me… {level=B2}
 
@@ -3496,7 +3496,7 @@
 - *Se me quemó la cena.* — У меня подгорел ужин.
 - *Se me acabó la batería.* — У меня кончился заряд.
 
-**Рамка:** *se + кому + что произошло*; предмет задаёт число глагола: *se me cayó el vaso / se me cayeron los vasos*. Человек обозначен как затронутый событием, а не обязательно как намеренный исполнитель. Конструкция сама по себе не доказывает, кто виноват.
+**Рамка:** *se + кому + что произошло*; предмет задаёт число глагола: *se me cayó el vaso / se me cayeron los vasos* — у меня упал стакан / упали стаканы. Человек обозначен как затронутый событием, а не обязательно как намеренный исполнитель. Конструкция сама по себе не доказывает, кто виноват.
 
 Это **не универсальный перевод «случайно»**: *Me encontré con un amigo por casualidad* — я случайно встретил друга. Для ошибочного действия: *Te llamé por error* — я позвонил тебе по ошибке. И это другая функция *se*, чем в *comerse* из раздела 10.
 
@@ -3586,7 +3586,7 @@
 
 — *Vale. Por cierto, se me pasó llamarte ayer.* — Хорошо. Кстати, я вчера забыл тебе позвонить.
 
-— *No pasa nada. ¿Al final hablaste con Ana?* — Ничего страшного. Ты в итоге поговорил с Аней?
+— *No pasa nada. ¿Al final hablaste con Ana?* — Ничего страшного. Ты в итоге поговорил с Аной?
 
 — *No, sigo sin saber qué decirle.* — Нет, я всё ещё не знаю, что ей сказать.
 
@@ -3603,8 +3603,8 @@
 | Форма | Пример и перевод |
 |---|---|
 | -ito после -o / -a (гласная откидывается) | *libro → librito; casa → casita* |
-| -cito после -n, -r у слов не из одного слога и после -e | *camión → camioncito; mujer → mujercita; coche → cochecito* |
-| -ecito у односложных слов (в Испании) | *flor → florecita; pan → panecito* (в Латинской Америке чаще *pancito*); *café → cafecito* |
+| -cito после -n, -r у слов не из одного слога, после -e и после ударной гласной | *camión → camioncito; mujer → mujercita; coche → cochecito; café → cafecito* |
+| -ecito у односложных слов (в Испании) | *flor → florecita; pan → panecito* (в Латинской Америке чаще *pancito*) |
 | -illo (Испания, часто лексикализовано) | *ventana → ventanilla; cigarro → cigarrillo; bolso → bolsillo* |
 | -ico (Колумбия, Коста-Рика, Арагон, Мурсия) | *momento → momentico; gato → gatico* |
 | -uelo (часто с оттенком пренебрежения) | *mozo → mozuelo; ladrón → ladronzuelo* |
@@ -3640,7 +3640,7 @@
 
 ### Наречия на -mente {level=B1}
 
-От женской формы прилагательного: *lenta → lentamente, clara → claramente*. У прилагательных без отдельной женской формы суффикс прибавляется к основной: *fácil → fácilmente*. Если подряд идут два наречия на *-mente*, суффикс ставится только у последнего: *clara y sencillamente*.
+От женской формы прилагательного: *lenta → lentamente, clara → claramente*. У прилагательных без отдельной женской формы суффикс прибавляется к основной: *fácil → fácilmente*. Если подряд идут два наречия на *-mente*, суффикс ставится только у последнего: *clara y sencillamente* — ясно и просто.
 
 :::
 
@@ -3658,51 +3658,51 @@
 
 | Слово | Кажется | На самом деле | Пример и перевод |
 |---|---|---|---|
-| **embarazada** | смущённая | беременная | *Mi hermana está embarazada.* — Моя сестра беременна. Смущённый: *avergonzado, cortado*. |
-| **constipado** | запор | простуженный, с насморком | *Estoy constipado.* — У меня простуда. Запор — *estreñimiento*. |
-| **carpeta** | ковёр (*carpet*) | папка | *Guarda el archivo en esta carpeta.* — Сохрани файл в эту папку. Ковёр — *alfombra*. |
 | **apellido** | апеллировать | фамилия | *¿Cuál es tu apellido?* — Какая у тебя фамилия? |
 | **familia** | фамилия | семья | *Mi familia vive en Valencia.* — Моя семья живёт в Валенсии. |
 | **billete** | билет (всегда) | банкнота; проездной билет | *un billete de veinte euros* — купюра в двадцать евро; *un billete de tren* — билет на поезд. Билет в кино, на концерт — *entrada*. |
 | **carta** | карта | письмо; меню в ресторане | *Te escribo una carta.* — Я напишу тебе письмо. *La carta, por favor.* — Меню, пожалуйста. Карта (географическая) — *mapa*. |
 | **lista** | лист | список | *la lista de la compra* — список покупок. Лист (бумаги) — *hoja*. |
-| **red** | красный | сеть | *la red wifi* — сеть wifi. Красный — *rojo*. |
 | **firma** | фирма | подпись | *Necesito tu firma.* — Мне нужна твоя подпись. Фирма — *empresa*. |
 | **bala** | бал | пуля | *una bala* — пуля. Бал — *baile*. |
 | **copa** | копать | бокал, кубок | *una copa de vino* — бокал вина. |
 | **tienda** | тенденция | магазин; палатка | *una tienda de ropa* — магазин одежды; *una tienda de campaña* — палатка. |
 | **chiste** | чистый | шутка, анекдот | *Cuéntame un chiste.* — Расскажи анекдот. Чистый — *limpio*. |
 | **insulto** | инсульт | оскорбление | *Fue un insulto.* — Это было оскорбление. Инсульт — *ictus*. |
-| **angustia** | ангина | тревога, душевная мука | *Siento angustia.* — Мне тревожно. Ангина — *angina* (в горле — *amigdalitis*). |
+| **angustia** | ангина | тревога, душевная мука | *Siento angustia.* — Мне тревожно. Ангина — *anginas, amigdalitis*; *angina de pecho* — стенокардия. |
 | **violador** | виолончелист | насильник | Не путать с *violonchelista*. |
 | **preservativo** | консервант | презерватив | Консервант — *conservante*. |
 | **ropa** | роба | одежда | *Necesito ropa nueva.* — Мне нужна новая одежда. |
 | **sopa** | сопли | суп | *una sopa de pescado* — рыбный суп. |
-| **fábrica** | фабрика | завод | *una fábrica de coches* — автозавод. |
+| **fábrica** | только фабрика | и фабрика, и завод | *una fábrica de coches* — автозавод. |
 
 ### Похожи на английское слово {level=B1}
 
 | Слово | Кажется | На самом деле | Пример и перевод |
 |---|---|---|---|
+| **embarazada** | смущённая (*embarrassed*) | беременная | *Mi hermana está embarazada.* — Моя сестра беременна. Смущённый: *avergonzado, cortado*. |
+| **constipado** | страдающий запором (*constipated*) | простуженный, с насморком | *Estoy constipado.* — У меня простуда. Запор — *estreñimiento*. |
+| **carpeta** | ковёр (*carpet*) | папка | *Guarda el archivo en esta carpeta.* — Сохрани файл в эту папку. Ковёр — *alfombra*. |
+| **red** | красный (*red*) | сеть | *la red wifi* — сеть wifi. Красный — *rojo*. |
 | **actual** | актуальный (*actual*) | текущий, нынешний | *La situación actual es difícil.* — Нынешняя ситуация трудная. Актуальный — *de actualidad, relevante*. |
 | **actualmente** | на самом деле (*actually*) | сейчас, в настоящее время | *Actualmente vivo en Sevilla.* — Сейчас я живу в Севилье. «На самом деле» — *en realidad*. |
 | **asistir** | ассистировать (*assist*) | присутствовать, посещать | *Asistí a la reunión.* — Я присутствовал на встрече. Помогать — *ayudar*. |
 | **éxito** | выход (*exit*) | успех | *La película fue un éxito.* — Фильм имел успех. Выход — *salida*. |
 | **pretender** | притворяться (*pretend*) | намереваться | *Pretendo terminar hoy.* — Я намерен закончить сегодня. Притворяться — *fingir*. |
 | **eventual** | неизбежный, в итоге (*eventually*) | возможный, случайный | *un eventual problema* — возможная проблема. «В конце концов» — *al final, finalmente*. |
-| **realizar** | реализовать | осуществлять, выполнять | *Realizó un trabajo excelente.* — Он (она) выполнил(а) отличную работу. |
-| **contestar** | контестировать | отвечать | *Contesta el teléfono.* — Ответь на звонок. |
+| **realizar** | осознать (*realize*) | осуществлять, выполнять | *Realizó un trabajo excelente.* — Он (она) выполнил(а) отличную работу. Осознать — *darse cuenta*. |
+| **contestar** | оспаривать (*contest*) | отвечать | *Contesta el teléfono.* — Ответь на звонок. |
 | **lectura** | лекция (*lecture*) | чтение | *Me gusta la lectura.* — Я люблю читать. Лекция — *conferencia, clase*. |
 | **librería** | библиотека (*library*) | книжный магазин | *Lo compré en la librería.* — Я купил это в книжном. Библиотека — *biblioteca*. |
 | **sensible** | разумный (*sensible*) | чувствительный | *Es muy sensible.* — Он очень чувствительный. Разумный — *sensato*. |
-| **molestar** | молестовать | беспокоить, мешать | *¿Te molesta si abro la ventana?* — Тебе не помешает, если я открою окно? |
+| **molestar** | домогаться (*molest*) | беспокоить, мешать | *¿Te molesta si abro la ventana?* — Тебе не помешает, если я открою окно? |
 | **excitado** | взволнованный (*excited*) | возбуждённый (чаще о сексуальном возбуждении) | Взволнованный, в предвкушении — *emocionado, ilusionado*. |
-| **complexión** | комплекция | телосложение | *de complexión fuerte* — крепкого телосложения. |
+| **complexión** | цвет лица (*complexion*) | телосложение, комплекция | *de complexión fuerte* — крепкого телосложения. Цвет лица — *la tez, el cutis*. |
 | **simpático** | симпатичный (внешне) | приятный в общении | *Tu primo es muy simpático.* — Твой двоюродный брат очень приятный. Красивый — *guapo*. |
 | **gracioso** | грациозный | смешной, остроумный | *Es muy gracioso.* — Он очень смешной. |
 | **regular** | регулярный | так себе, посредственный | *—¿Qué tal? —Regular.* — Как дела? — Так себе. |
-| **formidable** | формидабельный | отличный, потрясающий | *Fue una idea formidable.* — Это была отличная идея. |
-| **precioso** | прециозный | красивый, прелестный | *Qué vestido tan precioso.* — Какое красивое платье. |
+| **formidable** | грозный (*formidable*) | отличный, потрясающий | *Fue una idea formidable.* — Это была отличная идея. |
+| **precioso** | только «драгоценный» (*precious*) | чаще «красивый, прелестный» | *Qué vestido tan precioso.* — Какое красивое платье. Но *piedra preciosa* — драгоценный камень. |
 | **recordar** | записывать (*record*) | помнить; напоминать | *No recuerdo su nombre.* — Не помню его имени. *Recuérdame que llame.* — Напомни мне позвонить. |
 | **largo** | большой (*large*) | длинный; долгий | *Fue un viaje largo.* — Это была долгая поездка. Большой — *grande*. |
 
@@ -3851,9 +3851,9 @@
 
 **Как сказать «Кошелёк в сумке» в разных странах:**
 
-- Испания: *La cartera está en el bolso.*
-- Аргентина: *La billetera está en la cartera.* Здесь *cartera* часто означает дамскую сумку.
-- Мексика: *La cartera está en la bolsa.* Здесь *bolsa* может означать и дамскую сумку.
+- Испания: *La cartera está en el bolso.* — Кошелёк в сумке.
+- Аргентина: *La billetera está en la cartera.* — Кошелёк в сумке. Здесь *cartera* часто означает дамскую сумку.
+- Мексика: *La cartera está en la bolsa.* — Кошелёк в сумке. Здесь *bolsa* может означать и дамскую сумку.
 
 ### Billete, entrada, boleto, pasaje: «билет» {level=A2}
 
@@ -3982,7 +3982,7 @@
 
 В Латинской Америке (и на Канарских островах) *vosotros* почти нет: *ustedes* годится и для друзей. Формы *vos* (Аргентина, Уругвай, часть Центральной Америки): *vos tenés, vos sos* — об этом в [разделе 46](#латиноамериканский-испанский).
 
-**Глагол с usted и ustedes** стоит в 3-м лице: *¿Quiere un café, señor?* — Хотите кофе? *¿Pueden esperar un momento?* — Вы можете подождать минутку? Местоимение: *Le llamo mañana, señora* — Я вам завтра позвоню; *Se lo envío* — Я вам это отправлю.
+**Глагол с usted и ustedes** стоит в 3-м лице: *¿Quiere un café, señor?* — Хотите кофе? *¿Pueden esperar un momento?* — Вы можете подождать минутку? Местоимение: *La llamo mañana, señora* — Я вам завтра позвоню; *Se lo envío* — Я вам это отправлю.
 
 **Предложить перейти на «ты»:** *¿Nos tuteamos?* — Давайте на «ты»? *Puedes tutearme.* — Можно на «ты». Предлагает обычно старший по возрасту или положению.
 
@@ -3991,9 +3991,9 @@
 - **Просьба:** *¿Podría ayudarme?* — Не могли бы вы мне помочь? *¿Le importaría abrir la ventana?* — Вы не будете против открыть окно? *Quería pedirle un favor.* — Я хотел попросить вас об одолжении. (Imperfecto вежливости: *quería, venía, necesitaba*.) Просьбы от разговорных до официальных — в [разделе 50](#просьбы-и-советы).
 - **Сослагательное вежливости:** *Quisiera una mesa para dos.* — Мне бы столик на двоих.
 - **Спасибо:** *Gracias / muchas gracias / muchísimas gracias / se lo agradezco mucho*. Ответ: *de nada, no hay de qué, a usted* (формально), [разг.] *no hay problema*.
-- **Извинения:** *perdón* (если задел, переспросить), *disculpe / disculpa* (обратить внимание: *Disculpe, ¿sabe dónde está el baño?*), *lo siento* (искренне жаль). Подробнее — в [разделе 49](#извинения-и-сожаление).
+- **Извинения:** *perdón* (если задел, переспросить), *disculpe / disculpa* (обратить внимание: *Disculpe, ¿sabe dónde está el baño?* — Извините, вы не знаете, где туалет?), *lo siento* (искренне жаль). Подробнее — в [разделе 49](#извинения-и-сожаление).
 - **Приветствие и прощание:** *buenos días* (до обеда; в Испании обед нередко в 14–15 часов, поэтому *buenos días* могут говорить и в начале третьего), *buenas tardes* (до наступления темноты, примерно до 20:00), *buenas noches*; *buenas* — короткое «добрый (день / вечер)» в любое время суток; *hola* — нейтрально; *hasta luego, hasta pronto, adiós*.
-- **Обращение:** *señor / señora / señorita*; *don / doña + имя* — уважительно к старшим: *doña Carmen*. В Испании *señorita* сегодня звучит старомодно.
+- **Обращение:** *señor / señora / señorita*; *don / doña + имя* — уважительно к старшим: *doña Carmen* — донья Кармен. В Испании *señorita* сегодня звучит старомодно.
 
 ### Письма и сообщения {level=B1}
 
@@ -4159,7 +4159,7 @@
 | **y в конце / союз y** | Гласный звук /i/: *hoy, muy; tú y yo*. Но для правила письменного ударения конечная *y* считается согласной. |
 | **r / rr** | Между гласными *r* — один короткий удар языка, *rr* — несколько: *pero* (но) / *perro* (собака), *caro* (дорогой) / *carro* (повозка, машина). В начале слова и после *n, l, s* сильный звук пишется одной *r*: *rojo, Enrique, alrededor*. |
 | **l; t / d** | *L* обычно без русского противопоставления твёрдого «л» и мягкого «ль»: *la, le, li*. В *t / d* язык ближе к верхним зубам; между гласными *d* часто ослабляется: *todo, nada*. |
-| **d в конце слова и между гласными** | Между гласными *d* сильно ослабляется (*todo, nada*), иногда до полного исчезновения. В разговорной речи образованных носителей в *-ado* это частое явление: *cansado → [кансáо], pescado → [пескáо]* (Испания, Пуэрто-Рико, Чили). Выпадение в *-ada, -ido, -ida* (*[кансá], [комúо]*) в большинстве регионов считается вульгарным. В конце слова *d* тоже очень слабая, почти неслышная, и в разговоре может исчезать: *Madrid → [мадрú], usted → [устé], verdad → [бердá]*. Для аккуратной речи RAE советует сохранять звук, но расслабленно. Не копируйте: в центре Испании у некоторых говорящих конечная *d* заменяется на *z* («θ»): *Madriz, virtud → «биртуθ»*; RAE рекомендует избегать этого в тщательной речи. У каталонцев конечная *d* часто звучит как *t* (*verdad → [бердáт]*). См. [RAE, DPD: d](https://www.rae.es/dpd/d). Другие варианты — [раздел 46](#латиноамериканский-испанский). |
+| **d в конце слова и между гласными** | Между гласными *d* сильно ослабляется (*todo, nada*), иногда до полного исчезновения. В разговорной речи образованных носителей в *-ado* это частое явление: *cansado* → [канса́о], *pescado* → [песка́о] (Испания, Пуэрто-Рико, Чили). Выпадение в *-ada, -ido, -ida* (*cansada* → [канса́], *comido* → [коми́о]) в большинстве регионов считается вульгарным. В конце слова *d* тоже очень слабая, почти неслышная, и в разговоре может исчезать: *Madrid* → [мадри́], *usted* → [усте́], *verdad* → [берда́]. Для аккуратной речи RAE советует сохранять звук, но расслабленно. Не копируйте: в центре Испании у некоторых говорящих конечная *d* заменяется на *z* («θ»): *Madrid* → [мадри́θ], *virtud* → [бирту́θ]; RAE рекомендует избегать этого в тщательной речи. У каталонцев конечная *d* часто звучит как *t* (*verdad* → [берда́т]). См. [RAE, DPD: d](https://www.rae.es/dpd/d). Другие варианты — [раздел 46](#латиноамериканский-испанский). |
 | **x** | Обычно /ks/: *taxi, examen*. В *México, Oaxaca* традиционная *x* читается как *j*; имена и заимствования проверяйте отдельно. |
 
 ### Как читать фразу вслух {level=A2}
@@ -4281,7 +4281,7 @@
 | hecho / echo | *He hecho la comida* — я приготовил еду (*hacer*); *echo sal* — я добавляю соль (*echar*, без *h* во всех формах). |
 | hay / ay / ahí | *Hay pan* — есть хлеб; *¡Ay!* — ой!; *ahí* — там (другое ударение). |
 | hasta / asta; hola / ola | *hasta mañana* — до завтра / *asta* — рог, древко; *hola* — привет / *ola* — волна. |
-| a ver / haber | *A ver qué pasa* — посмотрим, что будет (предлог *a* + *ver*); *Tiene que haber un error* — должна быть ошибка (глагол). *Haber* после *a* не встречается. |
+| a ver / haber | *A ver qué pasa* — посмотрим, что будет (предлог *a* + *ver*); *Tiene que haber un error* — должна быть ошибка (глагол). В значении «посмотрим» пишется только *a ver*. Но в *ir a + haber* после *a* стоит глагол: *Va a haber fiesta* — будет праздник. |
 | hierba / hierva | *la hierba* — трава; *cuando hierva el agua* — когда вода закипит (*hervir*). |
 
 Частые начала с *h*: *hie-* (*hielo, hierro*), *hue-* (*huevo, hueso*), *hum-* перед гласной (*humano, humo*). Это ориентиры для обычной лексики; написание нового слова проверяйте.
@@ -4358,17 +4358,17 @@
 | Сотни 600–900 | *seiscientos, setecientos, ochocientos, novecientos* |
 | Тысяча и миллион | *mil; dos mil; diez mil; un millón; dos millones* |
 
-Начиная с 30 привычная модель десятки + *y* + единицы: *treinta y dos, cuarenta y siete*. Между сотнями и десятками дополнительного *y* нет: *ciento cuarenta y dos*, не *ciento y cuarenta*. 2026 — *dos mil veintiséis*.
+Начиная с 30 привычная модель десятки + *y* + единицы: *treinta y dos, cuarenta y siete* — 32, 47. Между сотнями и десятками дополнительного *y* нет: *ciento cuarenta y dos* — 142, не *ciento y cuarenta*. 2026 — *dos mil veintiséis*.
 
 ### cien / ciento, uno / un / una и сотни {level=A2}
 
 | Правило | Примеры |
 |---|---|
-| **Ровно 100 → cien** | *Cien euros; cien personas; cien mil*. 101–199: *ciento uno, ciento veinte, ciento noventa y nueve*. |
-| **uno → un перед мужским существительным** | *Un día; veintiún días; treinta y un euros*. Самостоятельно: *tengo veintiuno*. Женский род: *una semana; veintiuna personas; treinta y una páginas*. |
-| **Сотни согласуются с предметом** | *Doscientos euros / doscientas personas; quinientos libros / quinientas páginas*. *Cien / ciento* не меняются по роду. |
-| **mil не меняется** | *Mil euros, mil personas*, не *un mil* в обычном счёте. Но *miles de personas* — тысячи людей, неопределённое количество. |
-| **millón — существительное** | *Un millón de euros; dos millones de personas*. Но *un millón doscientos mil euros* — между всем числом и названием нет *de*, поскольку число заканчивается не на *millón*. |
+| **Ровно 100 → cien** | *Cien euros; cien personas; cien mil* — сто евро; сто человек; сто тысяч. 101–199: *ciento uno, ciento veinte, ciento noventa y nueve* — 101, 120, 199. |
+| **uno → un перед мужским существительным** | *Un día; veintiún días; treinta y un euros* — один день; двадцать один день; тридцать один евро. Самостоятельно: *tengo veintiuno* — у меня двадцать один. Женский род: *una semana; veintiuna personas; treinta y una páginas* — одна неделя; двадцать один человек; тридцать одна страница. |
+| **Сотни согласуются с предметом** | *Doscientos euros / doscientas personas; quinientos libros / quinientas páginas* — двести евро / двести человек; пятьсот книг / пятьсот страниц. *Cien / ciento* не меняются по роду. |
+| **mil не меняется** | *Mil euros, mil personas* («тысяча евро, тысяча человек»), не *un mil* в обычном счёте. Но *miles de personas* — тысячи людей, неопределённое количество. |
+| **millón — существительное** | *Un millón de euros; dos millones de personas* — миллион евро; два миллиона человек. Но *un millón doscientos mil euros* («миллион двести тысяч евро») — между всем числом и названием нет *de*, поскольку число заканчивается не на *millón*. |
 | **billón — миллион миллионов** | *Un billón = 10¹²*. Английское *billion* (10⁹) обычно переводится *mil millones*. |
 
 При выборе формы учитывайте считаемый предмет: *veintiún años*, но *veintiuna horas*. У женских существительных с начальной ударной *a-* возможны особые формы: *veintiún águilas*; в обычных примерах ориентируйтесь на род существительного, а не на пол человека.
@@ -4377,26 +4377,26 @@
 
 | Ситуация | Как сказать |
 |---|---|
-| Цена | *Son doce euros con cincuenta; cuesta doce con cincuenta* — 12,50 €. В контексте допустимо *doce cincuenta*. *Un euro / dos euros*. |
+| Цена | *Son doce euros con cincuenta; cuesta doce con cincuenta* — с вас двенадцать пятьдесят; стоит двенадцать пятьдесят (12,50 €). В контексте допустимо *doce cincuenta*. *Un euro / dos euros*. |
 | Десятичное число | *Tres coma cinco* — 3,5. Десятичная точка также употребляется в разных странах и областях; при чтении уточняйте контекст. |
-| Процент | *El veinte por ciento; un descuento del quince por ciento*. Знак отделяется пробелом: *20 %*. Не *veinte por cientos*. |
-| Дробь и порция | *Un medio / la mitad* — половина; *un tercio* — треть; *tres cuartos* — три четверти. *Medio kilo, media hora, dos litros y medio*. |
+| Процент | *El veinte por ciento; un descuento del quince por ciento* — двадцать процентов; скидка пятнадцать процентов. Знак отделяется пробелом: *20 %*. Не *veinte por cientos*. |
+| Дробь и порция | *Un medio / la mitad* — половина; *un tercio* — треть; *tres cuartos* — три четверти. *Medio kilo, media hora, dos litros y medio* — полкило, полчаса, два с половиной литра. |
 | Возраст | *Tengo treinta y un años.* — Мне 31 год. Возраст с *tener*, не *ser*. |
 | Телефон / код | Называйте цифры по одной, если важна точность: *seis, cero, dos…*. Ноль — *cero*, не английское *oh*. |
-| Дата | *El doce de octubre de dos mil veintiséis*. Для первого дня: *el uno / primero de mayo* (предпочтение зависит от региона). Месяц обычно со строчной буквы. |
-| Приблизительно | *Unos veinte minutos; aproximadamente veinte; alrededor de veinte*. *Una veintena de personas* — около двадцати человек. |
+| Дата | *El doce de octubre de dos mil veintiséis* — двенадцатое октября 2026 года. Для первого дня: *el uno / primero de mayo* — первое мая (предпочтение зависит от региона). Месяц обычно со строчной буквы. |
+| Приблизительно | *Unos veinte minutos; aproximadamente veinte; alrededor de veinte* — минут двадцать; приблизительно двадцать; около двадцати. *Una veintena de personas* — около двадцати человек. |
 
 ### Время на часах {level=A1}
 
-*Es la una; son las dos; a la una; a las dos*. 14:15 — *las dos y cuarto* (дня) или *las catorce y quince*. 14:30 — *las dos y media*. 14:45 — *las tres menos cuarto* или *las dos y cuarenta y cinco*. Для ясности: *de la mañana / de la tarde / de la noche*. *Dentro de media hora* — через полчаса; *hace media hora* — полчаса назад.
+*Es la una; son las dos; a la una; a las dos* — час; два часа; в час; в два. 14:15 — *las dos y cuarto* (дня) или *las catorce y quince*. 14:30 — *las dos y media*. 14:45 — *las tres menos cuarto* или *las dos y cuarenta y cinco*. Для ясности: *de la mañana / de la tarde / de la noche* — утра / дня / вечера, ночи. *Dentro de media hora* — через полчаса; *hace media hora* — полчаса назад.
 
 ### Количество без точного числа {level=A2}
 
 Даты, дни недели, месяцы, цены и телефоны собраны в [разделе 45](#время-даты-числа).
 
-*Mucho trabajo / mucha agua / muchos días / muchas dudas* — род и число от существительного. *Bastante dinero / bastantes problemas; demasiado ruido / demasiada gente*. *Gente* — единственное число: *la gente está*, не *la gente están*. *La mayoría de los vecinos vino / vinieron*: с названием группы и дополнением возможны оба согласования в зависимости от конструкции; не переносите это на обычное *la gente*.
+*Mucho trabajo / mucha agua / muchos días / muchas dudas* (много работы / воды / дней / сомнений) — род и число от существительного. *Bastante dinero / bastantes problemas; demasiado ruido / demasiada gente* — достаточно денег / немало проблем; слишком много шума / людей. *Gente* — единственное число: *la gente está* («люди находятся»), не *la gente están*. *La mayoría de los vecinos vino / vinieron* («большинство соседей пришло / пришли»): с названием группы и дополнением возможны оба согласования в зависимости от конструкции; не переносите это на обычное *la gente*.
 
-*Un poco de agua* — немного воды; *poca agua* — мало воды, акцент на недостатке. *Un par de días* — пара дней, часто приблизительно; *una docena de huevos* — дюжина яиц; *cientos / miles de personas* — сотни / тысячи людей. *Todo el mundo* — все, но глагол в ед. числе: *todo el mundo sabe*.
+*Un poco de agua* — немного воды; *poca agua* — мало воды, акцент на недостатке. *Un par de días* — пара дней, часто приблизительно; *una docena de huevos* — дюжина яиц; *cientos / miles de personas* — сотни / тысячи людей. *Todo el mundo* — все, но глагол в ед. числе: *todo el mundo sabe* — все знают.
 
 **Ambos / ambas — «оба», «обе»:** *Ambos hermanos viven fuera.* — Оба брата живут не здесь. Артикль не нужен, слово книжнее, чем *los dos*: *Los dos viven fuera.* — Оба живут не здесь. **Sendos** — «каждому по одному», книжное: *Los ganadores recibieron sendos premios.* — Победители получили по призу.
 
@@ -4441,12 +4441,12 @@
 | 600.º / 700.º | *sexcentésimo / septingentésimo* |
 | 800.º / 900.º / 1000.º | *octingentésimo / noningentésimo / milésimo* |
 
-Составляйте по убыванию разрядов: 21.º — *vigesimoprimero* или *vigésimo primero*; 32.º — *trigésimo segundo*; 103.º — *centésimo tercero*. В разговоре большие порядковые формы нередко заменяют номером: *el capítulo treinta y dos, la página ciento tres*. Не нужно употреблять редкий сложный ordinal везде, где по-русски «-ый».
+Составляйте по убыванию разрядов: 21.º — *vigesimoprimero* или *vigésimo primero*; 32.º — *trigésimo segundo*; 103.º — *centésimo tercero*. В разговоре большие порядковые формы нередко заменяют номером: *el capítulo treinta y dos, la página ciento tres* — глава тридцать вторая, страница сто третья. Не нужно употреблять редкий сложный ordinal везде, где по-русски «-ый».
 
 ### Согласование, сокращение и написание {level=B1}
 
-- Род от существительного: *el duodécimo día / la duodécima semana*. Перед мужским ед. числом *primero / tercero → primer / tercer*: *mi primer trabajo, el tercer piso, el vigesimoprimer aniversario*. Но *la primera vez, la tercera planta*, не *la primer vez* в рекомендуемой нейтральной модели.
-- В слитном составном числительном меняется последняя часть: *vigesimoprimera*. В раздельном согласуются обе: *vigésima primera*, не *vigésimo primera*. Возможны множественные формы: *los primeros días, las dos primeras semanas*.
+- Род от существительного: *el duodécimo día / la duodécima semana* — двенадцатый день / двенадцатая неделя. Перед мужским ед. числом *primero / tercero → primer / tercer*: *mi primer trabajo, el tercer piso, el vigesimoprimer aniversario* — моя первая работа, третий этаж, двадцать первая годовщина. Но *la primera vez, la tercera planta* («первый раз, третий этаж»), не *la primer vez* в рекомендуемой нейтральной модели.
+- В слитном составном числительном меняется последняя часть: *vigesimoprimera*. В раздельном согласуются обе: *vigésima primera*, не *vigésimo primera*. Возможны множественные формы: *los primeros días, las dos primeras semanas* — первые дни, первые две недели.
 - В раздельном написании сохраняется ударение каждого слова: *décimo séptimo*. В слитном — по правилам одного слова: *decimoséptimo*. Для 13–29 удобно слитное написание; начиная с 30 привычно раздельное, хотя слитные варианты тоже допустимы.
 - Сокращения с точкой и надстрочным показателем: *1.º, 1.ª, 12.º, 12.ª*. Сокращённое *primer* — *1.er* (буквы *er* в типографском оформлении надстрочные). Не знак градуса *°*. В адресе *3.º B* — третий этаж, дверь B; местный счёт этажей уточняйте: *planta baja* — этаж на уровне улицы.
 
@@ -4508,7 +4508,7 @@
 - Множественное число: *tres doceavos* — 3/12; *siete veinteavos* — 7/20.
 - Как часть: *una doceava parte* — двенадцатая часть. Прилагательное *doceavo* согласуется с *parte*.
 - Для 1/100 и 1/1000 как «части» употребляются также *centésimo* и *milésimo*: *una centésima de segundo* — сотая доля секунды; *una milésima* — тысячная.
-- *Doceavo* — это именно дробь, а «двенадцатый» по счёту — *duodécimo*: *el duodécimo piso*, но *una doceava parte del presupuesto* — двенадцатая часть бюджета. В живой речи ошибка «doceavo» вместо «duodécimo» встречается часто, но по норме это разные числительные.
+- *Doceavo* — это именно дробь, а «двенадцатый» по счёту — *duodécimo*: *el duodécimo piso* («двенадцатый этаж»), но *una doceava parte del presupuesto* — двенадцатая часть бюджета. В живой речи ошибка «doceavo» вместо «duodécimo» встречается часто, но по норме это разные числительные.
 
 ### Целое число с дробью и десятичные {level=B2}
 
@@ -4533,7 +4533,7 @@
 | ×6, ×7, ×8 | *séxtuple, séptuple, óctuple* | В повседневной речи заменяются на *seis veces más* и т. п. |
 | ×10 | *décuplo* | *Se multiplicó por diez.* — Увеличилось в десять раз. |
 
-**В разговоре чаще говорят описательно:** *dos veces más grande, tres veces más caro, cuatro veces mayor*. Глаголы: *duplicar* (удвоить), *triplicar* (утроить), *cuadruplicar* (учетверить), *multiplicar por* (умножить на): *Las ventas se duplicaron.* — Продажи удвоились.
+**В разговоре чаще говорят описательно:** *dos veces más grande, tres veces más caro, cuatro veces mayor* — в два раза больше, в три раза дороже, в четыре раза больше. Глаголы: *duplicar* (удвоить), *triplicar* (утроить), *cuadruplicar* (учетверить), *multiplicar por* (умножить на): *Las ventas se duplicaron.* — Продажи удвоились.
 
 ### Собирательные: par, decena, docena {level=B1}
 
@@ -4555,7 +4555,7 @@
 
 ### Часы и время суток {level=A1}
 
-*Es la una; son las dos; a la una; a las dos* — «час; два часа; в час; в два». Минуты: *las dos y diez; las dos y cuarto; las dos y media; las tres menos veinte; las tres menos cuarto*. Для ясности: *de la mañana / de la tarde / de la noche*. В расписаниях (поезда, самолёты) принято 24-часовое: *las catorce treinta*.
+*Es la una; son las dos; a la una; a las dos* — «час; два часа; в час; в два». Минуты: *las dos y diez; las dos y cuarto; las dos y media; las tres menos veinte; las tres menos cuarto* — 2:10; 2:15; 2:30; 2:40; 2:45. Для ясности: *de la mañana / de la tarde / de la noche*. В расписаниях (поезда, самолёты) принято 24-часовое: *las catorce treinta* — 14:30.
 
 **Когда какое приветствие:** чёткой границы нет. В Испании *buenos días* говорят до обеда, *buenas tardes* — примерно до 20:00, дальше *buenas noches*. *Mediodía* — около 12:00–14:00, *medianoche* — 24:00.
 
@@ -4570,7 +4570,7 @@
 - **Дата:** *el cinco de marzo* — 5 марта; артикль *el* обязателен (*en el cinco de marzo* не говорят). Первое число: *el uno de mayo* (чаще в Испании) или *el primero de mayo* (чаще в Латинской Америке). Со второго числа — только обычные числительные: *el dos de mayo*, не *el segundo*.
 - **Полная дата:** *el doce de octubre de dos mil veintiséis* — 12 октября 2026 года. Предлог *de* между числом, месяцем и годом обязателен.
 - **Год:** до 2000 — *mil novecientos noventa y ocho* (1998); после — *dos mil veintiséis*. Не *«двадцать двадцать шесть»*.
-- **Спросить дату:** *¿A qué día estamos? ¿Qué fecha es hoy?* Ответ: *Estamos a cinco de marzo / Hoy es cinco de marzo.*
+- **Спросить дату:** *¿A qué día estamos? ¿Qué fecha es hoy?* — Какое сегодня число? Ответ: *Estamos a cinco de marzo / Hoy es cinco de marzo.* — Сегодня пятое марта.
 - **Формат:** в Испании день/месяц/год (*05/03/2026*); в США месяц/день.
 
 ### Цены, возраст, телефон, адрес {level=A1}
@@ -4580,7 +4580,7 @@
 | Цена | *Cuesta doce euros.* / *Son doce con cincuenta.* / *Sale a tres euros el kilo.* — Стоит 12 евро; 12,50; три евро за килограмм. |
 | Спросить цену | *¿Cuánto cuesta? ¿Cuánto es? ¿A cuánto está el kilo?* |
 | Возраст | *Tengo treinta y un años.* — Мне 31 год. *Tiene unos cuarenta.* — Ему лет сорок. |
-| Телефон (Испания, 9 цифр) | Парами или тройками: *seiscientos doce, treinta y cuatro, cincuenta y seis*; цифры по одной, если важна точность. |
+| Телефон (Испания, 9 цифр) | Парами или тройками: *seiscientos doce, treinta y cuatro, cincuenta y seis, setenta y ocho* — 612 34 56 78; цифры по одной, если важна точность. |
 | Адрес | *Calle Mayor, número 12, tercero B* — улица Майор, дом 12, третий этаж, квартира B. |
 | Номер комнаты | *la habitación doscientos cuatro* — комната 204 |
 
@@ -4600,7 +4600,7 @@
 
 ### Ustedes вместо vosotros {level=B1}
 
-В Латинской Америке, на Канарских островах и в части Андалусии вместо *vosotros* говорят **ustedes** даже в неформальном общении: *Ustedes tienen, ustedes vienen*. Формы *vosotros* (*tenéis, venís, os, vuestro*) в Латинской Америке не используются в живой речи; вместо *os* — *se / les*, вместо *vuestro* — *su*. Повелительное: *¡Vengan!* вместо *¡Venid!*. Подробно о формах — разделы 1 и 4.
+В Латинской Америке, на Канарских островах и в части Андалусии вместо *vosotros* говорят **ustedes** даже в неформальном общении: *Ustedes tienen, ustedes vienen* — у вас есть, вы приходите. Формы *vosotros* (*tenéis, venís, os, vuestro*) в Латинской Америке не используются в живой речи; вместо *os* — *se / les*, вместо *vuestro* — *su*. Повелительное: *¡Vengan!* («Идите сюда!») вместо *¡Venid!*. Подробно о формах — разделы 1 и 4.
 
 ### Voseo: vos вместо tú {level=B2}
 
@@ -4611,7 +4611,7 @@
 | Presente | *hablás* | *comés* | *vivís* | *hablas, comes, vives* |
 | Imperativo | *¡hablá!* | *¡comé!* | *¡viví!* | *¡habla!, ¡come!, ¡vive!* |
 
-Примеры: *Vos tenés razón.* — Ты прав. *¿Querés un café?* — Хочешь кофе? *Vení acá.* — Иди сюда. *Decime la verdad.* — Скажи мне правду. *Sos mi amigo.* — Ты мой друг. Формы *ser*: *vos sos*; *estar*: *estás*, *ir*: *vas* (как у *tú*). В Indefinido обычно используют формы *tú* (*hablaste, comiste*). После предлога: *con vos, para vos, a vos* вместо *contigo, para ti, a ti*; местоимение-дополнение остаётся *te*: *Te lo digo a vos*; притяжательные — *tu, tuyo*. В Чили встречается разговорное *tú tenís / tú querís*.
+Примеры: *Vos tenés razón.* — Ты прав. *¿Querés un café?* — Хочешь кофе? *Vení acá.* — Иди сюда. *Decime la verdad.* — Скажи мне правду. *Sos mi amigo.* — Ты мой друг. Формы *ser*: *vos sos*; *estar*: *estás*, *ir*: *vas* (как у *tú*). В Indefinido обычно используют формы *tú* (*hablaste, comiste*). После предлога: *con vos, para vos, a vos* вместо *contigo, para ti, a ti*; местоимение-дополнение остаётся *te*: *Te lo digo a vos* — «я говорю это тебе»; притяжательные — *tu, tuyo*. В Чили встречается разговорное *tú tenís / tú querís* («у тебя есть / ты хочешь»).
 
 **Как узнавать:** ударение на последнем слоге формы (*hablás, comés, vení*) и *vos*. Для обучения в Испании используйте *tú*, но voseo нужно знать, если вы слушаете аргентинские и центральноамериканские фильмы и музыку.
 
@@ -4649,12 +4649,12 @@
 | aparcar | estacionar | парковаться |
 | autobús | camión (Мексика), colectivo (Аргентина), guagua (Карибский регион), micro (Чили) | автобус |
 
-**Осторожно: *coger*.** В Испании *coger* — обычный глагол «взять, ловить» (*coger el autobús*). В ряде стран Латинской Америки (в том числе в Мексике и Аргентине) у него грубое сексуальное значение; там используют *tomar* или *agarrar*: *tomar el autobús, agarrar un taxi*. Если вы не уверены, выбирайте *tomar*. См. [RAE: coger](https://www.rae.es/dpd/coger).
+**Осторожно: *coger*.** В Испании *coger* — обычный глагол «взять, ловить» (*coger el autobús*). В ряде стран Латинской Америки (в том числе в Мексике и Аргентине) у него грубое сексуальное значение; там используют *tomar* или *agarrar*: *tomar el autobús, agarrar un taxi* — сесть на автобус, взять такси. Если вы не уверены, выбирайте *tomar*. См. [RAE: coger](https://www.rae.es/dpd/coger).
 
 ### Разговорные слова и обращение {level=B2}
 
 - *Ahorita* (Мексика, Центральная Америка) — «прямо сейчас» или «скоро», зависит от контекста; *chévere* (Колумбия, Венесуэла, Карибский регион) — «классно»; *pibe / piba* (Аргентина) — парень / девушка; *chamba* (Мексика) — работа; *platicar* (Мексика) — разговаривать.
-- Много уменьшительных: *ahorita, cafecito, un ratito*. Они смягчают речь.
+- Много уменьшительных: *ahorita, cafecito, un ratito* (сейчас, кофеёк, минутка). Они смягчают речь.
 - Вежливое *usted* используется в некоторых странах (например, Колумбия, Коста-Рика) в неожиданно широких контекстах, даже с близкими людьми; в Испании к близким обращаются на *tú*.
 
 **Практический совет:** грамматика, описанная в этом справочнике, работает везде. Различия касаются прежде всего *vosotros / ustedes*, *voseo*, лексики и выбора времён. Выбирайте один регион и держитесь его в речи.
@@ -4691,9 +4691,9 @@
 | **Queísmo** | *Me alegro que vengas.* — Рад, что ты придёшь. | *Me alegro **de** que vengas.* | Везде; в речи очень часто |
 | **Habían + мн. число** | *Habían muchas personas.* — Было много людей. | *Había muchas personas.* (*haber* в значении «иметься» не меняет число) | Латинская Америка, Каталония, Валенсия |
 | **Infinitivo вместо imperativo** | *¡Callaros!* — Замолчите! | *¡Callaos!* | Испания; RAE признаёт только *callaos* |
-| **-s во 2-м лице Indefinido** | *¿Dónde fuistes?* — Где ты был? | *¿Dónde fuiste?* | Везде, в просторечии |
+| **-s во 2-м лице Indefinido** | *¿Dónde fuistes?* — Куда ты ходил? | *¿Dónde fuiste?* | Везде, в просторечии |
 
-Подробно о *le / lo / la* — в [разделе 21](#lo-la-le-какое-местоимение-выбрать), о *de que* — в [разделе 8](#перифразы-без-аналога).
+Подробно о *le / lo / la* — в [разделе 21](#lo-la-le-какое-местоимение-выбрать), о *de que* — в [разделе 30](#глагольные-предлоги).
 
 ### Слова-сигналы живой речи {level=B2}
 
@@ -4701,7 +4701,7 @@
 - ***Es que…*** — дело в том, что; часто извинение: *Es que no he tenido tiempo.* — Просто у меня не было времени.
 - ***Bueno*** — ну, ладно; начало ответа: *Bueno, vale.* — Ну ладно.
 - ***Vale*** (Исп.) / ***Dale*** (Аргентина, Карибы) / ***Órale*** (Мексика) — ладно, давай.
-- ***Tío / tía*** (Исп.), ***güey*** (Мексика), ***che*** (Аргентина), ***parce*** (Колумбия) [разг.] — обращение к приятелю: «чувак», «слушай». Подробнее — в [разделе 46](#латиноамериканский-испанский) и в главе о сленге.
+- ***Tío / tía*** (Исп.), ***güey*** (Мексика), ***che*** (Аргентина), ***parce*** (Колумбия) [разг.] — обращение к приятелю: «чувак», «слушай». Подробнее — в разделах [46](#латиноамериканский-испанский) и [57](#сленг).
 - ***Venga*** (Исп.) — давай, ну же; и прощание: *¡Venga, hasta luego!* — Ну давай, пока!
 - ***¿Sabes?*** — понимаешь? (в конце фразы, без ожидания ответа).
 
@@ -4777,7 +4777,7 @@
 | Ответ в ответ | *Igualmente.* / *Lo mismo digo.* / *El gusto es mío.* | Взаимно. / Мне тоже. / Это мне приятно. |
 | Представить другого | *Te presento a Elena.* / *Este es Rubén.* | Знакомься, это Елена. / Это Рубен. |
 | Представить нескольких | *Estos son mis compañeros, Sofía y Nacho.* | Это мои коллеги, София и Начо. |
-| Показалось, что знакомы | *Tu cara me suena.* / *Me suenas de algo.* / *¿Nos conocemos de algo?* | Твоё лицо знакомо. / Ты мне кого-то напоминаешь. / Мы не знакомы? |
+| Показалось, что знакомы | *Tu cara me suena.* / *Me suenas de algo.* / *¿Nos conocemos de algo?* | Твоё лицо знакомо. / Я тебя откуда-то знаю. / Мы не знакомы? |
 | Вспоминать, виделись ли | *¿Nos hemos visto antes?* / *¿No nos habíamos visto ya?* | Мы раньше не виделись? / Разве мы не встречались? |
 | Начать разговор | *romper el hielo* | растопить лёд: *Para romper el hielo, le pregunté de dónde era.* — Чтобы начать разговор, я спросил, откуда он. |
 
@@ -4887,7 +4887,7 @@
 | **salir con alguien / estar saliendo con** | встречаться | *Ahora no estoy saliendo con nadie.* — Сейчас я ни с кем не встречаюсь. |
 | **discutir / pelearse** | ссориться | *Discuten por cualquier tontería.* — Они ссорятся из-за любой глупости. |
 | **dejarlo / romper con alguien / cortar** [разг.] | расстаться | *Creo que deberíamos dejarlo.* — Думаю, нам стоит расстаться. *He cortado con Dani.* — Я порвала с Дани. |
-| **dejar a alguien** | бросить кого-то | *Me dejó por otro.* — Он / она бросил(а) меня ради другого(й). |
+| **dejar a alguien** | бросить кого-то | *Me dejó por otro.* — Она бросила меня ради другого. |
 | **dejar plantado/a a alguien / dar plantón** | не прийти на встречу | *Me dejó plantada en la primera cita.* — Он не пришёл на наше первое свидание. |
 | **media naranja** | вторая половинка | *Todavía no ha encontrado a su media naranja.* — Он пока не нашёл свою половинку. |
 | **amigo/a con derecho a roce** | друг с привилегиями | *Es mi amigo con derecho a roce.* — Он мой друг с привилегиями. |
@@ -4908,7 +4908,7 @@
 | **echarse una cabezadita / una siesta** | вздремнуть | *Después de comer me echo una cabezadita.* — После обеда я вздремну. |
 | **estar muerto/a de sueño** | валиться с ног от усталости | *A las nueve ya estoy muerto de sueño.* — В девять я уже засыпаю на ходу. |
 | **arreglarse / prepararse** | собираться, приводить себя в порядок | *¿Tardas mucho en arreglarte?* — Ты долго собираешься? *Me preparo en diez minutos.* — Я соберусь за десять минут. |
-| **picotear (algo)** | перекусить, поклевать | *Pica algo antes de salir.* — Перекуси чего-нибудь перед выходом. |
+| **picar / picotear (algo)** | перекусить, поклевать | *Pica algo antes de salir.* — Перекуси чего-нибудь перед выходом. |
 | **dar una vuelta / un paseo** | прогуляться | *¿Damos una vuelta por el barrio?* — Прогуляемся по району? |
 | **hacer la compra** | закупить продукты | *Hago la compra los sábados por la mañana.* — Я закупаю продукты по субботам утром. В Латинской Америке чаще *hacer las compras*, а в Мексике — *hacer el súper*. |
 
@@ -5018,7 +5018,7 @@
 В Испании лотерея — часть культуры, особенно рождественская.
 
 - *echar la lotería* / *jugar a la lotería* / *comprar lotería* — играть, покупать билеты: *Todos los años compro lotería de Navidad.* — Каждый год я покупаю рождественскую лотерею. *Echar la lotería* — в основном Испания.
-- *tocar (un premio / la lotería)* — выпасть, достаться: *Le tocó el Gordo.* — Ему выпал главный приз. Выигрыш — **подлежащее**, а человек — косвенное дополнение: *Me han tocado mil euros.* — Мне достались тысяча евро.
+- *tocar (un premio / la lotería)* — выпасть, достаться: *Le tocó el Gordo.* — Ему выпал главный приз. Выигрыш — **подлежащее**, а человек — косвенное дополнение: *Me han tocado mil euros.* — Мне досталась тысяча евро.
 - *un décimo* — билет (десятая часть номера); *una participación* — «доля» в билете, которую раздают друзьям и коллегам; *el Gordo* — главный приз рождественской лотереи (*la lotería de Navidad*); *un cupón de la ONCE* — лотерейный купон организации ONCE; *el reintegro* — возврат стоимости билета: *Me ha tocado el reintegro.* — Мне вернули ставку.
 - *Si me toca el Gordo, me compro una casa.* — Если мне выпадет Gordo, я куплю дом. (*Si + presente*, [раздел 16](#условные-предложения).)
 
@@ -5087,7 +5087,7 @@
 - *¿Diga? / ¿Dígame?* (Исп.) — Алло? *¿Bueno?* (Мексика), *¿Aló?* (Анды, Карибы, Чили), *¿Hola?* (Аргентина) — Алло?
 - *¿De parte de quién?* — Кто его спрашивает? / Как вас представить?
 - *Soy Carlos, de la academia.* — Это Карлос из языковой школы.
-- *¿Está Lucía?* — Люсия дома / на месте?
+- *¿Está Lucía?* — Лусия дома / на месте?
 - *Ahora no se puede poner.* — Сейчас она не может подойти.
 - *Se ha cortado.* — Связь прервалась. *Te oigo fatal.* [разг.] — Я тебя ужасно слышу.
 - *Te llamo luego / ahora te llamo.* — Перезвоню позже / сейчас перезвоню.
@@ -5163,7 +5163,7 @@
 
 ## 49. Реакции, согласие и мнение {#реакции-и-мнение}
 
-В живой речи важнее всего интонация: *¡Claro!* может значить «конечно», а может — иронично «ну да, конечно». Особо разговорные выражения помечены [разг.]. Реакции из раздела 34 (*¡Anda!, ¡No me digas!, ¡Venga ya!, ¡Menos mal!*) сюда не повторяются.
+В живой речи важнее всего интонация: *¡Claro!* может значить «конечно», а может — иронично «ну да, конечно». Особо разговорные выражения помечены [разг.]. Оттенки реакций *¡Anda!, ¡No me digas!, ¡Venga ya!, ¡Menos mal!* разобраны в [разделе 34](#разговорные-выражения).
 
 ### Выразить мнение {level=B1}
 
@@ -5630,7 +5630,7 @@
 
 — *El sábado la necesito yo. Yo que él, la alquilaría.* — В субботу он нужен мне самому. На его месте я бы взял напрокат.
 
-— *Vale, se lo digo. Bueno, te dejo, que entro a una reunión.* — Хорошо, передам. Ну, всё, у меня начинается совещание.
+— *Vale, se lo digo. Bueno, te dejo, que entro en una reunión.* — Хорошо, передам. Ну, всё, у меня начинается совещание.
 
 — *Venga, hasta luego.* — Давай, пока.
 
@@ -5729,7 +5729,7 @@
 >
 > Pavel Orlov
 
-**Перевод.** Тема: отклик на должность администратора. Уважаемая госпожа Видаль! Пишу, чтобы предложить свою кандидатуру на должность администратора, опубликованную на вашем сайте. У меня четыре года опыта в обслуживании клиентов и обработке заказов. Я говорю по-русски и по-английски, мой уровень испанского — B2. Ваша компания мне особенно интересна тем, что работает с клиентами из разных стран. Прилагаю резюме. Готов прийти на собеседование, когда вам будет удобно. С уважением, Павел Орлов.
+**Перевод.** Тема: отклик на должность офисного сотрудника. Уважаемая госпожа Видаль! Пишу, чтобы предложить свою кандидатуру на должность офисного сотрудника, опубликованную на вашем сайте. У меня четыре года опыта в обслуживании клиентов и обработке заказов. Я говорю по-русски и по-английски, мой уровень испанского — B2. Ваша компания мне особенно интересна тем, что работает с клиентами из разных стран. Прилагаю резюме. Готов прийти на собеседование, когда вам будет удобно. С уважением, Павел Орлов.
 
 Не пишите *aplicar a un puesto* — в Испании это считают калькой с английского: лучше *presentar la candidatura, solicitar un puesto* — подать заявку на должность. В Латинской Америке *aplicar* и *postularse* употребляют широко.
 
@@ -6173,7 +6173,7 @@
 |---|---|---|
 | *costar un ojo de la cara* (стоить глаз с лица) | стоить очень дорого | *El piso nos costó un ojo de la cara.* — Квартира обошлась нам в целое состояние. |
 | *tomar el pelo* (брать за волосы) | разыгрывать, подшучивать | *¿Me estás tomando el pelo?* — Ты надо мной издеваешься? |
-| *no tener pelos en la lengua* | говорить прямо | *Mi abuela no tiene pelos en la lengua.* — Моя бабушка за словом в карман не лезет. |
+| *no tener pelos en la lengua* | говорить прямо | *Mi abuela no tiene pelos en la lengua.* — Моя бабушка всегда говорит прямо, что думает. |
 | *meter la pata* (сунуть лапу) | сморозить глупость, оплошать | *Metí la pata con su jefe.* — Я опростоволосился перед его начальником. |
 | *echar una mano* | помочь | *¿Me echas una mano con la mudanza?* — Поможешь мне с переездом? |
 | *estar hasta las narices* | быть сытым по горло | *Estoy hasta las narices de este ruido.* — Меня достал этот шум. |
@@ -6316,7 +6316,7 @@
 | **un lío** | путаница, неразбериха | *¡Menudo lío!* — Ну и неразбериха! |
 | **hacerse un lío** | запутаться | *Me hice un lío con los horarios.* — Я запутался в расписании. |
 | **armar un lío** | устроить заварушку | *Armaron un lío en la fiesta.* — Они устроили заварушку на вечеринке. |
-| **liar un cigarro** | свернуть сигарету | *Se lió un cigarro.* — Он свернул себе сигарету. |
+| **liar un cigarro** | свернуть сигарету | *Se lio un cigarro.* — Он свернул себе сигарету. |
 
 
 ### Слова-паразиты и молодёжная речь {#слова-паразиты level=B2}
