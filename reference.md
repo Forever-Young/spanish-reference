@@ -443,14 +443,68 @@
 | vosotros | ¡no habléis! | ¡no comáis! | ¡no viváis! |
 | ustedes | ¡no hablen! | ¡no coman! | ¡no vivan! |
 
+### Приказать без императива: ¡Que te calles!, ¡A comer!, No fumar {#приказ-без-императива level=B1}
+
+| Модель | Когда | Пример и перевод |
+|---|---|---|
+| **que + Subjuntivo** | повторить приказ с нажимом | *¡Cállate! ¡Que te calles!* — Замолчи! Да замолчи ты! |
+| **que + Subjuntivo** | передать через кого-то, «пусть» | *Que pase el siguiente.* — Пусть войдёт следующий. *Que te lo explique Luis.* — Пусть тебе Луис объяснит. |
+| **que + Subjuntivo** | пожелать | *¡Que descanses!* — Хорошего отдыха! *¡Que tengáis suerte!* — Удачи вам! |
+| **¡Que sí! / ¡Que no!** | настоять на ответе | *¡Que no, que no quiero!* — Да нет же, не хочу! |
+| **¡a + инфинитив!** | позвать к делу, часто детей | *¡A comer!* — За стол! *¡A dormir!* — Спать! *Venga, a trabajar.* — Так, за работу. |
+| **инфинитив** | таблички, инструкции, рецепты | *No fumar.* — Не курить. *Empujar / Tirar.* — От себя / На себя. *Añadir la sal y remover.* — Добавить соль и перемешать. |
+| **Presente** | распоряжение: порядок действий уже решён | *Tú te quedas aquí y me esperas.* — Ты остаёшься здесь и ждёшь меня. |
+| **¡Andando!** [разг.] | поторопить | *¡Venga, andando!* — Ну всё, пошли! |
+
+**Que + Indicativo** — уже не приказ, а довод: *¡Que llego tarde!* — Я же опаздываю! *Date prisa, que cierran.* — Поторопись, а то закроют.
+
+**Инфинитив вместо vosotros:** в Испании часто слышно *¡Sentaros!* и *¡Callaros!*, но нормативно — *¡Sentaos!* «Садитесь!» и *¡Callaos!* «Замолчите!».
+
 ### 16. Infinitivo (Инфинитив) {level=A1}
 
 - Начальная форма на *-ar, -er, -ir*. Бывает простой (*hablar*) и сложной / compuesto (*haber hablado* — действие как завершённое: *Me alegro de haber hablado contigo* — «Рад, что поговорил с тобой»).
+
+### Инфинитив вместо придаточного: al llegar, de haberlo sabido {#инфинитив-вместо-придаточного level=B2}
+
+::: {.drill}
+**Потренироваться:** *al llegar*, *de haberlo sabido*, *con llamar basta* и где герундий не подходит — [drills.f-y.name/es/infinitivo](https://drills.f-y.name/es/infinitivo).
+:::
+
+Предлог и инфинитив заменяют целое придаточное с «когда», «если» или «потому что». После любого предлога стоит именно инфинитив.
+
+| Модель | Значение | Пример и перевод |
+|---|---|---|
+| **al + инфинитив** | когда; одновременно | *Al salir, apaga la luz.* — Когда будешь уходить, выключи свет. |
+| **nada más + инфинитив** | как только | *Nada más verla, la reconocí.* — Я узнал её, как только увидел. |
+| **antes de / después de** | до, после | *Lávate las manos antes de comer.* — Помой руки перед едой. |
+| **de + инфинитив** | если | *De haberlo sabido, no habría venido.* — Знал бы я, не пришёл бы. *De seguir así, no llegaremos.* — Если так пойдёт дальше, мы не успеем. |
+| **con + инфинитив** | достаточно, стоит только | *Con llamar un día antes, basta.* — Достаточно позвонить за день. |
+| **por + инфинитив** | потому что | *Me perdí el principio por llegar tarde.* — Я пропустил начало, потому что опоздал. |
+| **sin + инфинитив** | не сделав | *Se fue sin despedirse.* — Он ушёл не попрощавшись. |
+| **hasta + инфинитив** | пока не | *No pararé hasta conseguirlo.* — Не остановлюсь, пока не добьюсь. |
+
+Обычно оба действия совершает один человек. Другого человека называют после инфинитива: *Al entrar la profesora, todos se callaron.* — Когда вошла учительница, все замолчали.
+
+**Причастие в той же роли:** *Terminada la cena, salimos a pasear.* — Поужинав, мы пошли гулять. *Una vez firmado el contrato, no hay vuelta atrás.* — Когда договор подписан, назад дороги нет. Причастие согласуется с существительным: *hechas las maletas* — собрав чемоданы. Без *una vez* это книжный оборот.
 
 ### 17. Gerundio (Герундий) {level=A2}
 
 - Деепричастие на *-ando* (*-ar*) и *-iendo* (*-er / -ir*). Отвечает на вопрос «что делая?». Регулярные: *hablando, comiendo, viviendo*.
 - **Особенности:** глаголы на *-er / -ir* с корневой гласной меняют её: *durmiendo, pidiendo*. Выпадение *e / i* пишется через *y*: *leyendo, oyendo*. Сложный герундий: *habiendo hablado*.
+
+### Когда герундий не подходит {#ошибки-герундия level=B2}
+
+| Ошибка | Правильно | Почему |
+|---|---|---|
+| \**una caja conteniendo libros* | *una caja que contiene libros* / *una caja con libros* — коробка с книгами | «Какая?» — *que* + глагол. Герундий отвечает на вопрос «как?». |
+| \**Está sentando en el sofá.* | *Está sentado en el sofá.* — Он сидит на диване. | Поза — причастие: *sentado, tumbado, apoyado* — сидя, лёжа, опираясь. |
+| \**después de comiendo* | *después de comer* — поев, после еды | После предлога — инфинитив. |
+| \**Fumando es malo.* | *Fumar es malo.* — Курить вредно. | Подлежащее — инфинитив. |
+| \**Estudió en Lima, mudándose luego a Quito.* | *Estudió en Lima y luego se mudó a Quito.* — Он учился в Лиме, а потом переехал в Кито. | Герундий не обозначает то, что случилось позже. |
+
+**Русское «сделав»** — чаще *al* или *después de* + инфинитив: *Al ver el precio, se fue.* — Увидев цену, он ушёл.
+
+**Можно:** *agua hirviendo* — кипяток, *una casa ardiendo* — горящий дом (при существительном свободно стоят почти только эти два); *La vi cruzando la calle.* — Я видел, как она переходила улицу.
 
 ::: {.participio-section}
 
@@ -2706,6 +2760,15 @@
 
 **Si no** пишется раздельно, если значит «если не»: *Si no vienes, llámame* — если не придёшь, позвони. Сравните: *No hoy, sino mañana* — не сегодня, а завтра; *Hoy, si no llueve* — сегодня, если не будет дождя.
 
+### Y → e, o → u: padres e hijos, siete u ocho {#y-e-o-u level=A2}
+
+| Замена | Перед чем | Пример и перевод |
+|---|---|---|
+| **y → e** | перед звуком «и»: *i-, hi-* | *padres e hijos* — отцы и дети; *Marta e Inés* — Марта и Инес |
+| **o → u** | перед звуком «о»: *o-, ho-* | *siete u ocho* — семь или восемь; *ayer u hoy* — вчера или сегодня |
+
+Решает звук, а не буква. Перед *hie-* замены нет: *agua y hielo* — вода и лёд. С цифрами то же самое: *10 u 11* читается *diez u once* — десять или одиннадцать. В начале вопроса остаётся *y*: *¿Y Inés?* — А Инес?
+
 ### Porque / por qué / porqué / por que {level=B1}
 
 | Форма | Функция | Пример |
@@ -4335,6 +4398,8 @@
 
 *Un poco de agua* — немного воды; *poca agua* — мало воды, акцент на недостатке. *Un par de días* — пара дней, часто приблизительно; *una docena de huevos* — дюжина яиц; *cientos / miles de personas* — сотни / тысячи людей. *Todo el mundo* — все, но глагол в ед. числе: *todo el mundo sabe*.
 
+**Ambos / ambas — «оба», «обе»:** *Ambos hermanos viven fuera.* — Оба брата живут не здесь. Артикль не нужен, слово книжнее, чем *los dos*: *Los dos viven fuera.* — Оба живут не здесь. **Sendos** — «каждому по одному», книжное: *Los ganadores recibieron sendos premios.* — Победители получили по призу.
+
 Источники: [RAE: количественные числительные](https://www.rae.es/dpd/cardinales), [RAE: согласование](https://www.rae.es/dpd/concordancia), [FundéuRAE: процентные выражения](https://www.fundeu.es/recomendacion/porcentajes-claves-de-redaccion/).
 
 :::
@@ -4384,6 +4449,19 @@
 - В слитном составном числительном меняется последняя часть: *vigesimoprimera*. В раздельном согласуются обе: *vigésima primera*, не *vigésimo primera*. Возможны множественные формы: *los primeros días, las dos primeras semanas*.
 - В раздельном написании сохраняется ударение каждого слова: *décimo séptimo*. В слитном — по правилам одного слова: *decimoséptimo*. Для 13–29 удобно слитное написание; начиная с 30 привычно раздельное, хотя слитные варианты тоже допустимы.
 - Сокращения с точкой и надстрочным показателем: *1.º, 1.ª, 12.º, 12.ª*. Сокращённое *primer* — *1.er* (буквы *er* в типографском оформлении надстрочные). Не знак градуса *°*. В адресе *3.º B* — третий этаж, дверь B; местный счёт этажей уточняйте: *planta baja* — этаж на уровне улицы.
+
+### Века и короли: siglo XXI, Felipe VI {#века-и-короли level=B1}
+
+Пишут римскими цифрами. До десяти обычно читают порядковое числительное, дальше — количественное.
+
+| Запись | Читается | Перевод |
+|---|---|---|
+| *siglo V* | *siglo quinto* или *siglo cinco* | пятый век |
+| *siglo XXI* | *siglo veintiuno* | двадцать первый век |
+| *Felipe VI* | *Felipe sexto* | Филипп Шестой |
+| *Alfonso XIII* | *Alfonso trece* | Альфонсо Тринадцатый |
+
+*A principios / a mediados / a finales del siglo XIX* — в начале / в середине / в конце девятнадцатого века. *En los años noventa* — в девяностые годы: *noventa* не меняется.
 
 ### Где встретится в жизни {level=B1}
 
@@ -5256,6 +5334,21 @@
 - *Me da igual.* — Мне всё равно. Звучит холодно: если вы просто уступаете, скажите *Por mí, bien.* — Меня устраивает. Или: *Lo que tú quieras.* — Как ты хочешь.
 
 Образное выражение: *ahogarse en un vaso de agua* — паниковать из-за пустяка, «утонуть в стакане воды». *No te ahogues en un vaso de agua.* — Не делай из мухи слона.
+
+### Смириться {#смириться level=B1}
+
+- *¡Qué remedio!* — А куда деваться!
+- *No me queda otra.* [разг.] — Мне ничего другого не остаётся.
+- *Es lo que hay.* [разг.] — Что есть, то есть.
+- *¡Qué le vamos a hacer!* — Ну что тут поделаешь!
+- *Así es la vida.* — Такова жизнь.
+- *Ya no hay nada que hacer.* — Уже ничего не поделать.
+- *Habrá que aguantarse.* — Придётся потерпеть.
+
+*¿Vas a trabajar el domingo? — ¡Qué remedio!* — Ты работаешь в воскресенье? — А куда деваться!
+
+*Es lo que hay* в ответ на чужую жалобу звучит резко: «не нравится — не надо».
+
 :::
 
 ::: {.colloquial-section}
@@ -5501,6 +5594,8 @@
 | Вернуться к сути | *A lo que iba…* [разг.] / *Al grano.* | Так вот… / Ближе к делу. |
 | Отложить тему | *Eso ya lo hablaremos.* | Об этом поговорим потом. |
 | Уйти от темы | *Prefiero no hablar de eso.* | Предпочитаю об этом не говорить. |
+
+**Закрыть неприятную тему:** *Dejémoslo.* — Оставим это. *No quiero entrar en eso.* — Не хочу в это вдаваться. *Eso no viene al caso.* — Это к делу не относится. *No es asunto tuyo.* — Не твоё дело (грубо).
 
 ### Проверить понимание {#проверить-понимание level=B1}
 
@@ -6581,6 +6676,7 @@
 
 | По-русски | По-испански | Где подробнее |
 |---|---|---|
+| **Оба, обе** | *los dos; ambos* | [раздел&nbsp;42](#числа-и-количества) |
 | **Обычно** | *soler* + инфинитив; *normalmente* | [раздел&nbsp;8](#перифразы-без-аналога) |
 | **Оказывается** | *resulta que* — *Resulta que son primos.* — Оказывается, они двоюродные братья. | [раздел&nbsp;8](#перифразы-без-аналога) |
 | **Опять** | *otra vez; volver a* + инфинитив | [раздел&nbsp;7](#перифразы) |
@@ -6595,7 +6691,7 @@
 | **Похоже** | *parece que; por lo visto* | [раздел&nbsp;19](#похожие-глаголы-2) |
 | **Прийти** | *venir; ir; llegar* | [раздел&nbsp;18](#похожие-глаголы) |
 | **Просто** | *es que; simplemente; solo* | [раздел&nbsp;34](#разговорные-выражения) |
-| **Пусть** | *que* + Subjuntivo — *Que pase.* — Пусть войдёт. | — |
+| **Пусть** | *que* + Subjuntivo — *Que pase.* — Пусть войдёт. | [раздел&nbsp;4](#приказ-без-императива) |
 | **Раз** (поскольку) | *ya que; como* | [раздел&nbsp;33](#связующие-слова-и-выражения-conectores-y-marcadores-del-discurso) |
 | **Разве** | *¿acaso…?; ¿es que…?* | [раздел&nbsp;49](#реакции-и-мнение) |
 
@@ -6624,6 +6720,7 @@
 | **Хотя** | *aunque* | [раздел&nbsp;33](#связующие-слова-и-выражения-conectores-y-marcadores-del-discurso) |
 | **Чем…, тем…** | *cuanto más…, más…* | [раздел&nbsp;26](#сравнения-и-прилагательные) |
 | **Что ли** | *¿o qué?; ¿es que…?* — *¿Estás enfermo o qué?* — Ты заболел, что ли? | [раздел&nbsp;49](#реакции-и-мнение) |
+| **Что поделаешь** | *qué se le va a hacer; qué remedio* | [раздел&nbsp;49](#реакции-и-мнение) |
 | **Чтобы** | *para* + инфинитив; *para que* + Subjuntivo | [раздел&nbsp;29](#por-para-причина-цель-путь-и-адресат) |
 | **Чуть не** | *casi; por poco* + Presente — *Por poco me caigo.* — Я чуть не упал. | [раздел&nbsp;8](#перифразы-без-аналога) |
 | **Это** | *esto; eso; es* | [раздел&nbsp;22](#притяжательные-и-указательные) |
