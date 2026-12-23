@@ -3898,10 +3898,27 @@
 | **trabajo** | работа вообще: место, занятие, объём дел; письменная работа | *Salgo del trabajo a las seis.* — Я ухожу с работы в шесть. *Hoy tengo mucho trabajo.* — Сегодня у меня много работы. |
 | **empleo** | занятость, официальнее | *Está buscando empleo.* — Он ищет работу. *la oficina de empleo* — центр занятости. |
 | **puesto (de trabajo)** | конкретная должность | *Me han ofrecido un puesto de jefe de equipo.* — Мне предложили должность руководителя команды. |
-| **tarea** | задача; в Латинской Америке — домашнее задание | *Cada uno tiene su tarea.* — У каждого своя задача. *las tareas de la casa* — домашние дела. Домашнее задание в Испании — *los deberes*: *¿Has hecho los deberes?* — Ты сделал уроки? |
+| **tarea** | задача; в Латинской Америке — домашнее задание | *Cada uno tiene su tarea.* — У каждого своя задача. *La tarea no es fácil.* — Задача непростая. Подробнее — в следующем подразделе. |
 | **obra** | произведение; стройка, ремонт | *una obra de teatro* — пьеса. *Estamos de obras en casa.* — У нас дома ремонт. |
 
 В разговоре в Испании работа — *el curro* [разг.]: *Mañana tengo curro.* — Завтра мне на работу. В Мексике — *la chamba* [разг.].
+
+### Deberes, tarea, ejercicio, quehaceres, recado: «уроки» и «дела» {level=B1}
+
+| Слово | Когда | Пример и перевод |
+|---|---|---|
+| **los deberes** | домашнее задание, обычное слово в Испании; в этом значении — во множественном числе | *¿Has hecho los deberes?* — Ты сделал уроки? *Nos han puesto muchos deberes.* — Нам много задали. |
+| **la tarea** | домашнее задание в большинстве стран Латинской Америки; везде — задача, дело | *Todavía no hice la tarea.* — Я ещё не сделал домашнее задание. *Es una tarea difícil.* — Это трудная задача. |
+| **el ejercicio** | упражнение, отдельное задание | *Haz los ejercicios tres y cuatro.* — Сделай упражнения три и четыре. |
+| **el trabajo** | письменная работа, реферат, проект | *Tengo que entregar un trabajo sobre Goya.* — Мне нужно сдать реферат о Гойе. |
+| **las tareas de la casa / las tareas domésticas** | домашние дела: уборка, готовка, стирка | *Nos repartimos las tareas de la casa.* — Мы делим домашние дела между собой. |
+| **los quehaceres** | повседневные дела, хлопоты; в Испании звучит книжно | *Cada uno volvió a sus quehaceres.* — Каждый вернулся к своим делам. |
+| **el recado** | мелкое дело вне дома, поручение (Испания); также сообщение, которое просят передать | *Tengo que hacer unos recados.* — Мне нужно сделать пару дел в городе. *¿Quiere dejarle un recado?* — Хотите ему что-нибудь передать? |
+
+- Граница между *deberes* и *tarea* нестрогая: в испанских школах встречается и *tareas*, а в некоторых странах Латинской Америки, например в Эквадоре и Уругвае, говорят и *deberes*.
+- *Las tareas de la casa* — домашние дела, а не домашнее задание.
+- В единственном числе *el deber* — долг, обязанность: *Es mi deber ayudarte.* — Помочь тебе — мой долг.
+- *Hacer los deberes* в переносном смысле — хорошо подготовиться, сделать всё, что требовалось: *El equipo ha hecho los deberes.* — Команда сделала всё, что требовалось.
 
 ### Camino, carretera, calle, ruta: «дорога» {level=B1}
 
