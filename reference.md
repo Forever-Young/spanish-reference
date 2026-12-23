@@ -156,11 +156,13 @@
 
 #### Корневые чередования (во всех лицах, кроме nosotros/vosotros)
 
+**В nosotros / vosotros корень не меняется во всех трёх группах:** *cerramos, cerráis; podemos, podéis; pedimos, pedís*.
+
 | Чередование | Глаголы и формы | Примечание |
 |---|---|---|
-| e → ie | cerrar → *cierra*<br>entender → *entiende*<br>querer → *quiere*<br>tener → *tiene*<br>venir → *viene* | У *tener* и *venir* дополнительно yo: *tengo, vengo*; в nosotros / vosotros чередования нет: *tenemos, venimos* |
+| e → ie | cerrar → *cierra*<br>entender → *entiende*<br>querer → *quiere*<br>tener → *tiene*<br>venir → *viene* | У *tener* и *venir* дополнительно yo: *tengo, vengo* |
 | o → ue | poder → *puede*<br>dormir → *duerme*<br>encontrar → *encuentra* | |
-| e → i | pedir → *pide*<br>servir → *sirve*<br>decir → *dice* | Только в *-ir*. У *decir* дополнительно yo: *digo*; nosotros: *decimos* |
+| e → i | pedir → *pide*<br>servir → *sirve*<br>decir → *dice* | Только в *-ir*. У *decir* дополнительно yo: *digo* |
 
 **Особый случай — oír:** *oigo, oyes, oye, oímos, oís, oyen*. Это не корневое чередование: между гласными *i* превращается в *y*, а в yo добавляется *g*.
 
