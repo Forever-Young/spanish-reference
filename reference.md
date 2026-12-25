@@ -1048,7 +1048,7 @@
 
 ### Роли можно поменять — и смысл тоже {level=B1}
 
-*Yo gusto* значит «я нравлюсь». Сравните: *Me gusta Pedro* — Педро мне нравится (симпатичен, привлекателен); *Le gusto a Pedro* — я нравлюсь Педро; *Quiero a Pedro* — я люблю Педро. Для чувств к близкому человеку *gustar* слабее, чем русское «люблю»: *Me gusta mi hermana* может прозвучать двусмысленно (как «она мне нравится как человек, который привлекает»); для родных и близких говорят *Quiero a mi hermana.* — Я люблю сестру. Подробнее про *caer bien* («быть симпатичным») — в [разделе 19](#caer-caerse).
+*Yo gusto* значит «я нравлюсь». Сравните: *Me gusta Pedro* — Педро мне нравится (симпатичен, привлекателен); *Le gusto a Pedro* — я нравлюсь Педро; *Me gustas (tú)* — ты мне нравишься; *Quiero a Pedro* — я люблю Педро. Для чувств к близкому человеку *gustar* слабее, чем русское «люблю»: *Me gusta mi hermana* может прозвучать двусмысленно (как «она мне нравится как человек, который привлекает»); для родных и близких говорят *Quiero a mi hermana.* — Я люблю сестру. Подробнее про *caer bien* («быть симпатичным») — в [разделе 19](#caer-caerse).
 
 ### Основные глаголы по смыслу {level=B1}
 
@@ -2134,6 +2134,7 @@
 |---|---|---|
 | **sentir + существительное** | чувствовать, ощущать; в разговоре также «слышать» | *Sentí frío al salir.* — Выйдя на улицу, я почувствовал холод. *Siento un dolor aquí.* — У меня болит вот здесь. *Sentí un ruido en la cocina.* — Я услышал шум на кухне. |
 | **sentirse + прилагательное / наречие** | чувствовать себя | *Hoy me siento mucho mejor.* — Сегодня я чувствую себя гораздо лучше. *Me sentí ridícula.* — Я почувствовала себя глупо. |
+| **sentirse como + существительное** | чувствовать себя как кто-то | *Me siento como un niño.* — Я чувствую себя ребёнком. *Aquí me siento como en casa.* — Здесь я чувствую себя как дома. |
 | **sentir que + Indicativo** | чувствовать, что | *Siento que algo no va bien.* — Я чувствую, что что-то не так. |
 | **sentir + инфинитив** / **sentir que + Subjuntivo** | сожалеть, что; извиняться | *Siento llegar tarde.* — Простите, что опоздал. *Siento que no puedas venir.* — Жаль, что ты не можешь прийти. *Lo siento mucho.* — Мне очень жаль. |
 
@@ -2154,6 +2155,8 @@
 | **parecer + прилагательное** | выглядеть, казаться | *Pareces cansado.* — Ты выглядишь усталым. *La casa parece nueva.* — Дом выглядит новым. |
 | **parece que + Indicativo** / **no parece que + Subjuntivo** | похоже, что; не похоже, что | *Parece que no hay nadie.* — Похоже, никого нет. *No parece que vaya a llover.* — Не похоже, что пойдёт дождь. |
 | **me parece que…** / **me parece + оценка** | мне кажется; по-моему | *Me parece que tienes razón.* — Мне кажется, ты прав. *Me parece bien.* — По-моему, хорошо / Я не против. *¿Qué te pareció la película?* — Как тебе фильм? |
+| **¿Qué te parece…? / … me parece(n) + прилагательное** | спросить мнение и ответить; глагол и прилагательное согласуются с предметом | *¿Qué te parecen los muebles? — Me parecen carísimos.* — Как тебе мебель? — По-моему, она очень дорогая. *Y a vosotros, ¿qué os parece?* — А вы что думаете? |
+| **…, ¿te parece?** | предложить и получить согласие | *Quedamos a las ocho, ¿te parece? — Me parece bien.* — Встречаемся в восемь, хорошо? — Давай. |
 | **parecerse a alguien / algo** | быть похожим (внешне или характером) | *Te pareces mucho a tu madre.* — Ты очень похож на маму. *Las dos hermanas se parecen.* — Сёстры похожи друг на друга. |
 
 **Не путайте:**
@@ -2479,6 +2482,7 @@
 
 ### Частые ловушки {level=B1}
 
+- **Адресат назван, а *le / les* всё равно нужно:** в живой речи местоимение почти всегда повторяет косвенное дополнение: *¿Le has dejado la nota a Sonia?* — Ты оставил Соне записку? Если адресат стоит перед глаголом, повтор обязателен: *A Sonia le he dejado una nota.* — Соне я оставил записку. Прямое дополнение после глагола обычно не повторяют: *He dejado la nota en la mesa.* — Я оставил записку на столе. Перед глаголом — повторяют: *La nota la he dejado en la mesa.* — Записку я оставил на столе.
 - **Le не меняется по роду:** *Le digo la verdad a María* — «Я говорю Марии правду». *La digo* вместо *le digo* здесь — ошибка (*laísmo*).
 - **Le veo о мужчине:** в Испании встречается и нормативно допускается *le* как прямое дополнение для одного мужчины (*leísmo*). Для базовой схемы используйте *Lo veo* о мужчине и *La veo* о женщине.
 - **Lo = «это» / содержание целиком:** *No lo sé* — «Я этого не знаю»; *Lo entiendo* — «Я это понимаю». Здесь *lo* не обязано заменять существительное мужского рода.
@@ -2546,7 +2550,9 @@
 
 *Para mí, de ti, sin él, entre nosotros, con ella, con usted* — для меня, от тебя, без него, между нами, с ней, с вами. С *con*: *conmigo, contigo, consigo* (с собой, о 3-м лице). *Mí* с ударением — «мной / меня» после предлога, *mi* без ударения — «мой»; *ti* всегда без ударения. Но *entre tú y yo* («между нами, между тобой и мной») — особая модель, не *entre ti y mí*. *Según tú* — по-твоему.
 
-*Hazlo tú mismo* — сделай сам; *lo hizo por sí mismo* — сделал самостоятельно (3-е лицо). Не путайте *sí mismo* с *si* «если».
+*Hazlo tú mismo* — сделай сам; *lo hizo por sí mismo* — сделал самостоятельно (3-е лицо).
+
+***Sí* — «себя» для 3-го лица** (*él, ella, usted* и множественное число), только после предлога. Часто добавляют *mismo*, которое согласуется с человеком: *Solo piensa en sí mismo.* — Он думает только о себе. *Tienen mucha confianza en sí mismas.* — Они очень уверены в себе (о женщинах). С *con* — *consigo*: *Siempre lleva el portátil consigo.* — Он всегда носит ноутбук с собой. В других лицах обычные формы: *Pienso en mí mismo.* — Я думаю о себе. Не путайте *sí* с *si* «если».
 
 Источники: [UOC: притяжательные формы](https://www.uoc.edu/es/servicios/lengua-estilo/criterios/gramatica/determinantes), [RAE: mí](https://www.rae.es/dpd/m%C3%AD), [RAE: demostrativo](https://www.rae.es/gtg/pronombre-demostrativo).
 
@@ -2677,6 +2683,8 @@
 
 *Qué* стоит перед прилагательным, наречием или существительным; *cuánto* — перед глаголом или существительным со значением «сколько». *¡Cuánto bonito!* не говорят: нужно *¡Qué bonito!*.
 
+***¡Cuán* + прилагательное!** встречается только в стихах и высоком стиле: *¡Cuán larga es la espera!* — Сколь долго ожидание! В обычной речи — *¡Qué larga es la espera!*
+
 ### ¡Vaya + существительное! и ¡menudo…! {level=B2}
 
 *Vaya* — застывшая форма глагола *ir*. В восклицании перед существительным она работает как *qué*: усиливает оценку, а хвалим мы или ругаем, понятно по ситуации. *Vaya* не меняется, а *menudo* [разг.] согласуется с существительным.
@@ -2726,6 +2734,12 @@
 ### Самый: среди какой группы? {level=A2}
 
 *Es la más rápida del equipo* — самая быстрая в команде; *es el mejor de los tres* — лучший из троих. *Es mi mejor amiga* — моя лучшая подруга, без дополнительного *la*. *Muy caro / carísimo* — очень дорогой / дорогущий, без обязательного сравнения с остальными. Модели *muy / mucho, tan / tanto, mejor / el mejor* подробнее — раздел 27.
+
+- **После «самый» — *de*, не *en*:** *el bar más antiguo de la ciudad* — самый старый бар в городе. Прилагательное с *más* стоит после существительного, а *mejor* и *peor* — перед ним: *el peor día de mi vida* — худший день в моей жизни.
+- **Один из самых:** *Es uno de los barrios más tranquilos de Sevilla.* — Это один из самых спокойных районов Севильи. *Fue una de las mejores cenas del año.* — Это был один из лучших ужинов за год.
+- **Больше / меньше всех, с глаголом:** *Lucía es la que más trabaja.* — Лусия работает больше всех. *El lunes es el día que menos me gusta.* — Понедельник я люблю меньше всех остальных дней. Артикль стоит перед *que*, а *más / menos* — перед глаголом.
+- ***Mayor / menor* о возрасте:** *Soy la menor de cuatro hermanos.* — Я младшая из четверых детей в семье. О размере обычно *el más grande / el más pequeño*: *la habitación más grande de la casa* — самая большая комната в доме.
+- **Книжные «крайние» формы:** *óptimo* — оптимальный, наилучший; *pésimo* — ужасный; *máximo / mínimo* — максимальный / минимальный. *El servicio fue pésimo.* — Обслуживание было ужасным. *La velocidad máxima es de treinta.* — Максимальная скорость — тридцать. *Más* к ним не добавляют.
 
 ### Чем больше, тем лучше: cuanto más…, más… {#чем-больше level=B1}
 
@@ -3856,6 +3870,7 @@
 - **-azo** — сильный удар или впечатление: *puñetazo* (удар кулаком), *portazo* (хлопок дверью), *un golpazo*; [разг.] *un exitazo* — большой успех. О человеке — с теплотой: *Tu tío es un buenazo.* [разг.] — Твой дядя — добряк.
 - **-ote / -ota** — крупный, иногда грубоватый: *grandote, amigote*.
 - **-ísimo / -ísima** — очень (элатив): *guapísimo, riquísimo, facilísimo*. Изменения основы: *rico → riquísimo, largo → larguísimo, feliz → felicísimo, fácil → facilísimo*; на *-ble* получается *-bilísimo* (*amable → amabilísimo*); книжная форма без дифтонга *novísimo* (рядом с разговорным *nuevísimo*). *Muy buenísimo* не говорят: *buenísimo* уже значит «очень хороший».
+- **Особые формы на *-ísimo* и *-érrimo*:** *antiguo → antiquísimo* — древнейший; *fuerte → fuertísimo / fortísimo* — очень сильный; *bueno → buenísimo / bonísimo* — отличный; *pobre → pobrísimo / paupérrimo* — беднейший; *célebre → celebérrimo* — знаменитейший. Во всех парах вторая форма книжная.
 
 ### Образование существительных и прилагательных {level=B2}
 
