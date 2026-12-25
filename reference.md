@@ -232,6 +232,18 @@
 
 **Производные идут по базовому глаголу:** *obtener → obtuve, mantener → mantuve, proponer → propuse, suponer → supuse, deshacer → deshice, convenir → convino*. *Sara obtuvo la beca.* — Сара получила стипендию. *Propusimos otra fecha.* — Мы предложили другую дату.
 
+#### Написание yo: llegué, busqué, empecé
+
+У глаголов на *-gar, -car, -zar* звук не меняется, но перед *e* его приходится записывать иначе. В Indefinido это касается только формы *yo*: *llegué*, но *llegaste, llegó*.
+
+| Глаголы | Замена | Indefinido (yo) | Presente de Subjuntivo и приказ для usted |
+|---|---|---|---|
+| **-gar** | g → gu | *llegar → llegué, pagar → pagué, jugar → jugué* | *llegue, pague, juegue* |
+| **-car** | c → qu | *buscar → busqué, sacar → saqué, tocar → toqué* | *busque, saque, toque* |
+| **-zar** | z → c | *empezar → empecé, cruzar → crucé, almorzar → almorcé* | *empiece, cruce, almuerce* |
+
+*Pagué la cena y busqué un taxi.* — Я заплатил за ужин и стал искать такси. *Apague el móvil, por favor.* — Выключите, пожалуйста, телефон. В Subjuntivo замена есть во всех лицах: *lleguemos, busquéis, empiecen*.
+
 #### Чередование только в él и ellos: pidió, durmió
 
 Глаголы на *-ir*, у которых гласная корня чередуется в Presente, в Indefinido меняют её лишь в двух формах: *él / ella / usted* и *ellos / ellas / ustedes*. Там *e → i*, *o → u*; окончания обычные. *Decir* и *venir* сюда не входят: у них особые основы из таблицы выше.
@@ -464,6 +476,25 @@
 | Tener | ¡Ten! | Venir | ¡Ven! |
 
 **Usted, nosotros, ustedes строятся от формы yo,** как Presente de Subjuntivo, поэтому её особенности сохраняются: *hago → haga, hagamos, hagan; pongo → ponga; vengo → venga; conduzco → conduzca; traduzco → traduzca*. Отдельно запомните *ir → vaya* и *ser → sea*. Такие формы часто встречаются в инструкциях: *Introduzca su contraseña.* — Введите пароль. *Conduzcan con cuidado.* — Ведите машину осторожно (обращение к нескольким людям).
+
+**Производные обычно следуют базовому глаголу:** *deshacer → deshaz, componer → compón, mantener → mantén*. Но у *bendecir* и *maldecir* форма tú обычная: *bendice, maldice*; у *satisfacer* возможны *satisfaz* и *satisface*.
+
+#### Приказ с возвратным глаголом: lávate, sentaos, vámonos {#императив-возвратный}
+
+В утвердительном приказе местоимение пишется слитно после глагола, и часто появляется знак ударения.
+
+| Лицо | lavarse | sentarse | irse |
+|---|---|---|---|
+| tú | ¡lávate! | ¡siéntate! | ¡vete! |
+| usted | ¡lávese! | ¡siéntese! | ¡váyase! |
+| nosotros | ¡lavémonos! | ¡sentémonos! | ¡vámonos! |
+| vosotros | ¡lavaos! | ¡sentaos! | ¡idos! / ¡iros! |
+| ustedes | ¡lávense! | ¡siéntense! | ¡váyanse! |
+
+- **Nosotros теряет *-s*:** *sentemos + nos → sentémonos*. *Quedémonos un rato más.* — Давай останемся ещё ненадолго.
+- **Vosotros теряет *-d*:** *lavad + os → lavaos; poned + os → poneos*. У глаголов на *-ir* нужен знак ударения: *vestíos* — одевайтесь.
+- **Irse — исключение:** *d* в *idos* сохраняется. В разговоре в Испании почти всегда говорят *iros*, и RAE эту форму допускает. Для «пойдём отсюда» обычна форма *vámonos*, а *vayámonos* звучит книжно. Без местоимения «пойдём» — *vamos*: *Vamos a casa.* — Пойдём домой.
+- **В отрицании** местоимение отдельно и перед глаголом: *No te vayas.* — Не уходи. *No os sentéis ahí.* — Не садитесь там.
 
 ### 15. Imperativo Negativo (Отрицательный императив) {level=B1}
 
@@ -3536,6 +3567,7 @@
 - **Aunque + Imperfecto / Pluscuamperfecto de Subjuntivo:** «даже если бы», нереальное или маловероятное условие. В главной части обычно Condicional: *Aunque tuviera dinero, no compraría ese coche.* — Даже если бы у меня были деньги, я бы не купил эту машину. О прошлом: *Aunque me hubieras llamado, no habría podido ir.* — Даже если бы ты мне позвонил, я бы не смог прийти. В рассказе о прошлом *aunque* + Imperfecto de Subjuntivo может быть и просто уступкой: *Aunque estuviera cansada, siempre nos ayudaba.* — Даже когда она была уставшей, она всегда нам помогала.
 - **A pesar de que / pese a que:** выбор наклонения похож на *aunque*. Без *que* ставится существительное или инфинитив: *a pesar de la lluvia / a pesar de estar cansado* — несмотря на дождь / несмотря на усталость.
 - **Временные cuando, en cuanto, tan pronto como, hasta que:** привычка или совершившееся событие → Indicativo (*Cuando llego, descanso* — Когда прихожу, отдыхаю); ожидаемое событие → Subjuntivo (*Cuando llegue, descansaré* — Когда приду, отдохну). В таком придаточном не ставьте обычное Futuro вместо Subjuntivo.
+- **Mientras + Indicativo** — «пока, в то время как»: *Mientras tú conduces, yo miro el mapa.* — Пока ты ведёшь машину, я смотрю карту. **Mientras + Subjuntivo** — «пока; до тех пор, пока», срок или условие в будущем: *Mientras haga sol, comeremos fuera.* — Пока солнечно, будем есть на улице. *Mientras no me pidas perdón, no hablaré contigo.* — Пока ты не извинишься, я не буду с тобой разговаривать.
 - **Antes de que + Subjuntivo**, в том числе о прошлом: *Salió antes de que llegáramos.* — Он ушёл до того, как мы пришли. **Después de que** о будущем → Subjuntivo; о прошлом возможны Indicativo и, особенно в письменной речи, Subjuntivo: *Después de que llegó / llegara, cenamos.* — После того как он пришёл, мы поужинали.
 - **Si** в реальном условии → Presente de Indicativo, даже о будущем: *Si viene mañana, hablamos.* — Если он придёт завтра, поговорим. Гипотеза: *Si viniera, hablaríamos* — Если бы он пришёл, мы бы поговорили.
 - **Siempre que** = «при условии что» → Subjuntivo; «всякий раз, когда» о привычке → Indicativo: *Siempre que viene, trae flores.* — Всякий раз, когда он приходит, он приносит цветы.
@@ -4804,6 +4836,9 @@
 |---|---|---|---|---|
 | Presente | *hablás* | *comés* | *vivís* | *hablas, comes, vives* |
 | Imperativo | *¡hablá!* | *¡comé!* | *¡viví!* | *¡habla!, ¡come!, ¡vive!* |
+| Отрицательный императив | *no hablés* | *no comás* | *no vivás* | *no hables, no comas, no vivas* |
+
+**Как образовать:** утвердительный приказ — форма *vosotros* без *-d*, ударение на последнем слоге: *venid → vení, entrad → entrá*. Нерегулярных форм tú (*ven, pon, haz*) здесь нет: *vení, poné, hacé*. У *ir* вместо этого *andá*. В отрицательном приказе рядом с *no vengás* широко употребляется и форма *tú*: *no vengas*.
 
 Примеры: *Vos tenés razón.* — Ты прав. *¿Querés un café?* — Хочешь кофе? *Vení acá.* — Иди сюда. *Decime la verdad.* — Скажи мне правду. *Sos mi amigo.* — Ты мой друг. Формы *ser*: *vos sos*; *estar*: *estás*, *ir*: *vas* (как у *tú*). В Indefinido обычно используют формы *tú* (*hablaste, comiste*). После предлога: *con vos, para vos, a vos* вместо *contigo, para ti, a ti*; местоимение-дополнение остаётся *te*: *Te lo digo a vos* — «я говорю это тебе»; притяжательные — *tu, tuyo*. В Чили встречается разговорное *tú tenís / tú querís* («у тебя есть / ты хочешь»).
 
