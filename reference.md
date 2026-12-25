@@ -223,10 +223,14 @@
 | Hacer | *hic-* | В él/ella/usted пишется *hizo* |
 | Querer | *quis-* | |
 | Venir | *vin-* | |
+| Andar | *anduv-* | Не *andé* |
+| Caber | *cup-* | |
 | Decir | *dij-* | Для ellos: *-eron* вместо *-ieron*, то есть *dijeron* |
 | Ser / Ir | *fui, fuiste, fue, fuimos, fuisteis, fueron* | Формы совпадают |
 
 **Другие основы с j:** *traer → traje, trajeron; conducir → conduje, condujeron*. После *j* в форме *ellos* пишется *-eron*, без *i*. Эта основа сохраняется в Imperfecto de Subjuntivo: *dijera, trajera, condujera*.
+
+**Производные идут по базовому глаголу:** *obtener → obtuve, mantener → mantuve, proponer → propuse, suponer → supuse, deshacer → deshice, convenir → convino*. *Sara obtuvo la beca.* — Сара получила стипендию. *Propusimos otra fecha.* — Мы предложили другую дату.
 
 #### Чередование только в él и ellos: pidió, durmió
 
@@ -415,6 +419,7 @@
 | Глагол | Формы | Примечание |
 |---|---|---|
 | tener | tuviera / tuvieras | |
+| estar, andar | estuviera, anduviera | Так же, как *tener*: *-uv-* |
 | poner | pusiera | |
 | decir | dijera; dijeran | Без *i* в окончаниях множественного числа |
 | pedir | pidiera / pidieras | *e → i* во всех лицах; так же *sentir → sintiera, seguir → siguiera* |
@@ -984,7 +989,7 @@
 - **Человек в роли «кому» — всегда *me, te, le…*.** Форма *a Marta* добавляется, но не заменяет местоимение: *A Marta le gusta el jazz.* — Марте нравится джаз. Без *le* фраза неверна: ❌ *A Marta gusta el jazz*.
 - **Форма *a mí, a ti…* нужна для контраста или уточнения:** *A mí me gusta el té, pero a él le gusta el café.* — Мне нравится чай, а ему кофе. *¿Y a ti?* — А тебе? *A usted le gusta, ¿verdad?* — Вам нравится, правда? Без контраста *a mí* лишнее: *Me gusta el té.* — Мне нравится чай.
 - **Отрицание и другие слова — перед всей группой:** *No me gusta el frío. Nunca le gusta nada.* — Мне не нравится холод. Ему никогда ничего не нравится.
-- **Времена те же, что у других глаголов:** *Me gustó la película* — фильм мне понравился (разово); *me ha gustado mucho* — мне очень понравилось (недавно); *me gustaba* — нравилось раньше; *me gustaría* — мне бы хотелось. *Me gustaría que vinieras* — Subjuntivo ([раздел 13](#выбор-наклонения)).
+- **Времена те же, что у других глаголов:** *Me gustó la película* — фильм мне понравился (разово); *me ha gustado mucho* — мне очень понравилось (недавно), о нескольких предметах *me han gustado las fotos* — мне понравились фотографии; *me gustaba* — нравилось раньше; *me gustaría* — мне бы хотелось. *Me gustaría que vinieras* — Subjuntivo ([раздел 13](#выбор-наклонения)).
 
 ### Роли можно поменять — и смысл тоже {level=B1}
 
@@ -1338,7 +1343,7 @@
 | **Эмоция и оценка** | *me alegra que, me molesta que, es una pena que, es normal que* | *Me molesta que lleguen tarde.* — Меня раздражает, что они опаздывают. |
 | **Цель** | *para que, a fin de que* | *Lo repito para que lo entiendas.* — Повторяю, чтобы ты понял. |
 | **Сомнение и возможность** | *dudar que, es posible que, puede que; quizá, tal vez* (часто) | *Puede que venga Pablo.* — Может быть, придёт Пабло. |
-| **Отрицание мнения** | *no creo que, no pienso que, no es verdad que* | *No creo que llueva.* — Не думаю, что пойдёт дождь. |
+| **Отрицание мнения** | *no creo que, no pienso que, no estoy seguro de que, no es verdad que* | *No creo que llueva.* — Не думаю, что пойдёт дождь. |
 | **Неизвестный или несуществующий человек / предмет** | *busco… que, ¿hay alguien que…?, no hay nadie que* | *Busco un piso que tenga terraza.* — Ищу квартиру с террасой (какую-нибудь, пока не знаю какую). |
 | **Ещё не наступившее событие после слов времени** | *cuando, en cuanto, hasta que; antes de que* (всегда) | *Cuando llegues, avísame.* — Когда приедешь, дай знать. |
 
@@ -2640,11 +2645,13 @@
 | **cuanto antes…, antes / mejor** | чем раньше…, тем раньше / лучше | *Cuanto antes salgamos, antes llegaremos.* — Чем раньше выйдем, тем раньше приедем. |
 | **cada vez más / menos** | всё больше / всё меньше | *Cada vez hace más frío.* — Становится всё холоднее. *Cada vez entiendo mejor las películas.* — Я всё лучше понимаю фильмы. |
 | **más / menos de lo que + глагол** | больше / меньше, чем… | *Es más difícil de lo que pensaba.* — Это труднее, чем я думал. *Gasté menos de lo que esperaba.* — Я потратил меньше, чем ожидал. |
+| **más / menos… de lo + причастие или прилагательное** | больше / меньше ожидаемого, обычного | *Llegamos más tarde de lo previsto.* — Мы приехали позже, чем планировали. *Hoy hay menos tráfico de lo normal.* — Сегодня машин меньше обычного. |
 | **más del que / de la que / de los que / de las que + глагол** | то же, но речь о существительном | *Compré más pan del que necesitábamos.* — Я купил больше хлеба, чем нам было нужно. *Vino más gente de la que cabía.* — Пришло больше людей, чем помещалось. |
 
 - **Cuanto согласуется с существительным:** *cuanta más agua, mejor* — чем больше воды, тем лучше; *cuantos más ejemplos, mejor* — чем больше примеров, тем лучше. Перед прилагательным, наречием и глаголом форма не меняется: *cuanto más barato, mejor* — чем дешевле, тем лучше.
 - **Наклонение:** об обычном — Indicativo (*Cuanto más duermo, más sueño tengo.* — Чем больше сплю, тем больше хочу спать), о будущем — Subjuntivo (*Cuanto más duermas, mejor te sentirás.* — Чем больше поспишь, тем лучше будешь себя чувствовать).
 - **Перед глаголом — *de lo que*, а не *que*:** *más caro de lo que creía* — дороже, чем я думал. Перед существительным или местоимением остаётся *que*: *más caro que el otro* — дороже другого.
+- **Предлог глагола повторяется перед обеими частями:** *Habla más de su perro que de sus hijos.* — Он говорит о своей собаке больше, чем о детях. *Me preocupo menos por el dinero que por la salud.* — Я беспокоюсь о деньгах меньше, чем о здоровье. *Contamos tanto con Marta como con Iván.* — Мы рассчитываем и на Марту, и на Ивана.
 - В разговоре вместо *cuanto más* слышно *mientras más* (особенно в Латинской Америке) и *contra más* (Испания; норма считает это ошибкой).
 
 ### До или после существительного {level=B1}
@@ -2759,7 +2766,8 @@
 - **Отрицательных слов может быть несколько:** *No cuenta nunca nada a nadie.* — Он (она) никогда никому ничего не рассказывает. Каждое слово усиливает отрицание, а не отменяет его.
 - **Личное *a* сохраняется:** *No veo a nadie* — никого не вижу (человек — прямое дополнение); *no veo nada* — ничего не вижу (предмет, без *a*).
 - ***Nada* в роли «совсем не»:** *No me gusta nada.* — Мне совсем не нравится. *No es nada fácil.* — Это совсем не просто.
-- ***Ni siquiera* — «даже не»:** *Ni siquiera me saludó.* — Он даже не поздоровался со мной.
+- ***Ni siquiera* — «даже не»:** *Ni siquiera me saludó.* — Он даже не поздоровался со мной. После глагола нужно *no*: *No me saludó ni siquiera.* — Он со мной даже не поздоровался. *No quiere ni siquiera hablar del tema.* — Он даже говорить об этом не хочет.
+- **Ningún, ni un, ni siquiera un — от нейтрального к сильному:** *No queda ningún billete.* — Билетов не осталось. *No queda ni un billete.* — Не осталось ни одного билета. *No tengo ni siquiera una moneda.* — У меня нет даже монетки. В разговоре *siquiera* часто опускают: *No tengo ni idea.* — Понятия не имею.
 - ***No* отдельно — это «нет» в ответе:** *¿Vienes? — No, hoy no.* — Придёшь? — Нет, сегодня нет.
 - **В нейтральном вопросе и в условии берут *algo / alguien / alguna vez*:** *¿Has visto a alguien?* — Ты кого-нибудь видел? *Si necesitas algo, dime.* — Если что-то понадобится, скажи.
 - **Местоимения стоят после *no* и перед глаголом:** *No me lo digas.* — Не говори мне этого. Подробнее — в [разделе 21](#lo-la-le-какое-местоимение-выбрать).
@@ -5541,6 +5549,17 @@
 - На *¿Te importa si…?* и *¿Te molesta…?* согласие начинается с **no**: *No, adelante.* — Нет, пожалуйста. Ответ *Sí, me importa* — это отказ.
 - После *dejar, permitir, prohibir* возможны две модели: *No me dejan salir = No dejan que salga.* — Меня не отпускают. *Te prohíbo que hables así.* — Я запрещаю тебе так говорить.
 - «Нельзя» по смыслу: запрещено — *no se puede, está prohibido*; не следует — *no hay que, no debes*; невозможно — *es imposible*.
+
+**На табличках и в правилах.** Глагол и причастие согласуются с существительным; с инфинитивом всегда единственное число.
+
+| Модель | С инфинитивом | С существительным |
+|---|---|---|
+| **se prohíbe / se prohíben** | *Se prohíbe pisar el césped.* — Ходить по газону запрещено. | *Se prohíben las visitas después de las diez.* — Посещения после десяти запрещены. |
+| **no se permite / no se permiten** | *No se permite comer en la sala.* — В зале есть не разрешается. | *No se permiten bicicletas.* — С велосипедами нельзя. |
+| **no se admite / no se admiten** | — | *No se admiten perros.* — С собаками нельзя. *No se admiten devoluciones.* — Возврат не принимается. |
+| **está prohibido / -a / -os / -as** | *Está prohibido bañarse.* — Купаться запрещено. | *Está prohibida la entrada.* — Вход запрещён. *Están prohibidos los drones.* — Дроны запрещены. |
+| **no está permitido / -a / -os / -as** | *No está permitido acampar.* — Разбивать лагерь не разрешается. | *No están permitidas las fotos con flash.* — Снимать со вспышкой нельзя. |
+| **es obligatorio / -a** — обязательно | *Es obligatorio llevar casco.* — Каска обязательна. | *La reserva es obligatoria.* — Бронирование обязательно. |
 
 ### Посоветовать {#посоветовать level=B1}
 
