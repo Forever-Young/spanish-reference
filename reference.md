@@ -160,9 +160,10 @@
 
 | Чередование | Глаголы и формы | Примечание |
 |---|---|---|
-| e → ie | cerrar → *cierra*<br>entender → *entiende*<br>querer → *quiere*<br>tener → *tiene*<br>venir → *viene* | У *tener* и *venir* дополнительно yo: *tengo, vengo* |
-| o → ue | poder → *puede*<br>dormir → *duerme*<br>encontrar → *encuentra* | |
-| e → i | pedir → *pide*<br>servir → *sirve*<br>decir → *dice* | Только в *-ir*. У *decir* дополнительно yo: *digo* |
+| e → ie | cerrar → *cierra* — закрывать<br>pensar → *piensa* — думать<br>empezar → *empieza* — начинать<br>entender → *entiende* — понимать<br>perder → *pierde* — терять<br>querer → *quiere* — хотеть<br>preferir → *prefiere* — предпочитать<br>tener → *tiene* — иметь<br>venir → *viene* — приходить | У *tener* и *venir* дополнительно yo: *tengo, vengo* |
+| o → ue | poder → *puede* — мочь<br>volver → *vuelve* — возвращаться<br>contar → *cuenta* — считать, рассказывать<br>encontrar → *encuentra* — находить<br>mover → *mueve* — двигать<br>dormir → *duerme* — спать<br>oler → *huele* — пахнуть, нюхать | У *oler* в начале слова пишется *h*: *huelo, hueles, huele, huelen*, но *olemos, oléis* |
+| u → ue | jugar → *juega* — играть | Только этот глагол: *juego, juegas*, но *jugamos, jugáis* |
+| e → i | pedir → *pide* — просить<br>servir → *sirve* — подавать, служить<br>repetir → *repite* — повторять<br>decir → *dice* — говорить | Только в *-ir*. У *decir* дополнительно yo: *digo* |
 
 **Особый случай — oír:** *oigo, oyes, oye, oímos, oís, oyen*. Это не корневое чередование: между гласными *i* превращается в *y*, а в yo добавляется *g*.
 
@@ -230,7 +231,7 @@
 
 **Другие основы с j:** *traer → traje, trajeron; conducir → conduje, condujeron*. После *j* в форме *ellos* пишется *-eron*, без *i*. Эта основа сохраняется в Imperfecto de Subjuntivo: *dijera, trajera, condujera*.
 
-**Производные идут по базовому глаголу:** *obtener → obtuve, mantener → mantuve, proponer → propuse, suponer → supuse, deshacer → deshice, convenir → convino, maldecir → maldijo*. *Sara obtuvo la beca.* — Сара получила стипендию. *Propusimos otra fecha.* — Мы предложили другую дату.
+**Производные идут по базовому глаголу:** *obtener → obtuve* (получать), *mantener → mantuve* (поддерживать), *proponer → propuse* (предлагать), *suponer → supuse* (предполагать), *deshacer → deshice* (разбирать, отменять), *convenir → convino* (подходить), *maldecir → maldijo* (проклинать). *Sara obtuvo la beca.* — Сара получила стипендию. *Propusimos otra fecha.* — Мы предложили другую дату.
 
 #### Написание yo: llegué, busqué, empecé
 
@@ -238,9 +239,9 @@
 
 | Глаголы | Замена | Indefinido (yo) | Presente de Subjuntivo и приказ для usted |
 |---|---|---|---|
-| **-gar** | g → gu | *llegar → llegué, pagar → pagué, jugar → jugué* | *llegue, pague, juegue* |
-| **-car** | c → qu | *buscar → busqué, sacar → saqué, tocar → toqué* | *busque, saque, toque* |
-| **-zar** | z → c | *empezar → empecé, cruzar → crucé, almorzar → almorcé* | *empiece, cruce, almuerce* |
+| **-gar** | g → gu | *llegar → llegué* — приходить<br>*pagar → pagué* — платить<br>*jugar → jugué* — играть | *llegue, pague, juegue* |
+| **-car** | c → qu | *buscar → busqué* — искать<br>*sacar → saqué* — доставать<br>*tocar → toqué* — трогать | *busque, saque, toque* |
+| **-zar** | z → c | *empezar → empecé* — начинать<br>*cruzar → crucé* — переходить<br>*almorzar → almorcé* — обедать | *empiece, cruce, almuerce* |
 
 *Pagué la cena y busqué un taxi.* — Я заплатил за ужин и стал искать такси. *Apague el móvil, por favor.* — Выключите, пожалуйста, телефон. В Subjuntivo замена есть во всех лицах: *lleguemos, busquéis, empiecen*.
 
@@ -257,7 +258,7 @@
 | vosotros / -as | pedisteis | sentisteis | dormisteis |
 | ellos / ellas / ustedes | **pidieron** | **sintieron** | **durmieron** |
 
-- **Так же:** *servir → sirvió, seguir → siguió, repetir → repitió, elegir → eligió, vestirse → se vistió, preferir → prefirió, mentir → mintió, divertirse → se divirtió; morir → murió*.
+- **Так же:** *servir → sirvió* (подавать), *seguir → siguió* (следовать, продолжать), *repetir → repitió* (повторять), *elegir → eligió* (выбирать), *vestirse → se vistió* (одеваться), *preferir → prefirió* (предпочитать), *mentir → mintió* (лгать), *divertirse → se divirtió* (веселиться); *morir → murió* (умирать).
 - **Примеры:** *Yo pedí sopa y ellos pidieron pescado.* — Я заказал суп, а они заказали рыбу. *Lucía durmió diez horas.* — Лусия проспала десять часов. *Nos divertimos mucho, pero Pablo no se divirtió.* — Мы отлично повеселились, а Пабло было невесело.
 - **Глаголы на *-ar* и *-er* корень не меняют:** *pensar → pensó, volver → volvió, entender → entendieron*, хотя в Presente *piensa, vuelve, entienden*.
 - **Reír:** *reí, reíste, rio, reímos, reísteis, rieron*. Форма *rio* — один слог, знак ударения не нужен; так же *sonreír → sonrió*, но здесь два слога и знак есть.
@@ -404,7 +405,8 @@
      |---|---|---|
      | sentir | e → i | sintamos, sintáis |
      | dormir | o → u | durmamos, durmáis |
-  3. Главные исключения: Dar (*dé, des, dé, demos, deis, den*), Estar (*esté, estés, esté, estemos, estéis, estén*), Haber (*haya, hayas…*), Saber (*sepa, sepas…*), Ser (*sea, seas…*), Ir (*vaya, vayas…*).
+  3. У глаголов на *-zar, -car, -gar* чередование складывается с заменой буквы: *almorzar → almuerce, almuerces*, но *almorcemos*; *empezar → empiece*, но *empecemos*; *jugar → juegue*, но *juguemos*. *Quiero que te esfuerces un poco más.* — Я хочу, чтобы ты постарался ещё немного. *Es hora de que empecemos.* — Нам пора начинать.
+  4. Главные исключения: Dar (*dé, des, dé, demos, deis, den*), Estar (*esté, estés, esté, estemos, estéis, estén*), Haber (*haya, hayas…*), Saber (*sepa, sepas…*), Ser (*sea, seas…*), Ir (*vaya, vayas…*).
 
 ### 11. Pretérito Perfecto de Subjuntivo (Прошедшее завершенное субхунтива) {level=B2}
 
@@ -478,7 +480,19 @@
 
 **Usted, nosotros, ustedes строятся от формы yo,** как Presente de Subjuntivo, поэтому её особенности сохраняются: *hago → haga, hagamos, hagan; pongo → ponga; vengo → venga; conduzco → conduzca; traduzco → traduzca*. Отдельно запомните *ir → vaya* и *ser → sea*. Такие формы часто встречаются в инструкциях: *Introduzca su contraseña.* — Введите пароль. *Conduzcan con cuidado.* — Ведите машину осторожно (обращение к нескольким людям).
 
-**Производные обычно следуют базовому глаголу:** *deshacer → deshaz, componer → compón, mantener → mantén*. Но у *bendecir* и *maldecir* форма tú обычная: *bendice, maldice*; у *satisfacer* возможны *satisfaz* и *satisface*.
+**Чередование в корне** такое же, как в Presente: оно есть у *tú, usted, ustedes*, а у *vosotros* его нет.
+
+| Лицо | empezar | volver | dormir |
+|---|---|---|---|
+| tú | ¡empieza! | ¡vuelve! | ¡duerme! |
+| usted | ¡empiece! | ¡vuelva! | ¡duerma! |
+| nosotros | ¡empecemos! | ¡volvamos! | ¡durmamos! |
+| vosotros | ¡empezad! | ¡volved! | ¡dormid! |
+| ustedes | ¡empiecen! | ¡vuelvan! | ¡duerman! |
+
+*Empieza sin mí.* — Начинай без меня. *Cuente hasta diez, por favor.* — Посчитайте, пожалуйста, до десяти. У глаголов на *-ir* форма *nosotros* тоже меняет гласную: *durmamos, pidamos*.
+
+**Производные обычно следуют базовому глаголу:** *deshacer → deshaz* (разбери), *componer → compón* (сочини), *mantener → mantén* (поддерживай). Но у *bendecir* (благословлять) и *maldecir* (проклинать) форма tú обычная: *bendice, maldice*; у *satisfacer* (удовлетворять) возможны *satisfaz* и *satisface*.
 
 #### Приказ с возвратным глаголом: lávate, sentaos, vámonos {#императив-возвратный}
 
@@ -621,7 +635,7 @@
 | resolver | resuelto | romper | roto |
 | ver | visto | volver | vuelto |
 
-**Производные берут ту же форму:** *descubrir → descubierto, cubrir → cubierto, describir → descrito, deshacer → deshecho, satisfacer → satisfecho, componer → compuesto, suponer → supuesto, proponer → propuesto, devolver → devuelto, revolver → revuelto, disolver → disuelto, absolver → absuelto, prever → previsto, predecir → predicho, contradecir → contradicho*. Исключение — *bendecir* и *maldecir*: *bendecido, maldecido* (*bendito, maldito* — прилагательные).
+**Производные берут ту же форму:** *descubrir → descubierto* (открывать, обнаруживать), *cubrir → cubierto* (накрывать), *describir → descrito* (описывать), *deshacer → deshecho* (разбирать), *satisfacer → satisfecho* (удовлетворять), *componer → compuesto* (составлять, сочинять), *suponer → supuesto* (предполагать), *proponer → propuesto* (предлагать), *devolver → devuelto* (возвращать), *revolver → revuelto* (перемешивать), *disolver → disuelto* (растворять), *absolver → absuelto* (оправдывать), *prever → previsto* (предвидеть), *predecir → predicho* (предсказывать), *contradecir → contradicho* (противоречить). Исключение — *bendecir* и *maldecir*: *bendecido, maldecido* (прилагательные — *bendito*, благословенный, и *maldito*, проклятый).
 
 **Две формы:** у некоторых глаголов есть и правильное, и неправильное причастие. *Freír → freído / frito* (*he freído un huevo*, *huevo frito*); *imprimir → imprimido / impreso* (*he imprimido el texto*, *un texto impreso*). В сложных временах верны обе формы (*he freído / he frito*), а как прилагательное употребляется короткая.
 
@@ -1066,6 +1080,9 @@
 | **Волнует, радует, удивляет** | **preocupar** | *Me preocupa su silencio.* — Меня беспокоит его молчание. |
 | | **sorprender** | *Me sorprende que no haya llamado.* — Меня удивляет, что он не позвонил. |
 | | **alegrar** | *Me alegra verte.* — Рад тебя видеть. |
+| | **divertir** (*e → ie*) | *A los niños les divierten los payasos.* — Детей веселят клоуны. |
+| | **impresionar** | *Nos impresionó la catedral.* — Собор произвёл на нас сильное впечатление. |
+| | **asustar** | *A mi perro le asustan los petardos.* — Мою собаку пугают петарды. |
 | | **importar** | *No me importa esperar.* — Я не против подождать. *¿Te importa si abro?* — Ты не против, если я открою? |
 | **Мнение, впечатление** | **parecer** | *Me parece buena idea.* — По-моему, хорошая идея. *Me parece que tienes razón.* — Мне кажется, ты прав. |
 | **Тело и самочувствие** | **doler** (*o → ue*) | *Me duele la cabeza; me duelen los pies.* — У меня болит голова; болят ноги. |
@@ -1538,6 +1555,10 @@
 
 ### Hay, había, hubo, habrá: «есть, было, будет» {#безличное-haber level=A2}
 
+::: {.drill}
+**Потренироваться:** *hay*, *había* или *hubo* и состояния с *tener* — [drills.f-y.name/es/habia-hubo](https://drills.f-y.name/es/habia-hubo).
+:::
+
 *Hay* — форма безличного *haber*. В других временах она меняется, но остаётся в единственном числе, даже если предметов много.
 
 | Время | Форма | Пример |
@@ -1802,6 +1823,16 @@
 
 1. **Пассивная рефлексивная (*pasiva refleja*)** — самая частая в речи: *Se venden pisos.* — Продаются квартиры. *Se habla español.* — Говорят по-испански. Глагол согласуется с вещью: *Se vende un piso / Se venden dos pisos* — продаётся квартира / продаются две квартиры.
 2. **Ser + причастие** — книжный, новости, праздничный стиль; причастие согласуется с подлежащим: *La casa fue construida en 1980.* — Дом построен в 1980 году. *Los resultados serán publicados mañana.* — Результаты будут опубликованы завтра. Деятель вводится через *por*: *fue escrita por Cervantes* — написана Сервантесом.
+
+   Время показывает *ser*, и оно то же, что в активной фразе; причастие согласуется с подлежащим:
+
+   | Время | Актив | Пассив |
+   |---|---|---|
+   | Presente | *El jurado elige a la ganadora.* — Жюри выбирает победительницу. | *La ganadora es elegida por el jurado.* — Победительницу выбирает жюри. |
+   | Indefinido | *La policía detuvo a los ladrones.* — Полиция задержала воров. | *Los ladrones fueron detenidos por la policía.* — Воры были задержаны полицией. |
+   | Perfecto | *Han cancelado los vuelos.* — Рейсы отменили. | *Los vuelos han sido cancelados.* — Рейсы отменены. |
+   | Futuro | *Una actriz famosa presentará la gala.* — Церемонию проведёт известная актриса. | *La gala será presentada por una actriz famosa.* — Церемонию проведёт известная актриса. |
+
 3. **Estar + причастие** — не действие, а состояние: *La puerta está cerrada.* — Дверь закрыта. Ср. *La puerta fue cerrada por el guardia.* — Дверь закрыл охранник.
 
 **Сложные случаи согласования** — существительное с уточнениями, инфинитив, придаточное с *que*, сочетания с *poder / deber* — разобраны в [разделе 12](#значения-se).
@@ -2498,6 +2529,10 @@
 
 ## 22. Mi / mío, este / ese / aquel и формы после предлогов {#притяжательные-и-указательные}
 
+::: {.drill}
+**Потренироваться:** *mi* или *mío*, *este* или *ese*, *aquí* или *ahí*, *conmigo* и *sí mismo* — [drills.f-y.name/es/mio-este-ahi](https://drills.f-y.name/es/mio-este-ahi).
+:::
+
 ### Притяжательные: форма зависит от того, что принадлежит {level=A2}
 
 | Владелец | Перед существительным | Самостоятельно / после существительного |
@@ -2563,6 +2598,10 @@
 ::: {.grammar-extension}
 
 ## 23. «Который», «то, что», «чей»: относительные конструкции {#относительные-конструкции}
+
+::: {.drill}
+**Потренироваться:** *que, quien, lo que, cuyo* и предлог перед ними — [drills.f-y.name/es/relativos](https://drills.f-y.name/es/relativos).
+:::
 
 | Форма | Когда использовать |
 |---|---|
@@ -2767,6 +2806,10 @@
 
 ### До или после существительного {level=B1}
 
+::: {.drill}
+**Потренироваться:** место прилагательного и его согласование — [drills.f-y.name/es/adjetivos](https://drills.f-y.name/es/adjetivos).
+:::
+
 После существительного прилагательное часто выделяет вид / свойство: *una camisa blanca, una película española* — белая рубашка, испанский фильм. Перед ним может выражать оценку или менять значение. Это тенденция, а не свободная перестановка любого слова.
 
 | Перед существительным | После существительного |
@@ -2801,7 +2844,7 @@
 | **-z** | *un niño feliz, una niña feliz* — счастливый мальчик, счастливая девочка | *felices* (z → c) |
 | **-l** | *un día ideal, una casa ideal* — идеальный день, идеальный дом; *un examen fácil, una pregunta fácil* — лёгкий экзамен, лёгкий вопрос | *ideales, fáciles* |
 | **-ar** | *un bar popular, una canción popular* — популярный бар, популярная песня | *populares* |
-| **-or** в сравнениях и обозначениях места или порядка | *mejor / peor* — лучше / хуже; *mayor / menor* — старше, больше / младше, меньше; *superior / inferior* — верхний / нижний; *anterior / posterior* — предыдущий / последующий: *el piso anterior, la semana anterior* — предыдущая квартира, предыдущая неделя | *mejores, anteriores* |
+| **-or** в сравнениях и обозначениях места или порядка | *mejor / peor* — лучший / худший; *mayor / menor* — старше, больше / младше, меньше; *superior / inferior* — верхний / нижний; *anterior / posterior* — предыдущий / последующий: *el piso anterior, la semana anterior* — предыдущая квартира, предыдущая неделя | *mejores, anteriores* |
 
 - **Но большинство остальных прилагательных на *-or* получает *-a*:** *trabajador → trabajadora* — трудолюбивый, трудолюбивая; *encantador → encantadora* — очаровательный, очаровательная. Так же *-ón*: *dormilón → dormilona* — соня.
 - **Согласная на конце не гарантирует одну форму:** у национальностей женский род обычно есть, *español → española* — испанский, испанская (следующий подраздел).
@@ -2866,6 +2909,10 @@
 **Отрицание:** *Tampoco lo sé* или *No lo sé tampoco* («я тоже не знаю»). Если *tampoco* перед глаголом, дополнительное *no* не требуется. В ответе сохраняйте конструкцию: *Me interesa → A mí también* («Мне интересно» → «Мне тоже»), а не механическое *yo también*.
 
 ### Отрицание: no, nada, nadie, nunca и парные слова {level=A2}
+
+::: {.drill}
+**Потренироваться:** *nada, nadie, ningún, ni siquiera, ni… ni* и место *no* — [drills.f-y.name/es/negacion](https://drills.f-y.name/es/negacion).
+:::
 
 В испанском несколько отрицательных слов в одной фразе — норма, а не ошибка. Ниже — пары «есть → нет».
 
@@ -3260,6 +3307,10 @@
 ::: {.todavia-ya-section}
 
 ### Todavía / ya: «ещё» и «уже» {level=A2}
+
+::: {.drill}
+**Потренироваться:** *todavía*, *ya*, *todavía no* или *ya no* — [drills.f-y.name/es/todavia-ya](https://drills.f-y.name/es/todavia-ya).
+:::
 
 **Todavía** показывает, что прежнее положение сохраняется к рассматриваемому моменту. **Ya** часто отмечает переход к новому положению: что-то уже произошло, началось или стало иначе. Это не названия времён: оба слова употребляются в настоящем, прошлом и будущем.
 
@@ -3872,7 +3923,7 @@
 | -illo (Испания, часто лексикализовано) | *ventana → ventanilla; cigarro → cigarrillo; bolso → bolsillo* |
 | -ico (Колумбия, Коста-Рика, Арагон, Мурсия) | *momento → momentico; gato → gatico* |
 | -uelo (часто с оттенком пренебрежения) | *mozo → mozuelo; ladrón → ladronzuelo* |
-| -ín / -ina (разговорное, ласковое; особенно Астурия) | *pequeño → pequeñín; chiquito → chiquitín* |
+| -ín / -ina (разговорное, ласковое; особенно Астурия) | *pequeño → pequeñín; chiquito → chiquitín* — малюсенький, малыш |
 
 Смягчение просьбы: *¿Me das un momentito?* — Дашь мне минутку? *Un cafecito* — «чашечка кофе». В Латинской Америке уменьшительные встречаются заметно чаще и у наречий: *ahorita* (Мексика — «прямо сейчас» или «скоро»), *despacito* — «помедленнее».
 
@@ -3880,11 +3931,11 @@
 
 ### Увеличительные и оценочные: -ón, -azo, -ote, -ísimo {level=B2}
 
-- **-ón / -ona** — большой: *hombrón, sillón* (кресло), *simplón* (простоватый). У некоторых прилагательных смягчает: *Hoy está tristón.* — Он сегодня грустноват.
-- **-azo** — сильный удар или впечатление: *puñetazo* (удар кулаком), *portazo* (хлопок дверью), *un golpazo*; [разг.] *un exitazo* — большой успех. О человеке — с теплотой: *Tu tío es un buenazo.* [разг.] — Твой дядя — добряк.
+- **-ón / -ona** — большой: *hombrón* (здоровяк), *sillón* (кресло), *simplón* (простоватый). У некоторых прилагательных смягчает: *Hoy está tristón.* — Он сегодня грустноват.
+- **-azo** — сильный удар или впечатление: *puñetazo* (удар кулаком), *portazo* (хлопок дверью), *un golpazo* (сильный удар); [разг.] *un exitazo* — большой успех. О человеке — с теплотой: *Tu tío es un buenazo.* [разг.] — Твой дядя — добряк.
 - **-ote / -ota** — крупный, иногда грубоватый: *grandote, amigote*.
 - **-ísimo / -ísima** — очень (элатив): *guapísimo, riquísimo, facilísimo*. Изменения основы: *rico → riquísimo, largo → larguísimo, feliz → felicísimo, fácil → facilísimo*; на *-ble* получается *-bilísimo* (*amable → amabilísimo*); книжная форма без дифтонга *novísimo* (рядом с разговорным *nuevísimo*). *Muy buenísimo* не говорят: *buenísimo* уже значит «очень хороший».
-- **Особые формы на *-ísimo* и *-érrimo*:** *antiguo → antiquísimo* — древнейший; *fuerte → fuertísimo / fortísimo* — очень сильный; *bueno → buenísimo / bonísimo* — отличный; *pobre → pobrísimo / paupérrimo* — беднейший; *célebre → celebérrimo* — знаменитейший. Во всех парах вторая форма книжная.
+- **Особые формы на *-ísimo* и *-érrimo*:** *antiguo → antiquísimo* — древнейший; *fuerte → fuertísimo / fortísimo* — очень сильный; *bueno → buenísimo / bonísimo* — отличный; *pobre → pobrísimo / paupérrimo* — беднейший; *célebre → celebérrimo* — знаменитейший. Где форм две, вторая книжная; *celebérrimo* тоже звучит книжно.
 
 ### Образование существительных и прилагательных {level=B2}
 
