@@ -327,7 +327,18 @@
 | valer | valdr- | valdré | valdría | *Valdrá la pena.* — Оно того будет стоить. |
 | haber | habr- | habré | habría | *Habrá una fiesta.* — Будет вечеринка. (*haber* безличный: только *habrá*) |
 
-Остальные лица: *haré, harás, hará, haremos, haréis, harán*; Condicional: *haría, harías, haría, haríamos, haríais, harían*. Окончания те же, что у регулярных глаголов; меняется только основа. Производные идут по базе: *deshacer → desharé*, *mantener → mantendré*, *componer → compondré*, *prevenir → prevendré*.
+В таблице выше дана только форма *yo*. Остальные лица образуются так же у всех этих глаголов: особая основа + обычные окончания. Например, **hacer** (основа *har-*):
+
+| Лицо | hacer: Futuro Simple | hacer: Condicional |
+|---|---|---|
+| yo | haré | haría |
+| tú | harás | harías |
+| él / ella / usted | hará | haría |
+| nosotros / -as | haremos | haríamos |
+| vosotros / -as | haréis | haríais |
+| ellos / ellas / ustedes | harán | harían |
+
+**Производные идут по базовому глаголу:** *deshacer → desharé*, *mantener → mantendré*, *componer → compondré*, *prevenir → prevendré*.
 
 **Как запомнить основы:** *poder, querer, saber, caber, haber* теряют *e* (*poder → podr-*); *tener, poner, salir, venir, valer* заменяют *e / i* на *d* (*tener → tendr-*); отдельно стоят *hacer → har-* и *decir → dir-*.
 
