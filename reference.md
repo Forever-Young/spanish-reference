@@ -306,6 +306,8 @@
 | saber | sabr- | sabré | sabría | *Pronto lo sabrás.* — Скоро ты это узнаешь. |
 | poder | podr- | podré | podría | *No podré ir.* — Я не смогу пойти. |
 | querer | querr- | querré | querría | *Algún día querrás volver.* — Когда-нибудь ты захочешь вернуться. |
+| caber | cabr- | cabré | cabría | *No cabrá todo en la maleta.* — Всё в чемодан не поместится. |
+| valer | valdr- | valdré | valdría | *Valdrá la pena.* — Оно того будет стоить. |
 | haber | habr- | habré | habría | *Habrá una fiesta.* — Будет вечеринка. (*haber* безличный: только *habrá*) |
 
 Остальные лица: *haré, harás, hará, haremos, haréis, harán*; Condicional: *haría, harías, haría, haríamos, haríais, harían*. Окончания те же, что у регулярных глаголов; меняется только основа. Производные идут по базе: *deshacer → desharé*, *mantener → mantendré*, *componer → compondré*, *prevenir → prevendré*.
@@ -342,7 +344,7 @@
 
 **Другие названия:** Pospretérito (Бельо); потенциальное / potencial simple (в старых учебниках); по-английски *would + verb*. Условные предложения с *si* — в [разделе 16](#условные-предложения).
 
-**Примеры:** *Me gustaría un café.* — Я бы хотел кофе. *En tu lugar, lo haría.* — На твоём месте я бы это сделал. *Dijo que vendría.* — Он сказал, что придёт (будущее относительно момента в прошлом).
+**Примеры:** *Me gustaría un café.* — Я бы хотел кофе. *En tu lugar, lo haría.* — На твоём месте я бы это сделал. *Dijo que vendría.* — Он сказал, что придёт (будущее относительно момента в прошлом). *Pensaba que no vendrías.* — Я думал, что ты не придёшь.
 
 - **Правило образования:** та же основа инфинитива (включая нерегулярные *har-*, *tendr-*), что и у Futuro Simple, но с окончаниями: *-ía, -ías, -ía, -íamos, -íais, -ían* (*comería, comerías…*).
 
@@ -453,6 +455,8 @@
 | Ir | ¡Ve! | Poner | ¡Pon! |
 | Salir | ¡Sal! | Ser | ¡Sé! |
 | Tener | ¡Ten! | Venir | ¡Ven! |
+
+**Usted, nosotros, ustedes строятся от формы yo,** как Presente de Subjuntivo, поэтому её особенности сохраняются: *hago → haga, hagamos, hagan; pongo → ponga; vengo → venga; conduzco → conduzca; traduzco → traduzca*. Отдельно запомните *ir → vaya* и *ser → sea*. Такие формы часто встречаются в инструкциях: *Introduzca su contraseña.* — Введите пароль. *Conduzcan con cuidado.* — Ведите машину осторожно (обращение к нескольким людям).
 
 ### 15. Imperativo Negativo (Отрицательный императив) {level=B1}
 
@@ -1472,6 +1476,42 @@
 
 Это опора для памяти, а не правило: она не решает случаи вроде *está muy guapa* («выглядит очень хорошо») или *la boda es en Toledo* (событие с *ser*). Для сомнительных случаев ориентируйтесь на таблицы ниже.
 
+### Hay, había, hubo, habrá: «есть, было, будет» {#безличное-haber level=A2}
+
+*Hay* — форма безличного *haber*. В других временах она меняется, но остаётся в единственном числе, даже если предметов много.
+
+| Время | Форма | Пример |
+|---|---|---|
+| Presente | **hay** | *Hay dos sillas libres.* — Есть два свободных стула. |
+| Imperfecto: обстановка, фон | **había** | *Había mucha gente en la playa.* — На пляже было много народу. |
+| Indefinido: событие произошло | **hubo** | *Anoche hubo una tormenta.* — Вчера вечером была гроза. |
+| Pretérito Perfecto | **ha habido** | *Hoy ha habido dos retrasos.* — Сегодня было две задержки. |
+| Futuro | **habrá / va a haber** | *Mañana habrá clases.* — Завтра будут занятия. *Va a haber problemas.* — Будут проблемы. |
+| Condicional | **habría** | *Sin coches habría menos ruido.* — Без машин было бы меньше шума. |
+| Subjuntivo | **haya / hubiera** | *Espero que haya sitio.* — Надеюсь, место есть. *Si hubiera tiempo, iríamos.* — Если бы было время, мы бы пошли. |
+
+- **Había или hubo?** *Había* описывает, что имелось в тот момент; *hubo* сообщает, что что-то случилось: *Había un coche en la puerta.* — У входа стояла машина. *Hubo un accidente.* — Произошла авария.
+- **Не *habían* и не *hubieron*:** *Había tres personas* — там было три человека; *Hubo muchos cambios* — было много изменений. Множественное число здесь слышно в живой речи некоторых регионов, но нормой считается единственное.
+- **Hay que** меняется так же: *Había que esperar.* — Нужно было ждать. *Habrá que llamar.* — Надо будет позвонить.
+
+### Мне холодно, я спешу: tener + существительное {#tener-состояния level=A1}
+
+Многие состояния, о которых по-русски говорят «мне холодно» или «я голоден», по-испански выражает *tener* с существительным, а не *ser* или *estar*.
+
+| Выражение | Пример |
+|---|---|
+| **tener frío / calor** | *Tengo frío, cierra la ventana.* — Мне холодно, закрой окно. *¿No tienes calor?* — Тебе не жарко? |
+| **tener hambre / sed / sueño** | *Los niños tienen sed.* — Дети хотят пить. *Tengo sueño.* — Я хочу спать. |
+| **tener miedo** | *Tiene miedo a volar.* — Он боится летать. |
+| **tener prisa** | *Perdona, tengo prisa.* — Извини, я спешу. |
+| **tener razón** | *Tienes razón.* — Ты прав. |
+| **tener suerte** | *Hemos tenido suerte.* — Нам повезло. |
+| **tener ganas de** | *Tengo ganas de verte.* — Мне хочется тебя увидеть. |
+| **tener + возраст** | *Mi abuela tiene ochenta años.* — Моей бабушке восемьдесят лет. |
+
+- **«Очень» — *mucho*, а не *muy*:** после *tener* стоит существительное: *Tengo mucho frío / mucha hambre / mucha prisa.* — Мне очень холодно / я очень голоден / я очень спешу.
+- **Три разных «холодно»:** *Tengo frío* — мне холодно; *Hace frío* — холодно на улице; *La sopa está fría* — суп холодный.
+
 ### Одинаковое прилагательное, другая мысль {level=B1}
 
 | С ser | С estar |
@@ -1570,6 +1610,7 @@
 
 ### Просьба, приказ, вопрос: разные схемы {level=B2}
 
+- *«Baja la música» → Dice / Ha dicho que bajes la música.* — Говорит / сказала, чтобы ты сделал музыку тише. После *dice* и обычно после *ha dicho* приказ переходит в Presente de Subjuntivo; после *dijo, decía, había dicho* — в Imperfecto de Subjuntivo: *Dijo que bajaras la música.* — Сказала, чтобы ты сделал музыку тише.
 - *«Cierra la puerta» → Me pidió que cerrara la puerta.* — Попросила меня закрыть дверь. Императив передаётся через Subjuntivo, а не через *que cerraba*.
 - *«No llegues tarde» → Me dijo que no llegara tarde.* — Сказала мне не опаздывать.
 - *«Estoy bien» → Me dijo que estaba bien* — сказала, что чувствовала себя хорошо: сообщение. *Me dijo que estuviera tranquilo* — сказала мне не волноваться: побуждение. Один *decir* допускает разные смыслы.
@@ -2642,6 +2683,19 @@
 - **Но большинство остальных прилагательных на *-or* получает *-a*:** *trabajador → trabajadora* — трудолюбивый, трудолюбивая; *encantador → encantadora* — очаровательный, очаровательная. Так же *-ón*: *dormilón → dormilona* — соня.
 - **Согласная на конце не гарантирует одну форму:** у национальностей женский род обычно есть, *español → española* — испанский, испанская (следующий подраздел).
 - **Цвета от названий предметов** не меняются по роду: *un jersey rosa, una falda naranja* — розовый свитер, оранжевая юбка. Во множественном числе возможны оба варианта: *faldas rosa / rosas* — розовые юбки.
+
+### Одно прилагательное к нескольким существительным {#согласование-нескольких level=B1}
+
+| Где стоит прилагательное | Форма | Пример |
+|---|---|---|
+| После, существительные одного рода | этот род, множественное число | *una blusa y una falda blancas* — белые блузка и юбка |
+| После, род разный | мужской род, множественное число | *una bufanda y un abrigo rojos* — красные шарф и пальто |
+| После *ser / estar* | так же | *La cocina y el baño son pequeños.* — Кухня и ванная маленькие. |
+| Перед существительными | обычно по ближайшему | *en perfecto orden y limpieza* — в идеальном порядке и чистоте |
+
+- **Число меняет смысл:** *un abrigo y una bufanda roja* обычно понимают так, что красный только шарф. Если красные оба, говорите *rojos*.
+- **При разном роде** лучше поставить существительное мужского рода последним: *una bufanda y un abrigo rojos* звучит естественнее, чем *un abrigo y una bufanda rojos*; грамматически верны оба варианта.
+- **Перед именами людей** — множественное число: *mis queridos Ana y Pablo* — мои дорогие Ана и Пабло.
 
 ### Прилагательные национальности: francés, francesa, franceses {level=A2}
 
@@ -4480,7 +4534,16 @@
 
 Даты, дни недели, месяцы, цены и телефоны собраны в [разделе 45](#время-даты-числа).
 
-*Mucho trabajo / mucha agua / muchos días / muchas dudas* (много работы / воды / дней / сомнений) — род и число от существительного. *Bastante dinero / bastantes problemas; demasiado ruido / demasiada gente* — достаточно денег / немало проблем; слишком много шума / людей. *Gente* — единственное число: *la gente está* («люди находятся»), не *la gente están*. *La mayoría de los vecinos vino / vinieron* («большинство соседей пришло / пришли»): с названием группы и дополнением возможны оба согласования в зависимости от конструкции; не переносите это на обычное *la gente*.
+*Mucho trabajo / mucha agua / muchos días / muchas dudas* (много работы / воды / дней / сомнений) — род и число от существительного. *Bastante dinero / bastantes problemas; demasiado ruido / demasiada gente* — достаточно денег / немало проблем; слишком много шума / людей. *Gente* — единственное число: *la gente está* («люди находятся»), не *la gente están*.
+
+**Большинство, половина, куча: какое число у глагола?** Это правило не относится к обычному *la gente*.
+
+| Конструкция | Глагол | Пример |
+|---|---|---|
+| ***la mayoría / la mitad / un grupo / un montón de* + мн. число** | Возможны оба числа; с *la mayoría, la mitad, un montón* чаще множественное | *La mayoría de los vecinos vinieron / vino.* — Большинство соседей пришли / пришло. *Un montón de gatos duermen en el patio.* — Куча котов спит во дворе. |
+| То же + *ser / estar* с прилагательным | Множественное | *La mitad de las tiendas están cerradas.* — Половина магазинов закрыта. |
+| ***multitud / infinidad / cantidad de* без артикля + мн. число** | Множественное | *Infinidad de turistas visitan el castillo.* — Бесчисленное множество туристов посещает замок. |
+| **Группа без *de…*** | Обычно единственное | *La mayoría prefiere el tren.* — Большинство предпочитает поезд. |
 
 *Un poco de agua* — немного воды; *poca agua* — мало воды, акцент на недостатке. *Un par de días* — пара дней, часто приблизительно; *una docena de huevos* — дюжина яиц; *cientos / miles de personas* — сотни / тысячи людей. *Todo el mundo* — все, но глагол в ед. числе: *todo el mundo sabe* — все знают.
 
