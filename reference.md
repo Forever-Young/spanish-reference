@@ -166,6 +166,8 @@
 
 **Особый случай — oír:** *oigo, oyes, oye, oímos, oís, oyen*. Это не корневое чередование: между гласными *i* превращается в *y*, а в yo добавляется *g*.
 
+**Reír и его семейство (e → i):** *río, ríes, ríe, reímos, reís, ríen*. Так же *sonreír* — улыбаться, *freír* — жарить. Ударная *í* стоит рядом с другой гласной, поэтому знак ударения нужен во всех формах: *Carla siempre se ríe de mis chistes.* — Карла всегда смеётся над моими шутками.
+
 #### Абсолютно неправильные
 
 | Глагол | Формы / примечание |
@@ -225,6 +227,25 @@
 | Ser / Ir | *fui, fuiste, fue, fuimos, fuisteis, fueron* | Формы совпадают |
 
 **Другие основы с j:** *traer → traje, trajeron; conducir → conduje, condujeron*. После *j* в форме *ellos* пишется *-eron*, без *i*. Эта основа сохраняется в Imperfecto de Subjuntivo: *dijera, trajera, condujera*.
+
+#### Чередование только в él и ellos: pidió, durmió
+
+Глаголы на *-ir*, у которых гласная корня чередуется в Presente, в Indefinido меняют её лишь в двух формах: *él / ella / usted* и *ellos / ellas / ustedes*. Там *e → i*, *o → u*; окончания обычные. *Decir* и *venir* сюда не входят: у них особые основы из таблицы выше.
+
+| Лицо | pedir (e → i) | sentir (e → i) | dormir (o → u) |
+|---|---|---|---|
+| yo | pedí | sentí | dormí |
+| tú | pediste | sentiste | dormiste |
+| él / ella / usted | **pidió** | **sintió** | **durmió** |
+| nosotros / -as | pedimos | sentimos | dormimos |
+| vosotros / -as | pedisteis | sentisteis | dormisteis |
+| ellos / ellas / ustedes | **pidieron** | **sintieron** | **durmieron** |
+
+- **Так же:** *servir → sirvió, seguir → siguió, repetir → repitió, elegir → eligió, vestirse → se vistió, preferir → prefirió, mentir → mintió, divertirse → se divirtió; morir → murió*.
+- **Примеры:** *Yo pedí sopa y ellos pidieron pescado.* — Я заказал суп, а они заказали рыбу. *Lucía durmió diez horas.* — Лусия проспала десять часов. *Nos divertimos mucho, pero Pablo no se divirtió.* — Мы отлично повеселились, а Пабло было невесело.
+- **Глаголы на *-ar* и *-er* корень не меняют:** *pensar → pensó, volver → volvió, entender → entendieron*, хотя в Presente *piensa, vuelve, entienden*.
+- **Reír:** *reí, reíste, rio, reímos, reísteis, rieron*. Форма *rio* — один слог, знак ударения не нужен; так же *sonreír → sonrió*, но здесь два слога и знак есть.
+- **Та же гласная** — в Imperfecto de Subjuntivo (*pidiera, durmiera*) и в герундии (*pidiendo, durmiendo*).
 
 ### 4. Pretérito Pluscuamperfecto (Предпрошедшее время) {level=B1}
 
@@ -394,6 +415,8 @@
 | tener | tuviera / tuvieras | |
 | poner | pusiera | |
 | decir | dijera; dijeran | Без *i* в окончаниях множественного числа |
+| pedir | pidiera / pidieras | *e → i* во всех лицах; так же *sentir → sintiera, seguir → siguiera* |
+| dormir | durmiera / durmieras | *o → u* во всех лицах; так же *morir → muriera* |
 | Ser / Ir | fuera / fuéramos / fueran | |
 
 ### 13. Pretérito Pluscuamperfecto de Subjuntivo (Предпрошедшее субхунтива) {level=C1}
@@ -492,7 +515,7 @@
 ### 17. Gerundio (Герундий) {level=A2}
 
 - Деепричастие на *-ando* (*-ar*) и *-iendo* (*-er / -ir*). Отвечает на вопрос «что делая?». Регулярные: *hablando, comiendo, viviendo*.
-- **Особенности:** глаголы на *-ir* с чередованием в корне меняют гласную (*e → i, o → u*): *pidiendo, durmiendo*; так же *poder → pudiendo*. Между гласными вместо *-iendo* пишется *-yendo*: *leyendo, oyendo*; от *ir* — *yendo*. Сложный герундий: *habiendo hablado*.
+- **Особенности:** глаголы на *-ir* с чередованием в корне меняют гласную (*e → i, o → u*): *pedir → pidiendo, decir → diciendo, venir → viniendo, seguir → siguiendo, dormir → durmiendo*; так же *poder → pudiendo*. У *reír* остаётся одна *i*: *riendo*. Между гласными вместо *-iendo* пишется *-yendo*: *leyendo, oyendo*; от *ir* — *yendo*. Сложный герундий: *habiendo hablado*.
 
 ### Когда герундий не подходит {#ошибки-герундия level=B2}
 
@@ -2368,6 +2391,20 @@
 - *Esta semana; ese día; en aquella época.* — На этой неделе; в тот день; в ту далёкую пору.
 - *Esto / eso / aquello* не имеют множественного числа и всегда пишутся без ударения. В обычном написании используйте также *este, ese, aquel* без знака ударения.
 
+### Aquí / ahí / allí: здесь, там, вон там {#aquí-ahí-allí level=A2}
+
+Эти наречия делят пространство на те же три зоны, что и *este / ese / aquel*. Русское «там» соответствует и *ahí*, и *allí*.
+
+| Наречие | Где | С указательным | Пример |
+|---|---|---|---|
+| **aquí** | здесь, рядом со мной | *este* | *Aquí tienes tus llaves.* — Вот твои ключи. |
+| **ahí** | там, у тебя или недалеко от нас | *ese* | *¿Qué tienes ahí?* — Что это там у тебя? |
+| **allí** | там, далеко от обоих | *aquel* | *Mi hermana vive en Chile; allí ahora es verano.* — Моя сестра живёт в Чили; там сейчас лето. |
+
+- **Acá и allá** указывают место менее точно. В Испании чаще говорят *aquí / allí*, во многих странах Латинской Америки *acá* — обычное «здесь / сюда»: *Ven acá.* — Иди сюда. Из всех этих наречий только *acá / allá* свободно сочетаются с *más* и *muy*: *un poco más acá* — чуть ближе сюда; *más allá del río* — за рекой, дальше реки.
+- **С por — примерное место:** *¿Hay un banco por aquí?* — Здесь поблизости есть банк? *Tus gafas estarán por ahí.* — Твои очки, наверное, где-то там.
+- **Произношение:** в *ahí* два слога с ударением на *í*. Не путайте с *hay* — «есть, имеется» и *ay* — «ой».
+
 ### После предлога: mí / ti и conmigo / contigo {level=A2}
 
 *Para mí, de ti, sin él, entre nosotros, con ella, con usted* — для меня, от тебя, без него, между нами, с ней, с вами. С *con*: *conmigo, contigo, consigo* (с собой, о 3-м лице). *Mí* с ударением — «мной / меня» после предлога, *mi* без ударения — «мой»; *ti* всегда без ударения. Но *entre tú y yo* («между нами, между тобой и мной») — особая модель, не *entre ti y mí*. *Según tú* — по-твоему.
@@ -2588,6 +2625,23 @@
 - *Grande → gran* перед ед. числом обоих родов: *un gran amigo, una gran oportunidad* — большой друг, прекрасная возможность. После: *un amigo grande* — крупный друг. После *más / menos*: *el más grande artista* («величайший художник») — форма *grande* сохраняется.
 - *Primero → primer; tercero → tercer* перед мужским ед. числом: *el primer día, el tercer intento* — первый день, третья попытка. Женский род: *la primera vez, la tercera planta* — первый раз, третий этаж. См. раздел 43.
 - Прилагательное согласуется: *casas blancas, problemas difíciles* — белые дома, трудные проблемы. Окончание *-e* обычно общее по роду (*un chico / una chica inteligente* — умный парень / умная девушка), но число меняется. Непосредственно после *ser / estar* тоже: *ellas están cansadas* — они устали.
+
+### Одна форма для мужского и женского рода {#прилагательные-одна-форма level=A2}
+
+Не у каждого прилагательного есть пара *-o / -a*. Многие не меняются по роду, но во множественном числе меняются все группы из этой таблицы.
+
+| Окончание | Пример | Множественное число |
+|---|---|---|
+| **-e** | *un vecino amable, una vecina amable* — любезный сосед, любезная соседка | *amables* |
+| **-ista** | *un plan realista, una idea realista* — реалистичный план, реалистичная идея | *realistas* |
+| **-z** | *un niño feliz, una niña feliz* — счастливый мальчик, счастливая девочка | *felices* (z → c) |
+| **-l** | *un día ideal, una casa ideal* — идеальный день, идеальный дом; *un examen fácil, una pregunta fácil* — лёгкий экзамен, лёгкий вопрос | *ideales, fáciles* |
+| **-ar** | *un bar popular, una canción popular* — популярный бар, популярная песня | *populares* |
+| **-or** в сравнениях и обозначениях места или порядка | *mejor / peor* — лучше / хуже; *mayor / menor* — старше, больше / младше, меньше; *superior / inferior* — верхний / нижний; *anterior / posterior* — предыдущий / последующий: *el piso anterior, la semana anterior* — предыдущая квартира, предыдущая неделя | *mejores, anteriores* |
+
+- **Но большинство остальных прилагательных на *-or* получает *-a*:** *trabajador → trabajadora* — трудолюбивый, трудолюбивая; *encantador → encantadora* — очаровательный, очаровательная. Так же *-ón*: *dormilón → dormilona* — соня.
+- **Согласная на конце не гарантирует одну форму:** у национальностей женский род обычно есть, *español → española* — испанский, испанская (следующий подраздел).
+- **Цвета от названий предметов** не меняются по роду: *un jersey rosa, una falda naranja* — розовый свитер, оранжевая юбка. Во множественном числе возможны оба варианта: *faldas rosa / rosas* — розовые юбки.
 
 ### Прилагательные национальности: francés, francesa, franceses {level=A2}
 
@@ -3344,6 +3398,18 @@
 | **para / a fin de + infinitivo** | Чтобы (обычно тот же исполнитель): *Salí para comprar pan.* — Я вышел, чтобы купить хлеб. |
 | **de lo contrario / si no** | Иначе / если нет: *Date prisa; de lo contrario, llegaremos tarde.* — Поторопись, иначе мы опоздаем. |
 
+### Al menos / por lo menos / como mínimo: хотя бы, как минимум {#al-menos level=B1}
+
+| Выражение | Значение и пример |
+|---|---|
+| **al menos / por lo menos** + количество | Не меньше: *Necesito al menos dos días.* — Мне нужно не меньше двух дней. *Había por lo menos cien personas.* — Там было по меньшей мере сто человек. |
+| **como mínimo** | Как минимум; звучит чуть точнее, удобно для условий и расчётов: *El viaje dura tres horas como mínimo.* — Поездка длится как минимум три часа. |
+| **al menos / por lo menos** — «хотя бы» | Минимум, которого ждём или которому рады: *Podrías al menos avisar.* — Мог бы хотя бы предупредить. *Llueve, pero por lo menos no hace frío.* — Идёт дождь, но хотя бы не холодно. |
+| **al menos** — оговорка | По крайней мере: *No ha llamado nadie, al menos hoy.* — Никто не звонил, по крайней мере сегодня. |
+| **como mucho / como máximo** | Наоборот, самое большее: *Tardaré una hora como mucho.* — Это займёт у меня самое большее час. |
+
+**Al menos ≠ a menos que.** *Al menos* — «хотя бы, по крайней мере», наклонение оно не меняет. *A menos que* — «если только не», после него всегда Subjuntivo: *Iremos a pie, a menos que llueva.* — Пойдём пешком, если только не будет дождя.
+
 ### Разговорные переходы и отношение к сказанному {level=B1}
 
 Фразы, чтобы вступить в разговор, перебить или сменить тему, — в [разделе 52](#вести-разговор).
@@ -3369,6 +3435,7 @@
 
 - **Aunque + Indicativo:** говорящий сообщает факт как утверждение: *Aunque está cansada, sigue trabajando.* — Хотя она устала, она продолжает работать.
 - **Aunque + Subjuntivo:** «даже если» либо известный факт, который не меняет решения: *Aunque esté cansada, irá.* — Даже если она устанет, она пойдёт. / *Sí, ya sé que es caro. Aunque sea caro, lo compraré.* — Да, я знаю, что это дорого. Пусть и дорого, я это куплю. Subjuntivo здесь не обязательно означает сомнение в факте.
+- **Aunque + Imperfecto / Pluscuamperfecto de Subjuntivo:** «даже если бы», нереальное или маловероятное условие. В главной части обычно Condicional: *Aunque tuviera dinero, no compraría ese coche.* — Даже если бы у меня были деньги, я бы не купил эту машину. О прошлом: *Aunque me hubieras llamado, no habría podido ir.* — Даже если бы ты мне позвонил, я бы не смог прийти. В рассказе о прошлом *aunque* + Imperfecto de Subjuntivo может быть и просто уступкой: *Aunque estuviera cansada, siempre nos ayudaba.* — Даже когда она была уставшей, она всегда нам помогала.
 - **A pesar de que / pese a que:** выбор наклонения похож на *aunque*. Без *que* ставится существительное или инфинитив: *a pesar de la lluvia / a pesar de estar cansado* — несмотря на дождь / несмотря на усталость.
 - **Временные cuando, en cuanto, tan pronto como, hasta que:** привычка или совершившееся событие → Indicativo (*Cuando llego, descanso* — Когда прихожу, отдыхаю); ожидаемое событие → Subjuntivo (*Cuando llegue, descansaré* — Когда приду, отдохну). В таком придаточном не ставьте обычное Futuro вместо Subjuntivo.
 - **Antes de que + Subjuntivo**, в том числе о прошлом: *Salió antes de que llegáramos.* — Он ушёл до того, как мы пришли. **Después de que** о будущем → Subjuntivo; о прошлом возможны Indicativo и, особенно в письменной речи, Subjuntivo: *Después de que llegó / llegara, cenamos.* — После того как он пришёл, мы поужинали.
