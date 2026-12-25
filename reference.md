@@ -510,6 +510,8 @@
 | vosotros | ¡no habléis! | ¡no comáis! | ¡no viváis! |
 | ustedes | ¡no hablen! | ¡no coman! | ¡no vivan! |
 
+Вместо *no* перед глаголом может стоять другое отрицательное слово, форма остаётся той же: *Nunca abras la puerta a desconocidos.* — Никогда не открывай дверь незнакомым. *No le escribas y tampoco lo llames.* — Не пиши ему и не звони тоже.
+
 ### Приказать без императива: ¡Que te calles!, ¡A comer!, No fumar {#приказ-без-императива level=B1}
 
 | Модель | Когда | Пример и перевод |
@@ -865,6 +867,12 @@
 | **poder + inf.** | Возможность, разрешение | *¿Puedo pasar?* — Можно войти? |
 
 По нормам RAE, для обязанности говорят *deber* (не *deber de*): *Debes llamar* — «Ты должен позвонить», *Debería salir menos* — «Мне бы стоило меньше выходить». *Tener que* звучит жёстче, чем *deber*: *Tengo que pagar* — «Я обязан заплатить»; *Debería pagar* — «Мне бы стоило заплатить».
+
+**Мягче — в Condicional.** Приказ превращается в совет или предложение:
+
+- **Tendría que / debería** — о конкретном человеке: *Tendrías que hablar con el casero.* — Тебе бы стоило поговорить с хозяином квартиры. *Deberíamos salir ya.* — Нам бы уже пора выходить.
+- **Habría que** — безлично, «надо бы»: *Habría que arreglar el grifo.* — Надо бы починить кран.
+- **Sería necesario / conveniente + инфинитив** — официально: *Sería necesario revisar el contrato.* — Следовало бы проверить договор. Если назван другой исполнитель, нужно *que* + Imperfecto de Subjuntivo: *Sería necesario que lo revisara un abogado.* — Нужно бы, чтобы его проверил юрист.
 
 ### Результат с причастием {level=B1}
 
@@ -2835,6 +2843,9 @@
 - ***Nada* в роли «совсем не»:** *No me gusta nada.* — Мне совсем не нравится. *No es nada fácil.* — Это совсем не просто.
 - ***Ni siquiera* — «даже не»:** *Ni siquiera me saludó.* — Он даже не поздоровался со мной. После глагола нужно *no*: *No me saludó ni siquiera.* — Он со мной даже не поздоровался. *No quiere ni siquiera hablar del tema.* — Он даже говорить об этом не хочет.
 - **Ningún, ni un, ni siquiera un — от нейтрального к сильному:** *No queda ningún billete.* — Билетов не осталось. *No queda ni un billete.* — Не осталось ни одного билета. *No tengo ni siquiera una moneda.* — У меня нет даже монетки. В разговоре *siquiera* часто опускают: *No tengo ni idea.* — Понятия не имею.
+- ***Ni… ni…* — «ни… ни…»:** *ni* соединяет существительные, глаголы и целые фразы. После глагола нужно *no*: *No tengo ni tiempo ni ganas.* — У меня нет ни времени, ни желания. *No sabe ni cocinar ni planchar.* — Он не умеет ни готовить, ни гладить. Перед глаголом *no* не нужно, а глагол обычно во множественном числе: *Ni Marta ni Hugo contestaron.* — Ни Марта, ни Уго не ответили.
+- ***Ni* — резкий отказ [разг.]:** *¡Ni se te ocurra!* — Даже не думай! *Ni sueñes con que te lo preste.* — Даже не мечтай, что я тебе это одолжу. *Ni loca vuelvo allí.* — Ни за что туда не вернусь (говорит женщина).
+- ***Ni que* + Imperfecto de Subjuntivo — «можно подумать, что…» [разг.]:** говорящий возмущён и считает, что это не так. *¡Ni que fuera millonario!* — Можно подумать, я миллионер! *No te pongas así, ni que te hubiera insultado.* — Не заводись, можно подумать, я тебя оскорбил. О прошлом, как во втором примере, — Pluscuamperfecto.
 - ***No* отдельно — это «нет» в ответе:** *¿Vienes? — No, hoy no.* — Придёшь? — Нет, сегодня нет.
 - **В нейтральном вопросе и в условии берут *algo / alguien / alguna vez*:** *¿Has visto a alguien?* — Ты кого-нибудь видел? *Si necesitas algo, dime.* — Если что-то понадобится, скажи.
 - **Местоимения стоят после *no* и перед глаголом:** *No me lo digas.* — Не говори мне этого. Подробнее — в [разделе 21](#lo-la-le-какое-местоимение-выбрать).
