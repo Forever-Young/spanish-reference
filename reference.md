@@ -87,13 +87,13 @@
 
 #### Как запоминать: группы yo-форм
 
-Исходные исключения остаются в таблице выше; группы ниже помогают связать их между собой. Это учебная схема, а не правило, позволяющее угадать любую форму по инфинитиву.
+Группы ниже помогают запомнить формы *yo* из предыдущей таблицы исключений. Это учебная схема, а не правило, позволяющее угадать любую форму по инфинитиву.
 
 | Группа | Формы и ориентир |
 |---|---|
-| **-go** | *hago, pongo, salgo, tengo, vengo, digo, oigo, traigo, caigo, valgo*. Учите как одно семейство по форме yo, хотя изменения внутри основы разные. |
+| **-go** | *hacer → hago; poner → pongo; salir → salgo; tener → tengo; venir → vengo; decir → digo; oír → oigo; traer → traigo; caer → caigo; valer → valgo*. Учите как одно семейство по форме yo, хотя изменения внутри основы разные. |
 | **-zco** | *conocer → conozco; parecer → parezco; ofrecer → ofrezco; crecer → crezco; conducir → conduzco; traducir → traduzco*. Частая модель у глаголов на гласную + *-cer / -cir*. |
-| **-oy** | *soy, estoy, voy, doy*: четыре короткие частые формы удобно учить вместе. |
+| **-oy** | *ser → soy; estar → estoy; ir → voy; dar → doy*: четыре короткие частые формы удобно учить вместе. |
 | **Отдельные** | *caber → quepo; saber → sé; ver → veo; haber → he*. Запоминайте с фразой: *No quepo; no sé; ya veo; he comido* — «не помещаюсь; не знаю; вижу; я поел». |
 
 :::
@@ -108,7 +108,7 @@
 | **-guir → -go** | *distinguir → distingo; seguir → sigo*. Немая *u* нужна перед *e / i* для твёрдого звука *g*, но перед *o* она не нужна. Это не та же модель, что добавочное *g* в *salgo*. |
 | **Изменения складываются** | *elegir → elijo*: e → i и g → j; *seguir → sigo*: e → i и исчезновение немой u. У *elegir* далее *eliges*, у *seguir* — *sigues*. |
 
-**Не переносите yo-основу на все лица Presente:** *quepo*, но *cabes*; *hago*, но *haces*; *conozco*, но *conoces*. У корневых чередований другая схема: *pienso, piensas, piensa*, но *pensamos, pensáis*.
+**Не переносите yo-основу на все лица Presente:** *caber → quepo*, но *cabes*; *hacer → hago*, но *haces*; *conocer → conozco*, но *conoces*. У корневых чередований другая схема: *pensar → pienso, piensas, piensa*, но *pensamos, pensáis*.
 
 Подробнее о *g / j, gu / gü* и других сочетаниях см. [раздел 40: чтение и произношение](#чтение-и-произношение).
 
@@ -139,7 +139,7 @@
 
 #### Yo как ключ к Presente de Subjuntivo
 
-У многих глаголов убираем финальное *-o* формы yo и добавляем окончания Subjuntivo: *tengo → tenga; digo → diga; conozco → conozca; quepo → quepa; veo → vea*. Так одна выученная форма помогает получить целый ряд: *tenga, tengas, tenga, tengamos, tengáis, tengan*.
+У многих глаголов убираем финальное *-o* формы yo и добавляем окончания Subjuntivo: *tengo → tenga; digo → diga; conozco → conozca; quepo → quepa; veo → vea*. Так одна выученная форма помогает получить все лица. Например, *tener*: *tenga, tengas, tenga, tengamos, tengáis, tengan*.
 
 **Шесть отдельных основ:** *dar → dé; estar → esté; haber → haya; saber → sepa; ser → sea; ir → vaya*. У глаголов с корневыми чередованиями дополнительно учитывайте nosotros / vosotros — см. раздел 3. Для сопоставления: [RAE, haber и hacer — стр. 22 PDF](https://www.rae.es/diccionario-estudiante/docs/conjugaciones-verbales.pdf#page=22).
 
@@ -156,7 +156,7 @@
 
 #### Корневые чередования (во всех лицах, кроме nosotros/vosotros)
 
-**В nosotros / vosotros корень не меняется во всех трёх группах:** *cerramos, cerráis; podemos, podéis; pedimos, pedís*.
+**В nosotros / vosotros корень не меняется во всех трёх группах:** *cerrar → cerramos, cerráis; poder → podemos, podéis; pedir → pedimos, pedís*.
 
 | Чередование | Глаголы и формы | Примечание |
 |---|---|---|
@@ -409,7 +409,7 @@
 | ellos / ellas / ustedes | hablen | coman | vivan |
 
 - **Особенности и исключения:**
-  1. Корневые изменения (*-ar, -er*): сохраняются (e → ie, o → ue) во всех лицах, кроме nosotros и vosotros (*piense, pienses, pensemos…*).
+  1. Корневые изменения (*-ar, -er*): сохраняются (e → ie, o → ue) во всех лицах, кроме nosotros и vosotros (*pensar → piense, pienses*, но *pensemos*).
   2. Глаголы на *-ir* с корневыми изменениями: в nosotros и vosotros дают ослабление (e → i, o → u):
 
      | Глагол | Чередование | Формы |
@@ -489,7 +489,7 @@
 | Salir | ¡Sal! | Ser | ¡Sé! |
 | Tener | ¡Ten! | Venir | ¡Ven! |
 
-**Usted, nosotros, ustedes строятся от формы yo,** как Presente de Subjuntivo, поэтому её особенности сохраняются: *hago → haga, hagamos, hagan; pongo → ponga; vengo → venga; conduzco → conduzca; traduzco → traduzca*. Отдельно запомните *ir → vaya* и *ser → sea*. Такие формы часто встречаются в инструкциях: *Introduzca su contraseña.* — Введите пароль. *Conduzcan con cuidado.* — Ведите машину осторожно (обращение к нескольким людям).
+**Usted, nosotros, ustedes строятся от формы yo,** как Presente de Subjuntivo, поэтому её особенности сохраняются: *hacer: hago → haga, hagamos, hagan; poner: pongo → ponga; venir: vengo → venga; conducir: conduzco → conduzca; traducir: traduzco → traduzca*. Отдельно запомните *ir → vaya* и *ser → sea*. Такие формы часто встречаются в инструкциях: *Introduzca su contraseña.* — Введите пароль. *Conduzcan con cuidado.* — Ведите машину осторожно (обращение к нескольким людям).
 
 **Чередование в корне** такое же, как в Presente: оно есть у *tú, usted, ustedes*, а у *vosotros* его нет.
 
@@ -501,7 +501,7 @@
 | vosotros | ¡empezad! | ¡volved! | ¡dormid! |
 | ustedes | ¡empiecen! | ¡vuelvan! | ¡duerman! |
 
-*Empieza sin mí.* — Начинай без меня. *Cuente hasta diez, por favor.* — Посчитайте, пожалуйста, до десяти. У глаголов на *-ir* форма *nosotros* тоже меняет гласную: *durmamos, pidamos*.
+*Empieza sin mí.* — Начинай без меня. *Cuente hasta diez, por favor.* — Посчитайте, пожалуйста, до десяти. У глаголов на *-ir* форма *nosotros* тоже меняет гласную: *dormir → durmamos, pedir → pidamos*.
 
 **Производные обычно следуют базовому глаголу:** *deshacer → deshaz* (разбери), *componer → compón* (сочини), *mantener → mantén* (поддерживай). Но у *bendecir* (благословлять) и *maldecir* (проклинать) форма tú обычная: *bendice, maldice*; у *satisfacer* (удовлетворять) возможны *satisfaz* и *satisface*.
 
@@ -518,7 +518,7 @@
 | ustedes | ¡lávense! | ¡siéntense! | ¡váyanse! |
 
 - **Nosotros теряет *-s*:** *sentemos + nos → sentémonos*. *Quedémonos un rato más.* — Давай останемся ещё ненадолго.
-- **Vosotros теряет *-d*:** *lavad + os → lavaos; poned + os → poneos*. У глаголов на *-ir* нужен знак ударения: *vestíos* — одевайтесь.
+- **Vosotros теряет *-d*:** *lavad + os → lavaos; poned + os → poneos*. У глаголов на *-ir* нужен знак ударения: *vestirse → vestíos* — одевайтесь.
 - **Irse — исключение:** *d* в *idos* сохраняется. В разговоре в Испании почти всегда говорят *iros*, и RAE эту форму допускает. Для «пойдём отсюда» обычна форма *vámonos*, а *vayámonos* звучит книжно. Без местоимения «пойдём» — *vamos*: *Vamos a casa.* — Пойдём домой.
 - **В отрицании** местоимение отдельно и перед глаголом: *No te vayas.* — Не уходи. *No os sentéis ahí.* — Не садитесь там.
 
@@ -585,7 +585,7 @@
 ### 17. Gerundio (Герундий) {level=A2}
 
 - Деепричастие на *-ando* (*-ar*) и *-iendo* (*-er / -ir*). Отвечает на вопрос «что делая?». Регулярные: *hablando, comiendo, viviendo*.
-- **Особенности:** глаголы на *-ir* с чередованием в корне меняют гласную (*e → i, o → u*): *pedir → pidiendo, decir → diciendo, venir → viniendo, seguir → siguiendo, dormir → durmiendo, morir → muriendo*; так же *poder → pudiendo*. У *reír* остаётся одна *i*: *riendo*. Между гласными вместо *-iendo* пишется *-yendo*: *leyendo, oyendo*; от *ir* — *yendo*. Сложный герундий: *habiendo hablado*.
+- **Особенности:** глаголы на *-ir* с чередованием в корне меняют гласную (*e → i, o → u*): *pedir → pidiendo, decir → diciendo, venir → viniendo, seguir → siguiendo, dormir → durmiendo, morir → muriendo*; так же *poder → pudiendo*. У *reír* остаётся одна *i*: *riendo*. Между гласными вместо *-iendo* пишется *-yendo*: *leer → leyendo, oír → oyendo*; от *ir* — *yendo*. Сложный герундий: *habiendo hablado*.
 
 ### Когда герундий не подходит {#ошибки-герундия level=B2}
 
@@ -1329,7 +1329,7 @@
 | **Пассивное se: что делают с предметом** | *Se alquila una habitación; se alquilan habitaciones.* — Сдаётся комната / сдаются комнаты. Подлежащее — сдаваемое; число глагола меняется. |
 | **Безличное se: кто-то / люди вообще** | *Aquí se vive bien.* — Здесь хорошо живётся. *Se trabaja mucho.* — Здесь много работают. Глагол — 3-е лицо ед. числа. |
 
-В первых местоименных моделях форма меняется вместе с лицом: *me lavo, te lavas, se lava, nos lavamos, os laváis, se lavan*. В безличной и пассивной конструкции используем *se*, а не *me / te*.
+У возвратных, взаимных и других местоименных глаголов *se* меняется вместе с лицом. Например, *lavarse*: *me lavo, te lavas, se lava, nos lavamos, os laváis, se lavan*. В безличной и пассивной конструкции используем *se*, а не *me / te*.
 
 ### Пассивное или безличное: где согласование? {level=B1}
 
@@ -1562,7 +1562,7 @@
 | **A**cción (процесс) | *Estoy leyendo.* — Я сейчас читаю. |
 | **R**esultado (после действия) | *La puerta está cerrada.* — Дверь закрыта. |
 
-Это опора для памяти, а не правило: она не решает случаи вроде *está muy guapa* («выглядит очень хорошо») или *la boda es en Toledo* (событие с *ser*). Для сомнительных случаев ориентируйтесь на таблицы ниже.
+Это опора для памяти, а не правило: она не решает случаи вроде *está muy guapa* («выглядит очень хорошо») или *la boda es en Toledo* (событие с *ser*). Сомнительные случаи разобраны дальше в этом разделе, в подразделе «Одинаковое прилагательное, другая мысль».
 
 ### Hay, había, hubo, habrá: «есть, было, будет» {#безличное-haber level=A2}
 
@@ -4127,6 +4127,8 @@
 
 Русское «кусок», «комната», «билет» или «время» по-испански передаётся разными словами, и выбор зависит от того, о чём именно речь. Здесь собраны самые частые такие группы. Похожие глаголы — в [разделах 18 и 19](#похожие-глаголы), слова, похожие на русские, — в [разделе 36](#ложные-друзья).
 
+**Как выбирать слово:** спросите себя, о чём точнее идёт речь: целая вещь или отрезанный кусок, жильё или гостиница, транспорт или концерт, длительность или число на часах. Испанский различает то, что в русском скрыто одним словом.
+
 ### Trozo, pedazo, pieza, parte: «кусок» и «часть» {level=B1}
 
 | Слово | Когда | Пример и перевод |
@@ -4305,8 +4307,6 @@
 | **efectivo** | наличные | *¿Puedo pagar en efectivo?* — Можно заплатить наличными? |
 | **suelto / cambio** | мелочь, мелкие деньги | *¿Tienes suelto para el parquímetro?* — У тебя есть мелочь для паркомата? *¿Tiene cambio de cincuenta?* — Разменяете пятьдесят? |
 | **vuelta / cambio** | сдача | *Quédese con la vuelta.* — Сдачи не надо. В Латинской Америке обычно *el cambio*, в Аргентине и Чили — *el vuelto*. |
-
-**Как выбирать:** спросите себя, о чём точнее идёт речь: целая вещь или отрезанный кусок, жильё или гостиница, транспорт или концерт, длительность или число на часах. Испанский различает то, что в русском скрыто одним словом.
 
 :::
 
@@ -7129,9 +7129,9 @@
 
 **Неправильный Indefinido:** *ser / ir* → *fui*; *estar* → *estuve*; *tener* → *tuve*; *hacer* → *hice, hizo*; *decir* → *dije, dijeron*; *poder* → *pude*; *poner* → *puse*; *querer* → *quise*; *venir* → *vine*; *saber* → *supe*; *traer* → *traje*; *dar* → *di*; *ver* → *vi*.
 
-**Основы Futuro и Condicional:** *tendr-, vendr-, pondr-, saldr-, podr-, sabr-, habr-, querr-, har-, dir-*.
+**Основы Futuro и Condicional:** *tener → tendr-; venir → vendr-; poner → pondr-; salir → saldr-; valer → valdr-; poder → podr-; saber → sabr-; caber → cabr-; haber → habr-; querer → querr-; hacer → har-; decir → dir-*.
 
-**Причастия:** *hecho, dicho, visto, puesto, escrito, abierto, roto, vuelto, muerto, cubierto*.
+**Причастия:** *hacer → hecho; decir → dicho; ver → visto; poner → puesto; escribir → escrito; abrir → abierto; romper → roto; volver → vuelto; morir → muerto; cubrir → cubierto*.
 
 Подробно — в [разделе 6](#выбор-форм).
 
@@ -7139,7 +7139,7 @@
 
 **Как образовать Presente:** берём форму «я», убираем *-o*, меняем гласную: *hablo → hable, como → coma, tengo → tenga, conozco → conozca*. Особые: *ser → sea, ir → vaya, estar → esté, haber → haya, saber → sepa, dar → dé*.
 
-**Как образовать Imperfecto:** берём *ellos* в Indefinido, убираем *-ron*, добавляем *-ra*: *hablaron → hablara, tuvieron → tuviera, fueron → fuera, dijeron → dijera*.
+**Как образовать Imperfecto:** берём *ellos* в Indefinido, убираем *-ron*, добавляем *-ra*: *hablar: hablaron → hablara; tener: tuvieron → tuviera; ser / ir: fueron → fuera; decir: dijeron → dijera*.
 
 | Subjuntivo нужен после | Пример |
 |---|---|
