@@ -316,6 +316,8 @@
 
 Остальные лица: *haré, harás, hará, haremos, haréis, harán*; Condicional: *haría, harías, haría, haríamos, haríais, harían*. Окончания те же, что у регулярных глаголов; меняется только основа. Производные идут по базе: *deshacer → desharé*, *mantener → mantendré*, *componer → compondré*, *prevenir → prevendré*.
 
+**Как запомнить основы:** *poder, querer, saber, caber, haber* теряют *e* (*poder → podr-*); *tener, poner, salir, venir, valer* заменяют *e / i* на *d* (*tener → tendr-*); отдельно стоят *hacer → har-* и *decir → dir-*.
+
 ### Futuro perifrástico: ir a + infinitivo (Будущее с ir a) {level=A1}
 
 Выражает намерение, план или ожидаемое событие в будущем: *Voy a estudiar esta noche* (Я собираюсь заниматься сегодня вечером); *Va a llover* (Скоро пойдёт дождь).
@@ -524,7 +526,7 @@
 ### 17. Gerundio (Герундий) {level=A2}
 
 - Деепричастие на *-ando* (*-ar*) и *-iendo* (*-er / -ir*). Отвечает на вопрос «что делая?». Регулярные: *hablando, comiendo, viviendo*.
-- **Особенности:** глаголы на *-ir* с чередованием в корне меняют гласную (*e → i, o → u*): *pedir → pidiendo, decir → diciendo, venir → viniendo, seguir → siguiendo, dormir → durmiendo*; так же *poder → pudiendo*. У *reír* остаётся одна *i*: *riendo*. Между гласными вместо *-iendo* пишется *-yendo*: *leyendo, oyendo*; от *ir* — *yendo*. Сложный герундий: *habiendo hablado*.
+- **Особенности:** глаголы на *-ir* с чередованием в корне меняют гласную (*e → i, o → u*): *pedir → pidiendo, decir → diciendo, venir → viniendo, seguir → siguiendo, dormir → durmiendo, morir → muriendo*; так же *poder → pudiendo*. У *reír* остаётся одна *i*: *riendo*. Между гласными вместо *-iendo* пишется *-yendo*: *leyendo, oyendo*; от *ir* — *yendo*. Сложный герундий: *habiendo hablado*.
 
 ### Когда герундий не подходит {#ошибки-герундия level=B2}
 
@@ -1735,7 +1737,9 @@
 |---|---|
 | **se + глагол** (о людях вообще) | *Aquí se vive bien.* — Здесь хорошо живётся. *Se come tarde en España.* — В Испании едят поздно. |
 | **3-е лицо мн. числа** | *Dicen que va a llover.* — Говорят, будет дождь. *Llaman a la puerta.* — В дверь стучат. |
-| **uno / una** («человек вообще», часто о себе) | *Uno nunca sabe.* — Никогда не знаешь. |
+| **uno / una** («человек вообще», часто о себе) | *Uno nunca sabe.* — Никогда не знаешь. Женщина о себе может сказать и *una*: *Una ya no sabe qué pensar.* — Уже не знаешь, что и думать. |
+| **cualquiera** — любой, кто угодно | *Cualquiera puede equivocarse.* — Ошибиться может каждый. |
+| **el ser humano, el hombre** — человек как вид | *El ser humano necesita dormir.* — Человеку нужен сон. *El hombre* в этом значении встречается в книжной речи. |
 | **tú** обобщённо [разг.] | *Si no pagas, no entras.* — Не заплатишь — не войдёшь. |
 | **hay que + inf.** | *Hay que reservar.* — Нужно бронировать. |
 
@@ -2305,6 +2309,38 @@
 | Часть собственного имени | *El Salvador, El Cairo, La Habana*. Большая буква относится к имени; сравните *el Perú* с обычным строчным артиклем. При уточнении: *la España actual, el Madrid de los años ochenta* — современная Испания, Мадрид восьмидесятых. |
 | Проценты и превосходная степень | *El 80 % de la clase; es la más rápida; el mejor resultado.* — 80 % класса; она самая быстрая; лучший результат. С притяжательным: *mi mejor amigo* («мой лучший друг»), без дополнительного *el*. См. раздел 27. |
 | todo, otro, medio | *Todo el día* — весь день; *todos los días* — каждый день; но *todo hombre* — всякий человек. *Otro café* — ещё кофе; *medio kilo* — полкило, но *la otra mitad* — другая половина. |
+
+### Мужской или женский род: смотрим на окончание {#род-по-окончанию level=A1}
+
+Среднего рода у испанских существительных нет: каждое либо мужского, либо женского рода. Окончание подсказывает род, но не гарантирует его, поэтому учите слово сразу с артиклем.
+
+| Окончание | Обычный род | Примеры | Исключения |
+|---|---|---|---|
+| **-o** | мужской | *el libro* — книга, *el vaso* — стакан | *la mano* — рука; *la foto* (*fotografía*) — фотография, *la moto* (*motocicleta*) — мотоцикл, *la radio* — радио |
+| **-a** | женский | *la mesa* — стол, *la puerta* — дверь | *el día* — день, *el mapa* — карта, *el planeta* — планета, *el sofá* — диван |
+| **-ma** в словах греческого происхождения | мужской | *el problema* — проблема, *el sistema* — система, *el idioma* — язык, *el clima* — климат | Обычные слова женские: *la cama* — кровать |
+| **-aje** | мужской | *el viaje* — поездка, *el garaje* — гараж, *el paisaje* — пейзаж | — |
+| **-or** | мужской | *el color* — цвет, *el error* — ошибка, *el calor* — жара | *la flor* — цветок, *la labor* — труд |
+| **-ción, -sión** | женский | *la canción* — песня, *la decisión* — решение | — |
+| **-dad, -tad, -tud** | женский | *la ciudad* — город, *la libertad* — свобода, *la actitud* — отношение | — |
+| **-umbre** | женский | *la costumbre* — привычка, *la cumbre* — вершина | — |
+| **-e** и другие согласные | любой | *el coche* — машина, *la leche* — молоко; *el pan* — хлеб, *la imagen* — изображение; *el lápiz* — карандаш, *la luz* — свет | Запоминайте с артиклем |
+
+- **Люди:** род обычно совпадает с полом. Иногда меняется только артикль: *el / la estudiante* — студент / студентка, *el / la artista* — художник / художница. *La persona* и *la víctima* («человек, жертва») всегда женского рода, даже о мужчине.
+- **Род меняет значение:** *el capital* — капитал, *la capital* — столица; *el orden* — порядок, *la orden* — приказ; *el cura* — священник, *la cura* — лечение.
+- **Русский род не помогает:** *la mesa* — женский, а «стол» — мужской. Слова, в которых легко ошибиться, собраны в [разделе 36](#другой-род).
+
+### Множественное число существительных {#множественное-число level=A1}
+
+| Слово кончается на | Что делаем | Пример |
+|---|---|---|
+| гласную | *+ -s* | *casa → casas* — дома; *café → cafés* — кофейни, чашки кофе |
+| согласную | *+ -es* | *hotel → hoteles* — отели; *ciudad → ciudades* — города |
+| **-z** | *z → c, + -es* | *lápiz → lápices* — карандаши; *vez → veces* — разы |
+| **-s** после безударной гласной | не меняется, число видно по артиклю | *el lunes → los lunes* — понедельники; *la crisis → las crisis* — кризисы |
+| ударные **-í, -ú** | обычно *+ -es*, часто возможно и *-s* | *rubí → rubíes / rubís* — рубины |
+
+**Знак ударения может исчезнуть или появиться,** потому что ударение остаётся на том же слоге: *canción → canciones* — песни, *autobús → autobuses* — автобусы; но *joven → jóvenes* — молодые люди, *examen → exámenes* — экзамены.
 
 ### Слияния al / del и женский род с el {level=B1}
 
@@ -3739,6 +3775,7 @@
 | -illo (Испания, часто лексикализовано) | *ventana → ventanilla; cigarro → cigarrillo; bolso → bolsillo* |
 | -ico (Колумбия, Коста-Рика, Арагон, Мурсия) | *momento → momentico; gato → gatico* |
 | -uelo (часто с оттенком пренебрежения) | *mozo → mozuelo; ladrón → ladronzuelo* |
+| -ín / -ina (разговорное, ласковое; особенно Астурия) | *pequeño → pequeñín; chiquito → chiquitín* |
 
 Смягчение просьбы: *¿Me das un momentito?* — Дашь мне минутку? *Un cafecito* — «чашечка кофе». В Латинской Америке уменьшительные встречаются заметно чаще и у наречий: *ahorita* (Мексика — «прямо сейчас» или «скоро»), *despacito* — «помедленнее».
 
@@ -3746,8 +3783,8 @@
 
 ### Увеличительные и оценочные: -ón, -azo, -ote, -ísimo {level=B2}
 
-- **-ón / -ona** — большой: *hombrón, sillón* (кресло), *simplón* (простоватый).
-- **-azo** — сильный удар или впечатление: *puñetazo* (удар кулаком), *portazo* (хлопок дверью), *un golpazo*; [разг.] *un exitazo* — большой успех.
+- **-ón / -ona** — большой: *hombrón, sillón* (кресло), *simplón* (простоватый). У некоторых прилагательных смягчает: *Hoy está tristón.* — Он сегодня грустноват.
+- **-azo** — сильный удар или впечатление: *puñetazo* (удар кулаком), *portazo* (хлопок дверью), *un golpazo*; [разг.] *un exitazo* — большой успех. О человеке — с теплотой: *Tu tío es un buenazo.* [разг.] — Твой дядя — добряк.
 - **-ote / -ota** — крупный, иногда грубоватый: *grandote, amigote*.
 - **-ísimo / -ísima** — очень (элатив): *guapísimo, riquísimo, facilísimo*. Изменения основы: *rico → riquísimo, largo → larguísimo, feliz → felicísimo, fácil → facilísimo*; на *-ble* получается *-bilísimo* (*amable → amabilísimo*); книжная форма без дифтонга *novísimo* (рядом с разговорным *nuevísimo*). *Muy buenísimo* не говорят: *buenísimo* уже значит «очень хороший».
 
