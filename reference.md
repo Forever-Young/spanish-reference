@@ -230,7 +230,7 @@
 
 **Другие основы с j:** *traer → traje, trajeron; conducir → conduje, condujeron*. После *j* в форме *ellos* пишется *-eron*, без *i*. Эта основа сохраняется в Imperfecto de Subjuntivo: *dijera, trajera, condujera*.
 
-**Производные идут по базовому глаголу:** *obtener → obtuve, mantener → mantuve, proponer → propuse, suponer → supuse, deshacer → deshice, convenir → convino*. *Sara obtuvo la beca.* — Сара получила стипендию. *Propusimos otra fecha.* — Мы предложили другую дату.
+**Производные идут по базовому глаголу:** *obtener → obtuve, mantener → mantuve, proponer → propuse, suponer → supuse, deshacer → deshice, convenir → convino, maldecir → maldijo*. *Sara obtuvo la beca.* — Сара получила стипендию. *Propusimos otra fecha.* — Мы предложили другую дату.
 
 #### Написание yo: llegué, busqué, empecé
 
@@ -373,6 +373,7 @@
 **Другие названия:** Condicional perfecto; antepospretérito (Бельо); по-английски *would have done*.
 
 - **Образование:** Haber в Condicional Simple + Participio. **Пример:** *Habría venido si hubiera podido.* — Я бы пришёл, если бы смог. *Sin tu ayuda, no lo habríamos conseguido.* — Без твоей помощи у нас бы не получилось.
+- **Hubiera вместо habría:** в главной части возможны обе формы: *Me habría gustado ir = Me hubiera gustado ir.* — Мне бы хотелось пойти (но не вышло).
 
 ## 3. Сослагательное наклонение (Subjuntivo)
 
@@ -403,7 +404,7 @@
      |---|---|---|
      | sentir | e → i | sintamos, sintáis |
      | dormir | o → u | durmamos, durmáis |
-  3. Главные исключения: Dar (*dé, des, dé, demos, deis, den*), Estar (*esté, estés…*), Haber (*haya, hayas…*), Saber (*sepa, sepas…*), Ser (*sea, seas…*), Ir (*vaya, vayas…*).
+  3. Главные исключения: Dar (*dé, des, dé, demos, deis, den*), Estar (*esté, estés, esté, estemos, estéis, estén*), Haber (*haya, hayas…*), Saber (*sepa, sepas…*), Ser (*sea, seas…*), Ir (*vaya, vayas…*).
 
 ### 11. Pretérito Perfecto de Subjuntivo (Прошедшее завершенное субхунтива) {level=B2}
 
@@ -620,7 +621,7 @@
 | resolver | resuelto | romper | roto |
 | ver | visto | volver | vuelto |
 
-**Производные берут ту же форму:** *descubrir → descubierto, cubrir → cubierto, describir → descrito, deshacer → deshecho, satisfacer → satisfecho, componer → compuesto, suponer → supuesto, proponer → propuesto, devolver → devuelto, revolver → revuelto, prever → previsto, predecir → predicho, contradecir → contradicho*. Исключение — *bendecir* и *maldecir*: *bendecido, maldecido* (*bendito, maldito* — прилагательные).
+**Производные берут ту же форму:** *descubrir → descubierto, cubrir → cubierto, describir → descrito, deshacer → deshecho, satisfacer → satisfecho, componer → compuesto, suponer → supuesto, proponer → propuesto, devolver → devuelto, revolver → revuelto, disolver → disuelto, absolver → absuelto, prever → previsto, predecir → predicho, contradecir → contradicho*. Исключение — *bendecir* и *maldecir*: *bendecido, maldecido* (*bendito, maldito* — прилагательные).
 
 **Две формы:** у некоторых глаголов есть и правильное, и неправильное причастие. *Freír → freído / frito* (*he freído un huevo*, *huevo frito*); *imprimir → imprimido / impreso* (*he imprimido el texto*, *un texto impreso*). В сложных временах верны обе формы (*he freído / he frito*), а как прилагательное употребляется короткая.
 
@@ -742,6 +743,16 @@
 
 **Возраст и время на часах** в рассказе о прошлом стоят в Imperfecto: это фон, а не событие. *Tenía veinte años cuando llegué a Madrid.* — Мне было двадцать, когда я приехал в Мадрид. *Eran las tres cuando me desperté.* — Было три часа, когда я проснулся.
 
+**Глаголы, у которых меняется перевод.** Imperfecto описывает состояние, Indefinido — его начало или итог.
+
+| Глагол | Imperfecto | Indefinido |
+|---|---|---|
+| **saber** | *Sabía la respuesta.* — Я знал ответ. | *Supe la respuesta.* — Я узнал ответ. |
+| **conocer** | *Conocía a Irene.* — Я был знаком с Ирене. | *Conocí a Irene.* — Я познакомился с Ирене. |
+| **poder** | *Podía ir.* — Я мог пойти (неизвестно, пошёл ли). | *Pude ir.* — Мне удалось пойти. *No pude ir.* — Я не смог пойти. |
+| **querer** | *Quería llamarte.* — Я хотел тебе позвонить. | *Quise llamarte.* — Я хотел (попытался) тебе позвонить. *No quiso ayudarnos.* — Он отказался нам помочь. |
+| **tener que** | *Tenía que irme.* — Мне надо было уходить (неизвестно, ушёл ли). | *Tuve que irme.* — Мне пришлось уйти. |
+
 :::
 
 ::: {.comparison}
@@ -753,6 +764,7 @@
 - *Llegué a casa y después Ana salió.* — Я пришёл домой, а затем Ана вышла.
 - *Cuando llegué, Ana ya había salido.* — Когда я пришёл, Ана уже ушла (до моего прихода).
 - *No compré el libro porque ya lo había leído.* — Я не купил книгу, потому что уже прочитал её раньше.
+- *Nunca había visto tanta nieve.* — Я никогда раньше не видел столько снега: до того момента. Если говорим о сегодняшнем опыте — *Nunca he visto tanta nieve.* — Я никогда не видел столько снега.
 
 :::
 
@@ -848,6 +860,8 @@
 | Итог после усилий | **acabar + gerundio / acabar por + inf.** | *Acabó aceptando.* — В конце концов он / она согласился(лась). |
 
 **Estar + gerundio и обычное Presente.** По-русски «я читаю» подходит и для «сейчас», и для «вообще»; по-испански различаются: *Leo mucho* — «Я много читаю» (вообще), *Estoy leyendo* — «Я сейчас читаю». Для регулярного действия *estar + gerundio* не используют: *Trabajo en un banco* («я работаю в банке»), не *Estoy trabajando en un banco* (если только это не временная ситуация: *Estoy trabajando en un banco este verano* — «Этим летом я работаю в банке»).
+
+**Процесс в другом времени:** меняется только *estar*. *Estaba duchándome cuando llamaste.* — Я был в душе, когда ты позвонил. *Estuvimos hablando dos horas.* — Мы проговорили два часа: срок закончился, поэтому Indefinido. *He estado buscándote.* — Я тебя искал. *Mañana a esta hora estaré volando.* — Завтра в это время я буду лететь.
 
 **Andar и venir + gerundio.** *Andar + gerundio* — действие, которое повторяется или ходит «вокруг»: *Anda diciendo que no viene.* — Он (она) ходит и говорит, что не придёт. Часто с оттенком «непонятно зачем». *Venir + gerundio* — действие развивалось и дошло до сегодняшнего момента: *Vengo diciéndolo hace meses.* — Я говорю об этом уже несколько месяцев.
 
@@ -2495,6 +2509,8 @@
 - *La mochila es mía; estos libros son míos.* — Рюкзак мой; эти книги мои. Род / число от *mochila / libros*, не от пола говорящего.
 - *¿Es tu móvil? — No, el mío es negro.* — Это твой телефон? — Нет, мой чёрный. При замене существительного обычно артикль: *el mío*. В сказуемом о принадлежности обычно без него: *es mío*.
 - *Un amigo mío* — один мой знакомый; *mi amigo* — мой друг, определимый из контекста. Не *un mi amigo* в нейтральной общеиспанской модели.
+- *Dos compañeras mías* — две мои коллеги; *una idea tuya* — одна из твоих идей. Полная форма после существительного согласуется с ним в роде и числе.
+- ***Lo mío, lo tuyo, lo nuestro*** — не предмет, а «моё дело, то, что касается меня»: *Lo mío es la cocina.* — Моё — это кухня. *Lo nuestro se acabó.* — Между нами всё кончено. *Cada uno a lo suyo.* — Каждый занят своим.
 - *Su coche* может быть его, её, Вашей или их машиной. При неоднозначности: *el coche de ella / de ellos / de usted* — её / их / ваша машина. *Su* само по себе не показывает пол владельца.
 
 ### Указательные: расстояние, время и контекст {level=A2}
@@ -2951,6 +2967,7 @@
 - *No vino Ana, sino Marta.* — Пришла не Ана, а Марта.
 - *No tengo coche, pero tengo moto.* — У меня нет машины, но есть мотоцикл. Это добавление другого факта, а не исправление названия объекта.
 - *No solo habla español, sino que también lo enseña.* — Он не только говорит по-испански, но и преподаёт его.
+- *No solo no vino, sino que tampoco avisó.* — Он не только не пришёл, но даже не предупредил. Если отрицаются обе части, во второй стоит *tampoco*.
 
 **Наличие no не означает автоматическое sino:** *No es caro, pero no me gusta* — «Это недорого, но мне не нравится». Вторая часть не заменяет «дорого» противоположным определением.
 
@@ -3088,6 +3105,15 @@
 ### Личное a — это ещё не косвенное дополнение {level=A2}
 
 *Veo a Marta → La veo* («вижу Марту → вижу её»): *Marta* — прямое дополнение, несмотря на *a*. *Doy el libro a Marta → Le doy el libro* («даю книгу Марте → даю ей книгу»): адресат — косвенное. С конкретным человеком обычно личное *a*, с предметом — без него: *busco a mi hermano / busco mis llaves* — ищу брата / ищу свои ключи. Неопределённый искомый человек может быть без *a*: *necesitamos un camarero* — нам нужен официант. После *tener* обычно *tengo dos hermanos* («у меня два брата»), без *a*. С *con*: *conmigo, contigo, con él / ella / usted*.
+
+**Когда ещё нужно личное *a*:**
+
+- **С *alguien, nadie, quien* и *todos* о людях:** *No conozco a nadie aquí.* — Я здесь никого не знаю. *¿A quién buscas?* — Кого ты ищешь?
+- **С домашним животным:** *Llevé a mi gato al veterinario.* — Я отвёз кота к ветеринару. О животных вообще — без *a*: *Vimos ciervos.* — Мы видели оленей.
+- **С группой людей и организацией**, если речь о людях в ней: *Multaron a la empresa.* — Компанию оштрафовали. *Llamé al hotel.* — Я позвонил в гостиницу.
+- **С глаголами отношения и внимания**, даже если человек не определён: *Hay que escuchar a los clientes.* — Клиентов надо слушать. *Saluda a todo el mundo.* — Он здоровается со всеми.
+
+**Конкретный или любой:** *Busco a un fontanero que trabaja en esta calle.* — Ищу сантехника, который работает на этой улице (я знаю, кого). *Busco un fontanero que trabaje los domingos.* — Ищу сантехника, который работал бы по воскресеньям (любого). Во втором случае в придаточном Subjuntivo.
 
 Источники: [RAE: dequeísmo](https://www.rae.es/dpd/deque%C3%ADsmo), [RAE: queísmo](https://www.rae.es/dpd/que%C3%ADsmo), [RAE: a](https://www.rae.es/dpd/a).
 
@@ -4793,6 +4819,11 @@
 ### Часы и время суток {level=A1}
 
 *Es la una; son las dos; a la una; a las dos* — «час; два часа; в час; в два». Минуты: *las dos y diez; las dos y cuarto; las dos y media; las tres menos veinte; las tres menos cuarto* — 2:10; 2:15; 2:30; 2:40; 2:45. Для ясности: *de la mañana / de la tarde / de la noche*. В расписаниях (поезда, самолёты) принято 24-часовое: *las catorce treinta* — 14:30.
+
+- **Спросить:** *¿Qué hora es?* — Который час? В части Латинской Америки говорят и *¿Qué horas son?* О времени события: *¿A qué hora empieza la película?* — Во сколько начинается фильм?
+- **Ровно:** *Son las seis en punto.* — Ровно шесть. *Llegó a las diez en punto.* — Он пришёл ровно в десять.
+- **«Без десяти семь»:** в Испании *las siete menos diez*, во многих странах Латинской Америки *diez para las siete* или *faltan diez para las siete*; «без четверти» — *un cuarto para las siete*.
+- **Ночь делится на две части:** *las once de la noche* — одиннадцать вечера, но *las tres de la madrugada* — три часа ночи (также *de la mañana*). *Las doce del mediodía* — двенадцать дня.
 
 **Когда какое приветствие:** чёткой границы нет. В Испании *buenos días* говорят до обеда, *buenas tardes* — примерно до 20:00, дальше *buenas noches*. *Mediodía* — около 12:00–14:00, *medianoche* — 24:00.
 
