@@ -156,7 +156,7 @@
 
 #### Корневые чередования (во всех лицах, кроме nosotros/vosotros)
 
-**В nosotros / vosotros корень не меняется во всех трёх группах:** *cerrar → cerramos, cerráis; poder → podemos, podéis; pedir → pedimos, pedís*.
+**В nosotros / vosotros корень не меняется во всех трёх группах:** *cerrar → cerramos, cerráis; poder → podemos, podéis; pedir → pedimos, pedís*. В Presente de Subjuntivo у глаголов на *-ir* иначе: *pedimos*, но *pidamos*; *dormimos*, но *durmamos* — см. [сравнение в разделе 3](#корень-в-nosotros-и-vosotros-indicativo-и-subjuntivo).
 
 | Чередование | Глаголы и формы | Примечание |
 |---|---|---|
@@ -409,15 +409,26 @@
 | ellos / ellas / ustedes | hablen | coman | vivan |
 
 - **Особенности и исключения:**
-  1. Корневые изменения (*-ar, -er*): сохраняются (e → ie, o → ue) во всех лицах, кроме nosotros и vosotros (*pensar → piense, pienses*, но *pensemos*).
-  2. Глаголы на *-ir* с корневыми изменениями: в nosotros и vosotros дают ослабление (e → i, o → u):
-
-     | Глагол | Чередование | Формы |
-     |---|---|---|
-     | sentir | e → i | sintamos, sintáis |
-     | dormir | o → u | durmamos, durmáis |
+  1. Глаголы на *-ar* и *-er* с чередованием: всё как в Presente de Indicativo. Гласная меняется (e → ie, o → ue) во всех лицах, кроме nosotros и vosotros: *pensar → piense, pienses*, но *pensemos, penséis*.
+  2. Глаголы на *-ir* с чередованием: в nosotros и vosotros гласная тоже меняется (e → i, o → u), хотя в Indicativo она там остаётся прежней. Сравнение — в таблице ниже.
   3. У глаголов на *-zar, -car, -gar* чередование складывается с заменой буквы: *almorzar → almuerce, almuerces*, но *almorcemos*; *empezar → empiece*, но *empecemos*; *jugar → juegue*, но *juguemos*. *Quiero que te esfuerces un poco más.* — Я хочу, чтобы ты постарался ещё немного. *Es hora de que empecemos.* — Нам пора начинать.
   4. Главные исключения: Dar (*dé, des, dé, demos, deis, den*), Estar (*esté, estés, esté, estemos, estéis, estén*), Haber (*haya, hayas…*), Saber (*sepa, sepas…*), Ser (*sea, seas…*), Ir (*vaya, vayas…*).
+
+#### Корень в nosotros и vosotros: Indicativo и Subjuntivo
+
+| Глагол | yo: Indicativo → Subjuntivo | nosotros, vosotros: Indicativo | nosotros, vosotros: Subjuntivo |
+|---|---|---|---|
+| pensar — думать | pienso → piense | pensamos, pensáis | pensemos, penséis |
+| volver — возвращаться | vuelvo → vuelva | volvemos, volvéis | volvamos, volváis |
+| sentir — чувствовать | siento → sienta | sentimos, sentís | **sintamos, sintáis** |
+| dormir — спать | duermo → duerma | dormimos, dormís | **durmamos, durmáis** |
+| pedir — просить | pido → pida | pedimos, pedís | **pidamos, pidáis** |
+
+- **В Indicativo** корень в nosotros и vosotros не меняется ни у одной группы. **В Subjuntivo** он не меняется только у *-ar* и *-er*, а у *-ir* появляется *i* или *u*.
+- **Два вида -ir:** у *sentir* и *dormir* в Subjuntivo две разные гласные (*sienta*, но *sintamos*; *duerma*, но *durmamos*), а у *pedir* одна *i* во всех лицах (*pida, pidamos, pidan*).
+- **Не сюда:** *tener, venir, decir* берут основу yo на *-go* для всех лиц: *tengo → tengamos, vengo → vengamos, digo → digamos*.
+- **Так же:** как *sentir* — *preferir → prefiramos* (предпочитать), *mentir → mintamos* (лгать), *divertirse → nos divirtamos* (веселиться); как *dormir* — *morir → muramos* (умирать); как *pedir* — *servir → sirvamos* (подавать), *repetir → repitamos* (повторять), *seguir → sigamos* (следовать, продолжать).
+- **Примеры:** *Dormimos poco.* — Мы мало спим. *El médico quiere que durmamos más.* — Врач хочет, чтобы мы больше спали. *¿Pedís postre?* — Вы берёте десерт? *No hace falta que pidáis postre.* — Вам необязательно брать десерт.
 
 ### 11. Pretérito Perfecto de Subjuntivo (Прошедшее завершенное субхунтива) {level=B2}
 
